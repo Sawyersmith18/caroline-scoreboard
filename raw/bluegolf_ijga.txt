@@ -40,6 +40,7 @@
 2015|Oct 17 - Oct 18|Fall Jr Elite Series #3 @ St. Andrews|St. Andrews G & CC|75-79--154|1|200.00|ijga15/event/ijga156/contest/22/leaderboard.htm|4726
 2015|Oct 24 - Oct 25|MAJGT Autumn Open|Mistwood GC|82-80--162|T3|127.50|ijga15/event/ijga1559/contest/4/leaderboard.htm|25
 2015|Oct 31 - Nov 1|MAJGT Fall Junior Invitational|Knollwood Club|87-80--167|2|150.00|ijga15/event/ijga1558/contest/4/leaderboard.htm|57
+2014|Oct 25 - Oct 26|MAJGT Autumn Open (MAJGT profile csmith1253; round 2 cut to 9 holes for the whole field)|Mistwood GC|92-45--137|T12|-|majgt14/event/majgt1415/contest/4/leaderboard.htm|47
 2014|May 17 - May 18|DCJC - Boys & Girls 11-12 @ Oak Meadows|Preserve at Oak Meadows|88-86--174|1|-|ijga14/event/ijga1472/contest/4/leaderboard.htm|839
 2014|May 31 - Jun 1|Jr Elite Series #1 @ Deerfield (10-15)|Deerfield GC|92-85--177|17|9.00|ijga14/event/ijga1435/contest/19/leaderboard.htm|4974
 2014|Jun 13|IJGA Regional #7 @ Countryside GC|Countryside GC|94|2|90.00|ijga14/event/ijga1455/contest/16/leaderboard.htm|5735
