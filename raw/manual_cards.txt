@@ -10,3 +10,4 @@ C|man-2018-ihsa-state|1|2018-10-12|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|4,6,3,3,4
 C|man-2018-ihsa-state|2|2018-10-13|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|5,4,4,4,4,3,3,2,3,4,5,4,3,4,6,3,4,6||IHSA state final individual results|https://www.ihsa.org/archive/gog/2018-19/2ires2.htm
 C|man-2019-ihsa-state|1|2019-10-18|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|5,4,4,2,5,5,5,3,4,3,5,5,3,4,5,4,4,4||IHSA state final individual results|https://www.ihsa.org/archive/gog/2019-20/2ires1.htm
 C|man-2019-ihsa-state|2|2019-10-19|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|4,3,4,4,5,5,4,3,5,4,4,5,4,4,5,3,4,4||IHSA state final individual results|https://www.ihsa.org/archive/gog/2019-20/2ires2.htm
+C|man-2025-lpga-portland|1|2025-08-14|4,3,4,4,5,4,5,3,4,5,4,5,3,4,4,3,4,4|4,4,4,4,5,4,4,5,4,6,4,5,3,4,4,3,4,4||lpga.com scorecard feed|https://www.lpga.com/tournaments/the-standard-portland-classic/results?year=2025
