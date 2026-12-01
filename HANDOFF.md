@@ -55,7 +55,7 @@
   - 26838: Grandover Resort, Greensboro NC, Sep 26-27 2022.
   - 26749: Albany GC, Bahamas, Feb 13-15 2023.
 - Caroline's site:
-  - USA red/white/navy, uncropped photo (photo_original.jpg in the cloud workspace; re-upload if lost).
+  - USA red/white/navy, uncropped photo (saved as site/img/caroline.jpg).
   - Hide the ES language toggle and the national-team section.
   - Move Olympics low on the page. It needs a USA olympics.json.
   - The "Caroline vs Sawyer" tab stays hidden until rounds exist.
