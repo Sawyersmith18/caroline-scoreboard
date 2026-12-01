@@ -1,0 +1,79 @@
+W|259647|U.S. Women's Amateur Championship|2025-08-04|2025-08-10|United States||USGA|All Ages|Strokeplay/Matchplay|0|2|33|144|72-72|146
+W|259253|95th Ladies National Golf Association Amateur|2025-07-22|2025-07-24|United States||Ladies National Golf Association|All Ages|Strokeplay|3|0|2|210|71-68-71|38
+W|259053|Women's Western Amateur Championship|2025-07-14|2025-07-19|United States||Women's Western Golf Association|All Ages|Strokeplay/Matchplay|0|2|54|148|73-75|115
+W|258490|North & South Women's Amateur Championship|2025-06-24|2025-06-28|United States||Pinehurst Tournament Office|All Ages|Strokeplay/Matchplay|0|2|9|146|75-71|115
+W|258039|Illinois State Amateur Championship|2025-06-16|2025-06-18|United States||Chicago District Golf Association|All Ages|Strokeplay|3|5|7|221|77-73-71|12
+W|258038|Southwestern Amateur|2025-06-11|2025-06-14|United States||Desert Mountain Club, AZ|All Ages|Strokeplay|4|0|20|290|74-73-71-72|64
+W|257775|Sea Island Women's Amateur|2025-05-29|2025-05-31|United States||Sea Island Golf Club|All Ages|Strokeplay|3|0|42|222|74-72-76|76
+W|263740|NCAA Lexington Regional|2025-05-05|2025-05-07|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|9|214|74-72-68|60
+W|256865|Big Ten Women's Golf Championships|2025-04-18|2025-04-20|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|29|222|75-76-71|80
+W|256714|Therese Hession Buckeye Invitational|2025-04-12|2025-04-13|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|14|227|77-75-75|41
+W|256223|Florida State Match Up|2025-03-21|2025-03-23|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|4|215|75-71-69|59
+W|262912|Clover Cup|2025-03-10|2025-03-12|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|15|213|73-72-68|43
+W|256031|Chevron Collegiate|2025-02-24|2025-02-25|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|31|215|71-71-73|81
+W|255787|PDI INTERCOLLEGIATE- HOSTED by UCF|2025-02-02|2025-02-04|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|36|214|75-69-70|80
+W|231064|Cactus Collegiate Challenge|2024-12-28|2024-12-30|United States||The Cactus Tour|All Ages|Strokeplay|3|0|10|214|74-70-70|17
+W|236615|The Ally|2024-10-21|2024-10-23|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|52|227|77-79-71|65
+W|254079|Illini Invitational at Medinah|2024-10-07|2024-10-08|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|17|212|75-68-69|79
+W|254062|Bettie Lou Evans Invitational|2024-09-08|2024-09-10|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|37|230|80-70-80|47
+W|235773|Boilermaker Classic|2024-09-02|2024-09-03|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|16|225|74-74-77|63
+W|235173|U.S. Women's Amateur Championship|2024-08-05|2024-08-11|United States||USGA|All Ages|Strokeplay/Matchplay|0|2|102|155|82-73|145
+W|234626|Women's Western Amateur Championship|2024-07-15|2024-07-20|United States||Women's Western Golf Association|All Ages|Strokeplay/Matchplay|0|2|77|153|77-76|112
+W|234421|North & South Women's Amateur Championship|2024-06-23|2024-06-29|United States||Pinehurst Tournament Office|All Ages|Strokeplay/Matchplay|0|2|33|149|72-77|114
+W|253460|U.S. Women's Open Presented by Ally|2024-05-30|2024-06-02|United States||USGA|All Ages|Strokeplay|4|0|144|160|80-80|22
+W|253324|NCAA DI East Lansing Regional|2024-05-06|2024-05-08|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|11|214|72-70-72|60
+W|232610|Big Ten Championship|2024-04-19|2024-04-21|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|4|211|73-71-67|73
+W|232455|Therese Hession Buckeye Invitational|2024-04-13|2024-04-14|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|29|228|73-76-79|61
+W|231988|Florida State Match Up|2024-03-15|2024-03-17|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|56|229|75-75-79|67
+W|231831|Chevron Collegiate|2024-02-26|2024-02-27|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|48|219|69-77-73|79
+W|231612|FAU Paradise Invitational|2024-02-05|2024-02-06|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|45|226|74-75-77|55
+W|231369|Women's Orlando International Amateur Championship|2024-01-04|2024-01-06|United States||Orlando International Amateur|All Ages|Strokeplay|3|0|72|156|75-81|122
+W|226470|The Ally|2023-10-23|2023-10-25|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|5|215|68-77-70|56
+W|226103|Evie Odom Invitational|2023-10-06|2023-10-08|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|66|228|75-76-77|65
+W|230313|Glass City Invitational|2023-09-25|2023-09-26|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|9|219|73-74-72|56
+W|225962|Badger Invitational|2023-09-17|2023-09-19|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|50|228|77-75-76|63
+W|230044|Boilermaker Classic|2023-09-04|2023-09-05|United States||US Collegiate Golf|Collegiate|Strokeplay|3|0|30|222|72-73-77|61
+W|225230|U.S. Women's Amateur Championship|2023-08-07|2023-08-13|United States||USGA|All Ages|Strokeplay/Matchplay|2|6|88|147|76-71|139
+W|224802|Sea Island Women's Amateur|2023-07-24|2023-07-27|United States||Sea Island Golf Club|All Ages|Strokeplay|3|0|49|223|76-75-72|64
+W|224739|Women's Western Amateur Championship|2023-07-17|2023-07-22|United States||Women's Western Golf Association|All Ages|Strokeplay/Matchplay|2|5|93|155|74-81|110
+W|227891|Nexus Collegiate|2023-02-13|2023-02-15|United States||Golfstat|Collegiate|Strokeplay|3|0|49|239|79-77-83|62
+W|221810|Women's Orlando International Amateur Championship|2023-01-04|2023-01-06|United States||Orlando International Amateur|All Ages|Strokeplay|3|0|47|222|73-74-75|114
+W|77364|Grandover Fall Classic|2022-09-26|2022-09-27|United States||Golfstat|Collegiate|Strokeplay|3|0|37|240|79-81-80|17
+W|75538|Women's Western Amateur Championship|2022-07-18|2022-07-23|United States||Women's Western Golf Association|All Ages|Strokeplay/Matchplay|2|5|5|150|76-74|105
+W|74829|Southwestern Amateur|2022-06-15|2022-06-18|United States||Desert Mountain Club, AZ|All Ages|Strokeplay|4|0|37|147|72-75|55
+W|74706|Women's Southern GA Amateur|2022-06-06|2022-06-09|United States||Women's Southern Golf Association|All Ages|Matchplay|0|5|17|||18
+W|70814|Dixie Women's Amateur|2021-12-16|2021-12-19|United States||Dixie Amateur|All Ages|Strokeplay|4|0|84|236|78-75-83|63
+W|68375|Bryan National Collegiate|2021-09-26|2021-09-28|United States||Golfstat|Collegiate|Strokeplay|3|0|38|228|82-71-75|44
+W|67150|U.S. Women's Amateur Championship|2021-08-02|2021-08-08|United States||USGA|All Ages|Strokeplay/Matchplay|2|6|100|154|79-75|134
+W|66857|Women's Western Amateur Championship|2021-07-19|2021-07-24|United States||Women's Western Golf Association|All Ages|Strokeplay/Matchplay|2|5|47|146|74-72|107
+W|66558|Michigan PGA Women's Open|2021-06-28|2021-06-30|United States||PGA Michigan Section||Strokeplay|3|0|22|220|74-75-71|24
+W|68946|Illinois State Amateur Championship|2021-06-15|2021-06-17|United States||Illinois Women's Golf Association|All Ages|Matchplay|0|5|17|||13
+W|68786|Women's Porter Cup|2021-06-02|2021-06-04|United States||Porter Cup|All Ages|Strokeplay|3|0|9|218|73-76-69|42
+W|61758|Women's Western Amateur Championship|2020-07-20|2020-07-25|United States||Women's Western Golf Association|All Ages|Strokeplay/Matchplay|2|5|17|149|74-75|82
+W|61476|North and South Junior Amateur|2020-07-06|2020-07-08|United States||Pinehurst Tournament Office|Junior|Strokeplay|3|0|19|225|80-73-72|22
+W|64086|The Dye Junior Invitational|2020-05-25|2020-05-27|United States||Crooked Stick Golf Club|Junior|Strokeplay|3|0|11|229|78-73-78|22
+W|59372|Women's Orlando International Amateur Championship|2020-01-03|2020-01-05|United States||Orlando International Amateur|All Ages|Strokeplay|3|0|11|222|74-71-77|56
+W|52142|Joanne Winter Arizona Silver Belle Championship|2019-12-28|2019-12-30|United States||Joanne Winter Arizona Silver Belle Championship|Other|Strokeplay|3|0|57|228|75-80-73|60
+W|55131|AJGA Girls Championship|2019-08-30|2019-09-02|United States||AJGA|Junior|Strokeplay|3|0|64|237|82-75-80|57
+W|57961|UHY - Celadon Junior Championship hosted by Marina Alex|2019-08-06|2019-08-08|United States||AJGA|Junior|Strokeplay|3|0|4|228|75-76-77|9
+W|54986|U.S. Girls' Junior Championship|2019-07-22|2019-07-27|United States||USGA|Junior|Strokeplay/Matchplay|2|6|MC|154|75-79|102
+W|54840|Women's Western Amateur Championship|2019-07-16|2019-07-20|United States||Women's Western Golf Association|All Ages|Strokeplay/Matchplay|2|5|17|162|82-80|73
+W|55057|Girl's Junior PGA Championship|2019-07-09|2019-07-12|United States||PGA of America|Junior|Strokeplay|4|0|CUT|149|74-75|66
+W|54898|Circle K Junior Championship hosted by Otter Creek|2019-07-02|2019-07-04|United States||AJGA|Junior|Strokeplay|3|0|2|216|77-68-71|8
+W|54854|AJGA Kansas Junior at Buffalo Dunes|2019-06-18|2019-06-20|United States||AJGA|Junior|Strokeplay|3|0|6|225|76-76-73|6
+W|54582|ANNIKA Invitational USA presented by Rolex|2019-01-19|2019-01-21|United States||AJGA|Junior|Strokeplay|3|0|71|252|81-89-82|65
+W|41194|Joanne Winter Arizona Silver Belle Championship|2018-12-28|2018-12-30|United States||Joanne Winter Arizona Silver Belle Championship|Other|Strokeplay|3|0|68|230|79-76-75|55
+W|44138|AJGA Girls Championship|2018-09-01|2018-09-03|United States||AJGA|Junior|Strokeplay|3|0|66|231|81-75-75|54
+W|44049|AJGA Junior at Forest Lake presented by Tom Holzer Ford|2018-08-06|2018-08-09|United States||AJGA|Junior|Strokeplay|3|0|5|227|77-73-77|8
+W|44056|Girl's Junior PGA Championship|2018-07-09|2018-07-12|United States||PGA of America|Junior|Strokeplay|4|0|36|288|69-75-69-75|74
+W|43913|North and South Junior Amateur|2018-07-02|2018-07-04|United States||Pinehurst Tournament Office|Junior|Strokeplay|3|0|47|244|83-82-79|13
+W|43824|Judie Oppenheimer Memorial Junior|2018-06-12|2018-06-14|United States||AJGA|Junior|Strokeplay|3|0|3|216|74-71-71|5
+W|43886|St. Francisville Area Foundation Junior at The Bluffs|2018-06-04|2018-06-07|United States||AJGA|Junior|Strokeplay|3|0|3|223|75-78-70|6
+W|38898|AJGA Girls Championship|2017-09-01|2017-09-04|United States||AJGA|Junior|Strokeplay|3|0|24|226|77-76-73|43
+W|38716|U.S. Girls' Junior Championship|2017-07-24|2017-07-29|United States||USGA|Junior|Strokeplay/Matchplay|2|6|MC|157|76-81|84
+W|38661|Wincraft / McArthur Towel & Sports Future Legends|2017-07-10||United States||AJGA|Junior|Strokeplay|||7|||
+W|39078|Illinois State Amateur Championship|2017-06-20|2017-06-22|United States||Illinois Women's Golf Association|All Ages|Matchplay|0|5|9|||8
+W|38545|Women's Western National Amateur Championship|2017-06-12|2017-06-17|United States||Women's Western Golf Association|All Ages|Strokeplay/Matchplay|2|6|33|159|82-77|65
+W|39431|Strategic Communications / Justin Thomas Junior Championship presented by Phocus|2017-04-17||United States||AJGA|Junior|Strokeplay|||19|||
+W|38189|Harder Hall Women's Invitational|2017-01-04|2017-01-07|United States||Citrus Golf Trail Ladies Invitational|All Ages|Strokeplay|4|0|MC|163|82-81|52
+W|32143|Chick Evans Junior Amateur|2016-07-25|2016-07-29|United States||Illinois Junior Golf Association|Junior|Strokeplay/Matchplay|2|4|1|149|73-76|3

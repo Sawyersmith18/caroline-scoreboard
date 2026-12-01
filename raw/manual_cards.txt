@@ -1,0 +1,12 @@
+# Hand-entered hole-by-hole cards for events in manual_events.csv.
+# C|event_id|round|date|pars (18)|scores (18)|yards (18)|source|url
+C|man-2014-iesa-state|1|2014-10-04|4,5,4,3,5,4,4,3,4,4,4,4,3,4,4,4,3,4|4,6,5,3,5,6,5,4,4,6,6,5,3,4,4,4,3,4||IESA state final results|https://www.iesa.org/activities/go/results_Individual_Girls.asp?Year=2014
+C|man-2015-iesa-state|1|2015-10-03|4,5,4,3,5,4,4,3,4,4,4,4,3,4,4,4,3,4|3,5,3,3,6,5,4,3,5,3,4,4,4,3,3,3,4,5||IESA state final results|https://www.iesa.org/activities/go/results_Individual_Girls.asp?Year=2015
+C|man-2016-ihsa-state|1|2016-10-14|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|4,5,4,3,6,6,4,3,3,4,5,4,3,6,5,3,4,5||IHSA state final individual results|https://www.ihsa.org/archive/gog/2016-17/2ires1.htm
+C|man-2016-ihsa-state|2|2016-10-15|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|5,5,4,3,6,4,4,3,4,4,5,6,3,3,5,3,3,4||IHSA state final individual results|https://www.ihsa.org/archive/gog/2016-17/2ires2.htm
+C|man-2017-ihsa-state|1|2017-10-13|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|5,5,4,4,5,5,3,3,4,3,5,4,3,5,5,3,4,5||IHSA state final individual results|https://www.ihsa.org/archive/gog/2017-18/2ires1.htm
+C|man-2017-ihsa-state|2|2017-10-14|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|4,5,5,3,5,4,4,2,3,4,5,3,2,5,5,3,4,4||IHSA state final individual results|https://www.ihsa.org/archive/gog/2017-18/2ires2.htm
+C|man-2018-ihsa-state|1|2018-10-12|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|4,6,3,3,4,4,5,3,4,5,5,7,4,5,4,4,5,5||IHSA state final individual results|https://www.ihsa.org/archive/gog/2018-19/2ires1.htm
+C|man-2018-ihsa-state|2|2018-10-13|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|5,4,4,4,4,3,3,2,3,4,5,4,3,4,6,3,4,6||IHSA state final individual results|https://www.ihsa.org/archive/gog/2018-19/2ires2.htm
+C|man-2019-ihsa-state|1|2019-10-18|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|5,4,4,2,5,5,5,3,4,3,5,5,3,4,5,4,4,4||IHSA state final individual results|https://www.ihsa.org/archive/gog/2019-20/2ires1.htm
+C|man-2019-ihsa-state|2|2019-10-19|4,5,4,3,5,4,4,3,4,4,5,4,3,4,5,3,4,4|4,3,4,4,5,5,4,3,5,4,4,5,4,4,5,3,4,4||IHSA state final individual results|https://www.ihsa.org/archive/gog/2019-20/2ires2.htm

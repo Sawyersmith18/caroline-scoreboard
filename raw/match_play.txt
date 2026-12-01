@@ -1,0 +1,6 @@
+# Caroline's individual match-play results.
+# X|event_ref|round|team_result|team_score(winner W-L-H)|opponent|opponent_team|result|outcome(W/L/H/NC)|source
+# event_ref: wagr-<id>, clippd-<id>, or man-<id>
+# outcome: W = she won her match, L = lost, H = halved, NC = not completed
+X|clippd-231636|Singles|L|Louisville 5-0|Beatriz Barrios|Louisville|3&2|L|Clippd Scoreboard (IU v Louisville, Shadow Wood CC North, 16 Jan 2024)
+X|clippd-231637|Singles|L|Kentucky 4-1|Brooke Oberparleiter|Kentucky|4&3|W|Clippd Scoreboard (IU v Kentucky, Grand Cypress GC New, 28 Jan 2024); Indiana's only point
