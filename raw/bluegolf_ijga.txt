@@ -1,0 +1,67 @@
+# BlueGolf, Illinois Junior Golf Association profile csmith924 (all seasons; includes MAJGT events run on the IJGA site).
+# Pulled 2026-12-01 via Sawyer's Chrome. Base URL: https://ijga.bluegolf.com/bluegolf/
+# year|date|event|course|scores|place|points|leaderboard path|contestant id (scorecard: <event>/contest/<n>/contestant/<id>/scorecard.htm)
+2019|Jun 10|Jr PGA Qualifier @ The Hawk CC|The Hawk Country Club|83|T9|-|ijga19/event/ijga19135/contest/1/leaderboard.htm|4
+2019|Jun 12|PM Stroke Play #11 @ Buffalo Grove GC|Buffalo Grove GC|70|1|400.00|ijga19/event/ijga1988/contest/9/leaderboard.htm|318
+2019|Jun 24 - Jun 25|MAJGT Girls Championship|Lake Barrington Shores|76-74--150|T2|333.33|ijga19/event/ijga1911/contest/1/leaderboard.htm|1
+2018|May 19 - May 20|DCJC (Boys 13-14, Girls 13-18) @ Maple|Maple Meadows GC|72-76--148|T4|-|ijga18/event/ijga1830/contest/17/leaderboard.htm|10394
+2018|Jun 23|Jr PGA Qualifier @ Pine Meadow GC|Pine Meadow GC|71|T3|-|ijga18/event/ijga1874/contest/36/leaderboard.htm|9670
+2017|May 15|Medinah Country Shrine Jr Invitational|Medinah CC|79-76--155|T5|-|ijga17/event/ijga17124/contest/5/leaderboard.htm|24193
+2017|Jul 6 - Jul 7|MAJGT Kenosha Classic|Kenosha CC|70-73--143|1|300.00|ijga17/event/ijga175/contest/5/leaderboard.htm|3925
+2016|Apr 16 - Apr 17|MAJGT North Shore Open|Wilmette GC|78-81--159|T7|55.00|ijga16/event/ijga166/contest/4/leaderboard.htm|37
+2016|Apr 30 - May 1|Players Challenge #1 @ White Pines|White Pines GC|73|1|550.00|ijga16/event/ijga1650/contest/10/leaderboard.htm|31636
+2016|May 9|Medinah Country Shrine Jr Invitational|Medinah CC|75-73--148|3|-|ijga16/event/ijga1645/contest/4/leaderboard.htm|20566
+2016|May 21 - May 22|DCJC (Boys 13-14, Girls 13-18) @ Maple|Maple Meadows GC|73-75--148|T3|-|ijga16/event/ijga1641/contest/10/leaderboard.htm|6994
+2016|Jun 3|IJGA Regional #3 @ Bonnie Dundee GC|Bonnie Dundee GC|77|1|200.00|ijga16/event/ijga1673/contest/7/leaderboard.htm|6109
+2016|Jul 7 - Jul 8|MAJGT Kenosha Classic|Kenosha CC|76-79--155|3|170.00|ijga16/event/ijga1611/contest/16/leaderboard.htm|1641
+2016|Jul 11|Maggie Rogers/Girls CEJA Qual|Inverness GC|79|1|450.00|ijga16/event/ijga1660/contest/10/leaderboard.htm|5430
+2016|Jul 18 - Jul 19|Players Challenge #3 @ Deerfield GC|Deerfield GC|80-74--154|4|250.00|ijga16/event/ijga1648/contest/10/leaderboard.htm|31996
+2016|Jul 21 - Jul 22|PC#4/Jr PGA Qual @ Highland Park CC|Highland Park|80-78--158|T10|45.00|ijga16/event/ijga16217/contest/7/leaderboard.htm|29618
+2016|Jul 25 - Jul 29|36th Chick Evans Jr Am (BOYS & GIRLS)|Itasca CC|73-76-71-76-71-61--0.43|1|1,000.00|ijga16/event/ijga1640/contest/49/leaderboard.htm|36482
+2016|Aug 4|IJGA Regional #18 @ GC of Illinois|Golf Club of Illinois|74|1|200.00|ijga16/event/ijga1687/contest/4/leaderboard.htm|7653
+2016|Aug 8|2016 IJGA POY @ Highlands of Elgin|Highlands of Elgin GC|75-80--155|T3|545.00|ijga16/event/ijga16138/contest/13/leaderboard.htm|8680
+2015|Apr 18 - Apr 19|MAJGT Deerfield Open|Deerfield GC|91-74--165|T11|-|ijga15/event/ijga1575/contest/4/leaderboard.htm|39
+2015|May 2 - May 3|Summer Jr Elite #1 @ White Pines (East)|White Pines GC|77-84--161|4|100.00|ijga15/event/ijga152/contest/7/leaderboard.htm|6143
+2015|May 16 - May 17|DCJC - Boys & Girls 11-12 @ Oak Meadows|Preserve at Oak Meadows|76-80--156|1|-|ijga15/event/ijga1526/contest/4/leaderboard.htm|1200
+2015|May 30 - May 31|MAJGT Windmill Open|Mill Creek Golf Club|95-82--177|9|40.00|ijga15/event/ijga1572/contest/4/leaderboard.htm|25
+2015|Jun 6 - Jun 7|Summer Jr Elite Series #2 @ Deerfield|Deerfield GC|80-72--152|1|300.00|ijga15/event/ijga157/contest/7/leaderboard.htm|6154
+2015|Jun 10|IJGA Regional #5 @ Lake Bluff GC|Lake Bluff Golf Club|75|1|120.00|ijga15/event/ijga15122/contest/7/leaderboard.htm|8505
+2015|Jun 12|IJGA Regional #6 @ Countryside GC|Countryside GC|78|1|120.00|ijga15/event/ijga15123/contest/1/leaderboard.htm|6586
+2015|Jul 1 - Jul 2|MAJGT Second City Classic|Ravisloe CC|84-77--161|T6|100.00|ijga15/event/ijga1568/contest/4/leaderboard.htm|568
+2015|Jul 7|YDP 18 Hole Event #5 @ Maple Meadows GC|Maple Meadows GC|79|1|200.00|ijga15/event/ijga1540/contest/37/leaderboard.htm|3567
+2015|Jul 8|YDP 18 Hole Event #6 @ St. Andrews G&CC|St. Andrews G & CC|80|1|120.00|ijga15/event/ijga1541/contest/82/leaderboard.htm|3953
+2015|Jul 20 - Jul 21|Summer Jr Elite Series #4 @ Broken Arrow|Broken Arrow GC- Sou/Eas|82-75--157|2|225.00|ijga15/event/ijga154/contest/13/leaderboard.htm|3477
+2015|Jul 23 - Jul 24|MAJGT Kenosha Classic|Kenosha CC|84-77--161|T5|110.00|ijga15/event/ijga1564/contest/4/leaderboard.htm|513
+2015|Jul 28|YDP 18 Hole Event #13 @ Springbrook GC|Springbrook GC|74|1|200.00|ijga15/event/ijga1547/contest/50/leaderboard.htm|3671
+2015|Aug 3|YDP 18 Hole Event #15 @ Deerfield GC|Deerfield GC|72|1|200.00|ijga15/event/ijga1550/contest/55/leaderboard.htm|6104
+2015|Aug 10 - Aug 11|YDP POY @ Lake Bluff|Lake Bluff Golf Club|79-75--154|2|600.00|ijga15/event/ijga1510/contest/4/leaderboard.htm|3504
+2015|Sep 26 - Sep 27|Fall Jr Elite Series #1 @ Deerpath GC|Deerpath Golf Course|77-74--151|1|200.00|ijga15/event/ijga155/contest/25/leaderboard.htm|5025
+2015|Oct 10 - Oct 11|Fall Jr Elite Series #2 @ Winnetka GC|Winnetka GC|76-77--153|1|200.00|ijga15/event/ijga159/contest/25/leaderboard.htm|5263
+2015|Oct 17 - Oct 18|Fall Jr Elite Series #3 @ St. Andrews|St. Andrews G & CC|75-79--154|1|200.00|ijga15/event/ijga156/contest/22/leaderboard.htm|4726
+2015|Oct 24 - Oct 25|MAJGT Autumn Open|Mistwood GC|82-80--162|T3|127.50|ijga15/event/ijga1559/contest/4/leaderboard.htm|25
+2015|Oct 31 - Nov 1|MAJGT Fall Junior Invitational|Knollwood Club|87-80--167|2|150.00|ijga15/event/ijga1558/contest/4/leaderboard.htm|57
+2014|May 17 - May 18|DCJC - Boys & Girls 11-12 @ Oak Meadows|Preserve at Oak Meadows|88-86--174|1|-|ijga14/event/ijga1472/contest/4/leaderboard.htm|839
+2014|May 31 - Jun 1|Jr Elite Series #1 @ Deerfield (10-15)|Deerfield GC|92-85--177|17|9.00|ijga14/event/ijga1435/contest/19/leaderboard.htm|4974
+2014|Jun 13|IJGA Regional #7 @ Countryside GC|Countryside GC|94|2|90.00|ijga14/event/ijga1455/contest/16/leaderboard.htm|5735
+2014|Jun 16 - Jun 17|Jr Elite Series #2 @ Glenview (10-15)|Glenview Park Golf Club|90-86--176|14|9.00|ijga14/event/ijga1429/contest/19/leaderboard.htm|4864
+2014|Jun 20|IJGA Regional #9 @ Crystal Woods GC|Crystal Woods|92|3|60.00|ijga14/event/ijga1459/contest/4/leaderboard.htm|3553
+2014|Jun 30|YDP Sizzler @ Cog Hill (8-13)|Cog Hill Golf & CC - #1|92|T8|24.00|ijga14/event/ijga1483/contest/45/leaderboard.htm|7605
+2014|Jul 2|YDP Event #1 @ Bloomingdale GC (8-13)|Bloomingdale Golf Club|83|3|100.00|ijga14/event/ijga1485/contest/1/leaderboard.htm|4449
+2014|Jul 8|YDP Event #4 @ Maple Meadows GC (10-13)|Maple Meadows GC|82|2|150.00|ijga14/event/ijga1487/contest/25/leaderboard.htm|2931
+2014|Jul 22|YDP Event #4 @ Foss Park GC (8-13)|Foss Park GC|85|3|100.00|ijga14/event/ijga1494/contest/22/leaderboard.htm|5487
+2014|Aug 4|YDP Event #11 @ Deerfield GC (10-13)|Deerfield GC|40|3|100.00|ijga14/event/ijga1496/contest/43/leaderboard.htm|5367
+2014|Aug 6|YDP Event #12 @ Glendale Lakes (10-13)|Glendale Lakes GC|78|1|200.00|ijga14/event/ijga1498/contest/43/leaderboard.htm|5403
+2014|Aug 11 - Aug 12|YDP POY @ Lake Bluff|Lake Bluff Golf Club|81-83--164|6|250.00|ijga14/event/ijga14102/contest/1/leaderboard.htm|2891
+2014|Sep 27 - Sep 28|Jr Elite Series #3 @ Deerpath (10-15)|Deerpath Golf Course|76-82--158|4|75.00|ijga14/event/ijga1432/contest/10/leaderboard.htm|2637
+2014|Oct 18 - Oct 19|Jr Elite Series #5 @ St. Andrews (10-15)|St. Andrews G & CC|85-87--172|8|18.00|ijga14/event/ijga1434/contest/4/leaderboard.htm|3697
+2013|Jun 28|YDP Event #1 @ ZigField Troy GC (8-11)|Zigfield Troy GC|45|T4|-|ijga13/event/ijga1352/contest/7/leaderboard.htm|1814
+2013|Jul 12|YDP Event #4 @ Nickol Knoll GC (8-11)|Nickol Knoll|39|1|-|ijga13/event/ijga1361/contest/1/leaderboard.htm|2139
+2013|Jul 15|YDP Event #1 @ Arlington Lakes GC (8-11)|Arlington Lakes GC|51|T2|-|ijga13/event/ijga13105/contest/1/leaderboard.htm|1394
+2013|Jul 22|YDP Event #4 @ Arlington Lakes (10-13)|Arlington Lakes GC|48|1|-|ijga13/event/ijga1371/contest/7/leaderboard.htm|4687
+2013|Jul 25|YDP Event #6 @ Glenview Park GC|Glenview Park Golf Club|98|2|-|ijga13/event/ijga1392/contest/13/leaderboard.htm|2413
+2013|Jul 29|YDP Event #9 @ Twin Lakes GC (8-11)|Twin Lakes|33|1|-|ijga13/event/ijga1359/contest/1/leaderboard.htm|1403
+2013|Jul 31|YDP Event #8 @ Old Orchard CC|Old Orchard CC|50|1|-|ijga13/event/ijga1395/contest/13/leaderboard.htm|2953
+2013|Aug 5|YDP Event #6 @ Deerfield GC (10-13)|Deerfield GC|103|6|-|ijga13/event/ijga1374/contest/16/leaderboard.htm|4595
+2013|Aug 12 - Aug 13|10-11 Yr Old Invit & 12-13 POY|Lake Bluff Golf Club|108|5|-|ijga13/event/ijga13110/contest/7/leaderboard.htm|2254
+2013|Sep 28 - Sep 29|Jr Elite Series #2 @ Deerpath (10-15)|Deerpath Golf Course|98-97--195|T15|9.00|ijga13/event/ijga13102/contest/19/leaderboard.htm|1364
+2013|Oct 19 - Oct 20|Jr Elite Series #4 @ St. Andrews (10-15)|St. Andrews G & CC|94-90--184|10|18.00|ijga13/event/ijga13104/contest/4/leaderboard.htm|2740
