@@ -4,3 +4,10 @@
 # outcome: W = she won her match, L = lost, H = halved, NC = not completed
 X|clippd-231636|Singles|L|Louisville 5-0|Beatriz Barrios|Louisville|3&2|L|Clippd Scoreboard (IU v Louisville, Shadow Wood CC North, 16 Jan 2024)
 X|clippd-231637|Singles|L|Kentucky 4-1|Brooke Oberparleiter|Kentucky|4&3|W|Clippd Scoreboard (IU v Kentucky, Grand Cypress GC New, 28 Jan 2024); Indiana's only point
+X|wagr-38545|R64|||Mary Parsons|Delta, BC, Canada|3&1|L|Women's Western Amateur records guide (player register) — 2017 Women's Western National Amateur, River Forest CC
+X|wagr-54840|R32|||Julie Houston|Allen, TX|19 holes|L|Women's Western Amateur records guide (player register) — 2019, Royal Melbourne CC
+X|wagr-61758|R32|||Marissa Wenzler|Dayton, OH|2&1|L|womenswesternamateur.com/2020-scores — 2020, Prestwick CC (Wenzler won the title)
+X|wagr-75538|R32|||Sky Sudberry|The Woodlands, TX|19 holes|W|WWGA release 21 Jul 2022 — 2022 Women's Western Amateur, Sunset Ridge CC (28 seed)
+X|wagr-75538|R16|||Jackie Lucena|Chico, CA|4&2|W|WWGA release 21 Jul 2022 says 4&2; the records guide says 3&2 (see review)
+X|wagr-75538|QF|||Brooke Biermann|Wildwood, MO|1 up|L|WWGA release 22 Jul 2022 and records guide: 4 down after 9, squared it through 15, lost 16
+X|wagr-259647|R64|||Kiara Romero|San Jose, CA|4&3|L|USGA 2026 Women's Amateur record book bracket; golf.com — 2025 U.S. Women's Amateur, Bandon Dunes
