@@ -1,4 +1,4 @@
-# Where things stand (1 Dec 2026)
+# Where things stand (2 Dec 2026)
 
 ## Data collected (all in raw/, checked and committed)
 - WAGR 2016–25, Clippd (Indiana, all 23 events with cards), Golfstat (all 3 Wake Forest events with cards: Bryan National 2021, Grandover 2022, Nexus 2023).
@@ -14,26 +14,25 @@
 - fields_manual.txt: full fields for the 2026 pre-qualifier and Briarwood.
   - Format is `pos^name^hometown^r1^r2..^total`. Convert it to carolina-scoreboard's manual_fields.txt format (`name,pos,r1,r2;...`) when building.
 - match_play.txt: IU dual matches, Women's Western 2017/2019/2020/2022, 2025 U.S. Women's Amateur Round of 64.
-- wapt_2026.txt: all 12 WAPT events (P rows), with 8 hole-by-hole cards so far.
-  - Still to pull: Grapevine (wapt2613, 2 courses), Michigan (wapt2614), Illinois R1 (wapt266), Colorado (wapt268), Heritage (wapt2611), and all 12 WAPT leaderboards (full fields).
-  - WAPT is on BlueGolf behind a "confirm you are human" check. It needs Sawyer's Chrome (Allow JavaScript from Apple Events) with the check done. After that, `fetch()` from the BlueGolf tab works.
-  - The leaderboard table layout differs from IJGA: column 1 is not the player name, so look at the header/rows before parsing.
+- wapt_2026.txt: all 12 WAPT events (P rows), 10 hole-by-hole cards (S rows), and round totals only for Grapevine and Michigan (X rows). wapt_2026_fields.txt holds all 12 leaderboards.
   - The WAPT P rows replace the 12 `man-2026-wapt-*` rows in manual_events.csv. Those rows have week-based dates and no scores.
+- jwgc.txt: Junior World Golf Championships, Girls 11-12. 2014 Callaway T59 (86-87-79) and 2015 IMG Academy T60 (86-83-85), with full fields. Not in the 2013 or 2016 fields. Cards pending a human check.
+- ilpga_iwo.txt: Illinois Women's Open at Mistwood. 2022 T4 (71-75) and 2024 T2 (69-73, tied with Carolina). Cards and fields for both. Not in the 2021, 2023 or 2025 fields.
+- nxxt_2026.txt: NXXT Women's Pro Tour 2026. Alaqua T25, Lake Jovita WD, Bobby Jones WIN (205, -8), Lake Jovita South WIN (211). She is #1 on the POY points list (1,031). Fields for all 4. Cards pending a human check. The 2024/25 season was searched; she's not in it.
+- BlueGolf access: these sites sit behind a "confirm you are human" check. It needs Sawyer's Chrome (Allow JavaScript from Apple Events) with the check done. After that, `fetch()` from the tab works. Scorecard pages sometimes need a second check. Leaderboard columns differ by site, so read the header row first.
 
 ## Decisions from Sawyer (see review.csv)
 - 2022 Grandover: hers. North Greenville: not hers. Bryan National 2021: 228.
 - WAPT 2026: hers. 2025 U.S. Women's Open at Erin Hills: not hers.
 - 2019 Women's Western stroke play: 153. WAGR's 82-80 is wrong, so apply an override when building.
 - 2022 Women's Western Round of 16: 4&2.
-- Open question (review item 13): Portland 2025 Monday qualifier. Sawyer said she won it; the LPGA notes say 3rd plus a sponsor invite.
+- Portland 2025: she got in; how doesn't matter (review item 13 closed). Note it as "Monday qualifier / sponsor invite".
 
 ## Not found / blocked
 - AJGA hole-by-hole is blocked for everyone. Leaderboards before 2019 are not on ajga.org. Sawyer is getting AJGA himself.
 - Golfstat broad tid scans are refused by the safety check. Find tids through a school's "Final Results" link instead.
 - lpga.com's Portland round-2 card is a copy of round 1 (adds to 75, not 72). The same bug affects Carolina's field file `raw/field/2025-lpga-port.json.gz`; fixing that needs Sawyer's approval.
 - Still to find:
-  - Callaway / IMG Junior Worlds (before 2016; Sawyer confirms she played).
-  - NXXT events. The results host is not yet known.
   - Illinois State Amateur 2017/2021 match details.
 
 ## Build plan (approved; nothing merged or published without Sawyer's OK)
