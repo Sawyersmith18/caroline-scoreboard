@@ -35,27 +35,11 @@
 - Still to find:
   - Illinois State Amateur 2017/2021 match details.
 
-## Build plan (approved; nothing merged or published without Sawyer's OK)
-- In carolina-scoreboard, branch `shared-player-settings` (local only so far; started scripts/player.py).
-  - Add `player.json` per player.
-  - build_site.py applies `site.replace` / `site.hide` / `site.move` / `site.css`, and takes the photo from player.json.
-  - Carolina has no player.json overlay, so her output stays byte-identical.
-  - Baseline md5 of her dist/index.html at HEAD: 5048327d373a8938bd6d49e8b7b52d57. Her events.csv: 9e8c80c32c4f433f85e02184687b8bf8.
-- Changes needed in build_data.py:
-  - Make Carolina-only raw files optional.
-  - Make match_play sources tolerant, since Caroline's are free text.
-  - College team name by date: Wake Forest until 2023-08, Indiana after.
-  - Read BlueGolf IJGA and WAPT files. Dedupe Chick Evans 2016 against WAGR.
-  - Treat 9-hole rounds as score-only.
-  - Eras: Junior / College / Pro. app.js has `const ERAS` hard-coded, so swap it with site.replace.
-  - Category overrides: U.S. Women's Open 2024 is a Major; LPGA Q-Series pre-qualifiers are Q-School.
-- Golfstat G header lines are needed in golfstat_cards_wf.txt for the date match:
-  - 23487: Bryan Park, Brown Summit NC, Sep 26-28 2021.
-  - 26838: Grandover Resort, Greensboro NC, Sep 26-27 2022.
-  - 26749: Albany GC, Bahamas, Feb 13-15 2023.
-- Caroline's site:
-  - USA red/white/navy, uncropped photo (saved as site/img/caroline.jpg).
-  - Hide the ES language toggle and the national-team section.
-  - Move Olympics low on the page. It needs a USA olympics.json.
-  - The "Caroline vs Sawyer" tab stays hidden until rounds exist.
-- Caroline's workflow: check out carolina-scoreboard into engine/, copy scripts/ and site/ in, run the build, then deploy Pages.
+## Build (done 2 Dec 2026)
+- Live: https://sawyersmith18.github.io/caroline-scoreboard/ (workflow .github/workflows/build.yml; runs on pushes to raw/ or player.json, by hand, and Mon/Tue).
+- Shared code is on carolina-scoreboard branch `shared-player-settings` (pushed, NOT merged). Caroline's workflow checks out that branch; switch `ref:` to main after Sawyer approves the merge.
+  - player.py, build_data_generic.py (Caroline's raw formats -> data/*.csv + raw/field/*.json.gz), build_data.py hand-over, build_site.py overlays, field_stats.py "self" id.
+  - Verified: Carolina's CSVs, dashboard data and dist/index.html are byte-identical between old and new code.
+- player.json: names, USA styling, ERAS = Pro tours / College / Junior, tier labels, U.S. Olympics wording, hidden sections (language toggle, CC vs Sawyer tab, national team, coverage, Rolex inbox, week ahead, tour status, ranking history, 2027 tracker, part of the game, travel, situations, field strength, Predictor tab); Olympics moved below match play.
+- Merges: manual rows that match a WAGR event (U.S. Girls' Junior 2017/2019) enrich it; IWO 2024 cards attach to man-2024-il-womens-open; BlueGolf rows that match WAGR (Chick Evans 2016) are skipped; the 2019 Women's Western total is overridden to 153.
+- Still to do: Junior Worlds (2) and NXXT (3) hole-by-hole cards (need the BlueGolf human check on scorecard pages); WAPT/NXXT course locations and map pins (geocode); weather; ratings/model (Predictor hidden until then).
