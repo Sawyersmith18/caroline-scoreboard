@@ -340,6 +340,16 @@
    "course": "Keene Trace Golf Club (Champion Trace)",
    "location": "Nicholasville, KY",
    "src": "Kentucky's home course; WAGR location Nicholasville"
+  },
+  "wagr-230313": {
+   "course": "Inverness Club",
+   "location": "Toledo, OH",
+   "src": "IU Athletics (2023 Glass City Invitational)"
+  },
+  "wagr-231612": {
+   "course": "Osprey Point Golf Course (Raven & Falcon)",
+   "location": "Boca Raton, FL",
+   "src": "IU Athletics (2024 FAU Paradise Invitational)"
   }
  },
  "course_location": {
