@@ -3,6 +3,7 @@ engine/
 scripts/
 site/index.html
 site/app.js
+site/*.js
 site/styles.css
 site/vendor/
 site/data/

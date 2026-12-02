@@ -41,7 +41,7 @@ jobs:
       - name: Build
         run: |
           rm -rf scripts && cp -r engine/scripts scripts
-          for f in index.html app.js styles.css; do cp engine/site/$f site/$f; done
+          cp engine/site/*.html engine/site/*.js engine/site/*.css site/
           rm -rf site/vendor && cp -r engine/site/vendor site/vendor
           python scripts/build_data.py .
           python scripts/field_stats.py
