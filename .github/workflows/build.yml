@@ -46,6 +46,8 @@ jobs:
           python scripts/build_data.py .
           python scripts/geocode.py || echo "map pin lookup failed; keeping the pins we have"
           python scripts/build_data.py .
+          python tools/geocode_towns.py || echo "town pin lookup failed; keeping the pins we have"
+          python scripts/build_data.py .
           python scripts/field_stats.py
           python scripts/build_site.py .
       - name: Commit the rebuilt data
