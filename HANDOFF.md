@@ -43,4 +43,6 @@
 - player.json: names, USA styling, ERAS = Pro tours / College / Junior, tier labels, U.S. Olympics wording, hidden sections (language toggle, CC vs Sawyer tab, national team, coverage, Rolex inbox, week ahead, tour status, ranking history, 2027 tracker, part of the game, travel, situations, field strength, Predictor tab); Olympics moved below match play.
 - Merges: manual rows that match a WAGR event (U.S. Girls' Junior 2017/2019) enrich it; IWO 2024 cards attach to man-2024-il-womens-open; BlueGolf rows that match WAGR (Chick Evans 2016) are skipped; the 2019 Women's Western total is overridden to 153.
 - Junior Worlds 2014/2015 and NXXT Alaqua, Bobby Jones and Lake Jovita South cards added 2 Dec (2015 Junior Worlds course: The Heights Golf Club).
-- Still to do: WAPT/NXXT course locations and map pins (geocode); weather; ratings/model (Predictor hidden until then).
+- Locations (2 Dec): raw/venues.json has venues for 60 events, towns for 54 courses, and 139 checked map pins (course pins where exact, else town centres). 187/190 events are pinned. Automatic OpenStreetMap lookups were removed from the build after they misplaced courses (Cog Hill -> Cape Town, Sea Island -> Ontario).
+  - Still unknown: 2017 Illinois State Women's Amateur course, 2014 Drive Chip & Putt regional site, 2013 YDP Twin Lakes GC town, and the IHSA regional/sectional courses (towns known).
+- Still to do: weather; ratings/model (Predictor hidden until then).
