@@ -37,7 +37,7 @@
 
 ## Build (done 2 Dec 2026)
 - Live: https://sawyersmith18.github.io/caroline-scoreboard/ (workflow .github/workflows/build.yml; runs on pushes to raw/ or player.json, by hand, and Mon/Tue).
-- Shared code is on carolina-scoreboard branch `shared-player-settings` (pushed, NOT merged). Caroline's workflow checks out that branch; switch `ref:` to main after Sawyer approves the merge.
+- Shared code merged into carolina-scoreboard main on 2 Dec 2026 (Sawyer approved; Carolina verified byte-identical). Caroline's workflow checks out main.
   - player.py, build_data_generic.py (Caroline's raw formats -> data/*.csv + raw/field/*.json.gz), build_data.py hand-over, build_site.py overlays, field_stats.py "self" id.
   - Verified: Carolina's CSVs, dashboard data and dist/index.html are byte-identical between old and new code.
 - player.json: names, USA styling, ERAS = Pro tours / College / Junior, tier labels, U.S. Olympics wording, hidden sections (language toggle, CC vs Sawyer tab, national team, coverage, Rolex inbox, week ahead, tour status, ranking history, 2027 tracker, part of the game, travel, situations, field strength, Predictor tab); Olympics moved below match play.
