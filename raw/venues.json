@@ -350,6 +350,16 @@
    "course": "Osprey Point Golf Course (Raven & Falcon)",
    "location": "Boca Raton, FL",
    "src": "IU Athletics (2024 FAU Paradise Invitational)"
+  },
+  "wagr-255787": {
+   "course": "Eagle Creek Golf Club",
+   "location": "Orlando, FL",
+   "src": "IU Athletics (2025 PDI Intercollegiate)"
+  },
+  "clippd-233525": {
+   "course": "Shadow Wood Preserve",
+   "location": "Fort Myers, FL",
+   "src": "Kentucky Athletics (2025 tri-match)"
   }
  },
  "course_location": {
@@ -391,7 +401,7 @@
   "Winnetka GC": "Winnetka, IL",
   "Zigfield Troy GC": "Woodridge, IL",
   "Grand Cypress GC New": "Orlando, FL",
-  "Shadow Wood CC North": "Estero, FL",
+  "Shadow Wood CC North": "Fort Myers, FL",
   "Contraband Bayou GC": "Lake Charles, LA",
   "Links on the Bayou": "Alexandria, LA",
   "Beau Pre CC": "Natchez, MS",
