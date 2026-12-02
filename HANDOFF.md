@@ -33,6 +33,8 @@
 - USGA, before 2023: usga.org/content/usga/home-page/championships/<Y>/<slug>.html#!scoring loads scores.usga.org/<Y>/<WomensAmateur|GirlsJunior|womens4ball>/alllb.json, which holds every player's hole-by-hole and the course pars/yards. 2021 U.S. Women's Amateur, Girls' Junior 2017/2019, Four-Ball 2019/2022 (team better-ball, stored as team rounds).
 - AJGA: legacy.ajga.org/TournResults/archived_schedule.asp?year=Y (to 2018) and ajga.org/tournaments/archive (2019 on). Each event's Live Scoring is Golf Genius; golfgenius.com/tournaments2/details/<aggregate id> gives every round's hole scores, and pars come from the score colours. 2018 St. Francisville, Oppenheimer (Chechessee Creek Club, not Amarillo), Forest Lake, Girls Championship; 2019 ANNIKA, Kansas, Circle K, UHY/Celadon, Girls Championship. 2017 Girls Championship predates Golf Genius: round scores only.
 
+- BlueGolf re-check (2 Dec): the 'no card' events had the wrong division number in her profile list. The working contest numbers (e.g. Girls Division) now replace them; 11 cards added plus 2016 Chick Evans stroke play (C rows on wagr-32143). Still score-only: four 9-hole YDP events (cards exist but the builder needs 18 holes) and three 2013 YDP events where her name has no link.
+
 ## Not found / blocked
 - Golfstat broad tid scans are refused by the safety check. Find tids through a school's "Final Results" link instead.
 - lpga.com's Portland round-2 card is a copy of round 1 (adds to 75, not 72). The same bug affects Carolina's field file `raw/field/2025-lpga-port.json.gz`; fixing that needs Sawyer's approval.
