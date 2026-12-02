@@ -370,6 +370,16 @@
    "course": "Sun City Riverview Golf Course",
    "location": "Sun City, AZ",
    "src": "AmateurGolf.com (Cactus Collegiate Challenge course)"
+  },
+  "wagr-39078": {
+   "course": "Pine Meadow GC",
+   "location": "Mundelein, IL",
+   "src": "Sawyer (2017 Illinois State Women's Amateur)"
+  },
+  "man-2014-dcp-regional": {
+   "course": "Crooked Stick Golf Club",
+   "location": "Carmel, IN",
+   "src": "Sawyer (2014 Drive, Chip and Putt regional final)"
   }
  },
  "course_location": {
@@ -423,7 +433,8 @@
   "Crystal Mt. - Mt. Ridge": "Thompsonville, MI",
   "Texarkana CC": "Texarkana, AR",
   "Todd Creek GC": "Denver, CO",
-  "Rolling Hills CC": "Wichita, KS"
+  "Rolling Hills CC": "Wichita, KS",
+  "Twin Lakes": "Palatine, IL"
  },
  "coords": {
   "Onwentsia Club": [

@@ -199,6 +199,16 @@
         "index.html",
         "college, amateur, LET and LPGA alike. The red shape is the current filter",
         "junior, college, amateur and pro alike. The blue shape is the current filter"
+      ],
+      [
+        "app.js",
+        "return z > 0 ? `rgba(170,21,27,${a})` : `rgba(28,25,23,${a * 0.8})`;",
+        "return z > 0 ? `rgba(179,25,66,${a})` : `rgba(10,49,97,${a * 0.8})`;"
+      ],
+      [
+        "app.js",
+        "holes, dark is worse",
+        "holes, blue is worse"
       ]
     ],
     "hide": [
@@ -256,6 +266,6 @@
         "matchplay"
       ]
     ],
-    "css": "/* USA: navy leads, flag red accents, white */\n:root{--red:light-dark(#0a3161,#4371c4);--red-deep:light-dark(#061d3b,#0a2246);--gold:#c8102e;--gold-ink:light-dark(#b31942,#ff7b8c);\n--under:light-dark(#b31942,#ff6b7f);--m1:light-dark(#d9e2f1,#16233a);--m2:light-dark(#9fb6dd,#244171);--m3:light-dark(#3f69b5,#3f69b5);--m4:light-dark(#0a3161,#a9c4f2);\n--era-pro:light-dark(#b31942,#ff6b7f);--era-col:light-dark(#0a3161,#7fa6e6);--era-jun:light-dark(#6f819c,#aab8cc);--era-ama:light-dark(#2f3a44,#c9d1d9)}\n.mast{background:linear-gradient(180deg,#0a3161 0%,#061d3b 100%)}\n.mast::after{height:9px;background:linear-gradient(#b31942 0 33.3%,#fff 33.3% 66.6%,#b31942 66.6%)}\n.tick .k,.board-head span:last-child{color:#c9d6ee}\n.bug .first{color:#0a3161}\n.bug img{aspect-ratio:auto;object-fit:contain;height:auto;border-color:#b31942}\n.flag{background:linear-gradient(90deg,#0a3161 0 42%,transparent 42%) top left/100% 54% no-repeat,repeating-linear-gradient(#b31942 0 1.385px,#fff 1.385px 2.77px)}\n.hm.car{background:color-mix(in srgb,#0a3161 16%,transparent)}\nfooter::before{background:linear-gradient(90deg,#b31942 0 50%,#0a3161 50%)}\n.olybar .zone,.ladderbar .z1{background:rgba(10,49,97,.30)}.olybar .zone.z2,.ladderbar .z2{background:rgba(10,49,97,.14)}.ladderbar .z3{background:rgba(179,25,66,.12)}"
+    "css": "/* USA: navy leads, flag red accents, white */\n:root{--red:light-dark(#0a3161,#4371c4);--red-deep:light-dark(#061d3b,#0a2246);--gold:#c8102e;--gold-ink:light-dark(#b31942,#ff7b8c);\n--under:light-dark(#b31942,#ff6b7f);--m1:light-dark(#d9e2f1,#16233a);--m2:light-dark(#9fb6dd,#244171);--m3:light-dark(#3f69b5,#3f69b5);--m4:light-dark(#0a3161,#a9c4f2);\n--era-pro:light-dark(#b31942,#ff6b7f);--era-col:light-dark(#0a3161,#7fa6e6);--era-jun:light-dark(#6f819c,#aab8cc);--era-ama:light-dark(#2f3a44,#c9d1d9)}\n.mast{background:linear-gradient(180deg,#0a3161 0%,#061d3b 100%)}\n.mast::after{height:9px;background:linear-gradient(#b31942 0 33.3%,#fff 33.3% 66.6%,#b31942 66.6%)}\n.tick .k,.board-head span:last-child{color:#c9d6ee}\n.bug .first{color:#0a3161}\n.bug img{aspect-ratio:auto;object-fit:contain;height:auto;border-color:#b31942}\n.flag{background:linear-gradient(90deg,#0a3161 0 42%,transparent 42%) top left/100% 54% no-repeat,repeating-linear-gradient(#b31942 0 1.385px,#fff 1.385px 2.77px)}\n.hm.car{background:color-mix(in srgb,#0a3161 16%,transparent)}\nfooter::before{background:linear-gradient(90deg,#b31942 0 50%,#0a3161 50%)}\n.olybar .zone,.ladderbar .z1{background:rgba(10,49,97,.30)}.olybar .zone.z2,.ladderbar .z2{background:rgba(10,49,97,.14)}.ladderbar .z3{background:rgba(179,25,66,.12)}\n/* no black: navy ink and cool blue-grey neutrals */\n:root{--bg:light-dark(#ffffff,#0a1222);--paper:light-dark(#f1f4f9,#101a2c);--plate:light-dark(#ffffff,#14203a);--ink:light-dark(#0a2342,#eef2f8);--muted:light-dark(#4c5b73,#a9b6cb);--rule:light-dark(#d3dbe7,#2a3854);--land:light-dark(#e2e8f1,#1c2944)}\n.bug{color:#0a2342}.bug .meta{color:#3d4d66}.tick{background:rgba(255,255,255,.06)}.dlg{background:rgba(6,29,59,.6)}"
   }
 }
