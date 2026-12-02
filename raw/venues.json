@@ -87,9 +87,9 @@
    "src": "event's home course"
   },
   "wagr-43824": {
-   "course": "Amarillo Country Club",
-   "location": "Amarillo, TX",
-   "src": "event's home course"
+   "course": "Chechessee Creek Club",
+   "location": "Okatie, SC",
+   "src": "AJGA 2018 results archive (legacy.ajga.org, tn=2018050)"
   },
   "wagr-43886": {
    "course": "The Bluffs on Thompson Creek",
@@ -992,6 +992,10 @@
   "Woodstock, IL": [
    42.31,
    -88.45
+  ],
+  "Okatie, SC": [
+   32.3,
+   -80.92
   ]
  }
 }
