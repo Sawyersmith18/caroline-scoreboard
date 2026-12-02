@@ -467,8 +467,8 @@
    -94.0431
   ],
   "Abilene CC": [
-   32.4831,
-   -99.71
+   32.4672,
+   -99.7154
   ],
   "Links on the Bayou": [
    31.3061,
@@ -478,13 +478,45 @@
    33.1444,
    -97.1615
   ],
+  "The Home Course": [
+   47.1072,
+   -122.6643
+  ],
   "Red Run Golf Club": [
    42.51,
    -83.1325
   ],
+  "Pinehurst Resort": [
+   35.1896,
+   -79.4678
+  ],
   "The Grove Country Club": [
    42.1677,
    -88.0122
+  ],
+  "Desert Mountain Club": [
+   33.7128,
+   -116.3774
+  ],
+  "Sea Island Golf Club": [
+   43.8124,
+   -79.3832
+  ],
+  "Bulle Rock Golf Course": [
+   39.5381,
+   -76.1311
+  ],
+  "Seminole Legacy Golf Club": [
+   30.4173,
+   -84.322
+  ],
+  "Old Waverly Golf Club": [
+   33.5813,
+   -88.6192
+  ],
+  "Medinah Country Club": [
+   41.9654,
+   -88.0448
   ],
   "Lancaster Country Club": [
    40.0624,
@@ -493,6 +525,14 @@
   "Briarwood Country Club": [
    42.1613,
    -87.8372
+  ],
+  "Princess Anne Country Club": [
+   36.8656,
+   -75.9831
+  ],
+  "University Ridge Golf Course": [
+   43.0238,
+   -89.5453
   ],
   "Bel-Air Country Club": [
    34.0784,
@@ -519,28 +559,48 @@
    -84.744
   ],
   "Oak Grove Golf Club": [
-   43.4511,
-   -88.7763
+   35.9828,
+   -78.8014
+  ],
+  "Niagara Falls Country Club": [
+   43.1598,
+   -79.0321
   ],
   "Prestwick Country Club": [
    41.4954,
    -87.8046
   ],
+  "Crooked Stick Golf Club": [
+   39.9485,
+   -86.1938
+  ],
+  "Longbow Golf Club": [
+   33.4702,
+   -111.7104
+  ],
   "Buffalo Grove Golf Club": [
    42.1557,
    -87.9738
+  ],
+  "The Saint Andrew's Golf Club": [
+   40.9936,
+   -73.8465
   ],
   "SentryWorld": [
    44.546,
    -89.5659
   ],
+  "Otter Creek Golf Course": [
+   41.7689,
+   -93.5733
+  ],
   "Lake Barrington Shores": [
-   42.213,
-   -88.149
+   42.2179,
+   -88.1586
   ],
   "Buffalo Grove GC": [
-   42.1662,
-   -87.9774
+   42.1779,
+   -87.9811
   ],
   "The Hawk Country Club": [
    41.9501,
@@ -550,33 +610,61 @@
    30.2409,
    -81.6883
   ],
+  "Reunion Resort": [
+   28.2649,
+   -81.5924
+  ],
   "Blackstone Golf Club": [
    42.1884,
    -88.5408
   ],
+  "Forest Lake Country Club": [
+   42.5947,
+   -83.2903
+  ],
+  "Kearney Hill Golf Links": [
+   38.1243,
+   -84.5371
+  ],
+  "Amarillo Country Club": [
+   35.2112,
+   -101.8887
+  ],
+  "The Bluffs on Thompson Creek": [
+   30.8034,
+   -91.247
+  ],
   "Boone Valley Golf Club": [
    38.6265,
    -90.8791
+  ],
+  "The Legend at Merrill Hills": [
+   42.9842,
+   -88.2921
   ],
   "Kenosha CC": [
    42.5847,
    -87.8212
   ],
   "Medinah CC": [
-   41.9778,
-   -88.0515
+   41.9812,
+   -88.0514
   ],
   "Golf Club of Illinois": [
    42.1575,
    -88.3178
+  ],
+  "Itasca Country Club": [
+   41.9742,
+   -88.0006
   ],
   "Highland Park": [
    42.1527,
    -87.7958
   ],
   "Deerfield GC": [
-   42.1677,
-   -87.9218
+   42.1678,
+   -87.9233
   ],
   "Inverness GC": [
    42.1325,
@@ -595,8 +683,8 @@
    -87.883
   ],
   "Winnetka GC": [
-   42.0936,
-   -87.719
+   42.1089,
+   -87.7368
   ],
   "Kellogg Golf Course": [
    40.7818,
