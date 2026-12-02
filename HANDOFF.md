@@ -28,8 +28,12 @@
 - 2022 Women's Western Round of 16: 4&2.
 - Portland 2025: she got in; how doesn't matter (review item 13 closed). Note it as "Monday qualifier / sponsor invite".
 
+## Scorecards added 2 Dec (manual_cards.txt, C rows keyed by the WAGR/manual event id)
+- USGA, 2023 on: uswomensopen.com / championships.usga.org scoring pages call ace-api.usga.org/scoring/v1/player/<id>.json?championship=<uswo|uswam>&championship-year=Y (needs the page's own request first; uncached calls answer 401). 2024 U.S. Women's Open, U.S. Women's Amateur 2023/2024/2025.
+- USGA, before 2023: usga.org/content/usga/home-page/championships/<Y>/<slug>.html#!scoring loads scores.usga.org/<Y>/<WomensAmateur|GirlsJunior|womens4ball>/alllb.json, which holds every player's hole-by-hole and the course pars/yards. 2021 U.S. Women's Amateur, Girls' Junior 2017/2019, Four-Ball 2019/2022 (team better-ball, stored as team rounds).
+- AJGA: legacy.ajga.org/TournResults/archived_schedule.asp?year=Y (to 2018) and ajga.org/tournaments/archive (2019 on). Each event's Live Scoring is Golf Genius; golfgenius.com/tournaments2/details/<aggregate id> gives every round's hole scores, and pars come from the score colours. 2018 St. Francisville, Oppenheimer (Chechessee Creek Club, not Amarillo), Forest Lake, Girls Championship; 2019 ANNIKA, Kansas, Circle K, UHY/Celadon, Girls Championship. 2017 Girls Championship predates Golf Genius: round scores only.
+
 ## Not found / blocked
-- AJGA hole-by-hole is blocked for everyone. Leaderboards before 2019 are not on ajga.org. Sawyer is getting AJGA himself.
 - Golfstat broad tid scans are refused by the safety check. Find tids through a school's "Final Results" link instead.
 - lpga.com's Portland round-2 card is a copy of round 1 (adds to 75, not 72). The same bug affects Carolina's field file `raw/field/2025-lpga-port.json.gz`; fixing that needs Sawyer's approval.
 - Still to find:
