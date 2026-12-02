@@ -1,6 +1,6 @@
 event_id,round,date,course,team_score,par,score,to_par,front,back,eagles,birdies,pars,bogeys,doubles_plus,putts,fairways,fairways_possible,gir,sg_total,sg_ott,sg_app,sg_arg,sg_putt,holes_available,source,source_url
-wagr-259647,1,2025-08-04,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
-wagr-259647,2,2025-08-05,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-259647,1,2025-08-04,,,72,72,0,38,34,0,2,14,2,0,,,,,,,,,,Y,USGA championship scoring,https://championships.usga.org/uswomensamateur/2025/scoring.html
+wagr-259647,2,2025-08-05,,,72,72,0,35,37,0,4,11,2,1,,,,,,,,,,Y,USGA championship scoring,https://championships.usga.org/uswomensamateur/2025/scoring.html
 wagr-259253,1,2025-07-22,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-259253,2,2025-07-23,,,,68,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-259253,3,2025-07-24,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
@@ -54,14 +54,14 @@ wagr-254062,3,2024-09-10,Champions Trace GC,,72,80,8,37,43,0,2,8,6,2,,,,,,,,,,Y,
 wagr-235773,1,2024-09-02,Birck Boilermaker GC - Kampen,,72,74,2,36,38,0,0,16,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
 wagr-235773,2,2024-09-03,Birck Boilermaker GC - Kampen,,72,74,2,40,34,0,4,10,2,2,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
 wagr-235773,3,2024-09-03,Birck Boilermaker GC - Kampen,,72,77,5,38,39,0,1,11,6,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
-wagr-235173,1,2024-08-05,,,,82,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
-wagr-235173,2,2024-08-06,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-235173,1,2024-08-05,,,71,82,11,40,42,0,0,10,5,3,,,,,,,,,,Y,USGA championship scoring,https://championships.usga.org/uswomensamateur/2024/scoring.html
+wagr-235173,2,2024-08-06,,,71,73,2,38,35,0,3,11,3,1,,,,,,,,,,Y,USGA championship scoring,https://championships.usga.org/uswomensamateur/2024/scoring.html
 wagr-234626,1,2024-07-15,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-234626,2,2024-07-16,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-234421,1,2024-06-23,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-234421,2,2024-06-24,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
-wagr-253460,1,2024-05-30,,,,80,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
-wagr-253460,2,2024-05-31,,,,80,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-253460,1,2024-05-30,,,70,80,10,39,41,0,2,9,4,3,,,,,,,,,,Y,USGA championship scoring,https://www.uswomensopen.com/2024/scoring.html
+wagr-253460,2,2024-05-31,,,70,80,10,39,41,0,2,7,6,3,,,,,,,,,,Y,USGA championship scoring,https://www.uswomensopen.com/2024/scoring.html
 wagr-253324,1,2024-05-06,Forest Akers GC - West,,72,72,0,34,38,1,1,13,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
 wagr-253324,2,2024-05-07,Forest Akers GC - West,,72,70,-2,34,36,0,4,12,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
 wagr-253324,3,2024-05-08,Forest Akers GC - West,,72,72,0,36,36,0,3,12,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
@@ -97,8 +97,8 @@ wagr-225962,3,2023-09-19,University Ridge Golf Course,,72,76,4,38,38,0,2,11,4,1,
 wagr-230044,1,2023-09-04,Birck Boilermaker GC - Kampen,,72,72,0,35,37,0,2,14,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
 wagr-230044,2,2023-09-05,Birck Boilermaker GC - Kampen,,72,73,1,37,36,0,1,15,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
 wagr-230044,3,2023-09-05,Birck Boilermaker GC - Kampen,,72,77,5,39,38,0,2,10,5,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
-wagr-225230,1,2023-08-07,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
-wagr-225230,2,2023-08-08,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-225230,1,2023-08-07,,,70,76,6,38,38,0,0,13,4,1,,,,,,,,,,Y,USGA championship scoring,https://championships.usga.org/uswomensamateur/2023/scoring.html
+wagr-225230,2,2023-08-08,,,70,71,1,34,37,0,4,9,5,0,,,,,,,,,,Y,USGA championship scoring,https://championships.usga.org/uswomensamateur/2023/scoring.html
 wagr-224802,1,2023-07-24,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-224802,2,2023-07-25,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-224802,3,2023-07-26,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
