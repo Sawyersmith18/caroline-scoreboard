@@ -310,6 +310,36 @@
    "course": "The Saint Andrew's Golf Club",
    "location": "Hastings-on-Hudson, NY",
    "src": "AJGA 2019 tournament page"
+  },
+  "wagr-70814": {
+   "course": "Palm Aire Country Club (Cypress)",
+   "location": "Pompano Beach, FL",
+   "src": "IU Athletics / LSU (2021 Dixie Women's Amateur)"
+  },
+  "wagr-66558": {
+   "course": "Crystal Mt. - Mt. Ridge",
+   "location": "Thompsonville, MI",
+   "src": "Michigan PGA (2021 Women's Open at Crystal Mountain, Mountain Ridge)"
+  },
+  "wagr-74706": {
+   "course": "Hunting Creek Country Club",
+   "location": "Prospect, KY",
+   "src": "Women's Southern Golf Association (2022 Amateur)"
+  },
+  "wagr-259253": {
+   "course": "The Home Course",
+   "location": "DuPont, WA",
+   "src": "AmateurGolf.com / WA Golf (95th LNGA Amateur)"
+  },
+  "wagr-263740": {
+   "course": "Keene Trace Golf Club (Champion Trace)",
+   "location": "Nicholasville, KY",
+   "src": "AmateurGolf.com / NCAA (2025 Lexington Regional)"
+  },
+  "wagr-254062": {
+   "course": "Keene Trace Golf Club (Champion Trace)",
+   "location": "Nicholasville, KY",
+   "src": "Kentucky's home course; WAGR location Nicholasville"
   }
  },
  "course_location": {
