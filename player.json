@@ -169,6 +169,36 @@
         "app.js",
         "<span class=\"k\">LPGA &amp; majors</span><b>$${fmtN(Math.round(ru))}</b>",
         "<span class=\"k\">Prize money (USD)</span><b>$${fmtN(Math.round(ru))}</b>"
+      ],
+      [
+        "app.js",
+        "x.fillStyle = '#aa151b'; x.fillRect(0, 0, 1200, 630);",
+        "x.fillStyle = '#0a3161'; x.fillRect(0, 0, 1200, 630);"
+      ],
+      [
+        "app.js",
+        "x.fillStyle = '#f1bf00'; x.fillRect(0, 520, 1200, 14);",
+        "x.fillStyle = '#b31942'; x.fillRect(0, 520, 1200, 6); x.fillStyle = '#fff'; x.fillRect(0, 526, 1200, 4); x.fillStyle = '#b31942'; x.fillRect(0, 530, 1200, 4);"
+      ],
+      [
+        "app.js",
+        "x.fillStyle = '#7c0f14'; x.fillRect(0, 534, 1200, 96);",
+        "x.fillStyle = '#061d3b'; x.fillRect(0, 534, 1200, 96);"
+      ],
+      [
+        "app.js",
+        "x.fillText('CAROLINA LÓPEZ-CHACARRA', 60, 80);",
+        "x.fillText('CAROLINE SMITH', 60, 80);"
+      ],
+      [
+        "index.html",
+        "Wake Forest column: the team result",
+        "Her team column: the team result"
+      ],
+      [
+        "index.html",
+        "college, amateur, LET and LPGA alike. The red shape is the current filter",
+        "junior, college, amateur and pro alike. The blue shape is the current filter"
       ]
     ],
     "hide": [
@@ -185,7 +215,40 @@
       "travel",
       "situations",
       "strength",
-      "[data-view=predict]"
+      "[data-view=predict]",
+      "#jump [data-jump=team]",
+      "#jump [data-jump=coverage]",
+      "#jump [data-jump=rolexsave]",
+      "#jump [data-jump=week]",
+      "#jump [data-jump=status]",
+      "#jump [data-jump=ranking]",
+      "#jump [data-jump=tracker]",
+      "#jump [data-jump=partgame]",
+      "#jump [data-jump=travel]",
+      "#jump [data-jump=situations]",
+      "#jump [data-jump=strength]",
+      "#jump [data-jump=simfield]",
+      "#jump [data-jump=danger]",
+      "#jump [data-jump=fit]",
+      "#jump [data-jump=finder]",
+      "#jump [data-jump=predict]",
+      "#jump option[value=team]",
+      "#jump option[value=coverage]",
+      "#jump option[value=rolexsave]",
+      "#jump option[value=week]",
+      "#jump option[value=status]",
+      "#jump option[value=ranking]",
+      "#jump option[value=tracker]",
+      "#jump option[value=partgame]",
+      "#jump option[value=travel]",
+      "#jump option[value=situations]",
+      "#jump option[value=strength]",
+      "#jump option[value=simfield]",
+      "#jump option[value=danger]",
+      "#jump option[value=fit]",
+      "#jump option[value=finder]",
+      "#jump option[value=predict]",
+      "#jump optgroup[label=\"Predictor\"]"
     ],
     "move": [
       [
@@ -193,6 +256,6 @@
         "matchplay"
       ]
     ],
-    "css": ":root{--red:light-dark(#b22234,#d9434f);--red-deep:light-dark(#0a3161,#071f3d);--gold:#dfe6f1;--gold-ink:light-dark(#0a3161,#c9d4e6)}\n.mast{background:linear-gradient(180deg,#0a3161 0%,#071f3d 100%)}\n.mast::after{background:linear-gradient(#fff 0 34%,#b22234 34%)}\n.flag{background:linear-gradient(90deg,#0a3161 0 42%,transparent 42%) top left/100% 54% no-repeat,repeating-linear-gradient(#b22234 0 1.385px,#fff 1.385px 2.77px)}\n.bug img{aspect-ratio:auto;object-fit:contain;height:auto}"
+    "css": "/* USA: navy leads, flag red accents, white */\n:root{--red:light-dark(#0a3161,#4371c4);--red-deep:light-dark(#061d3b,#0a2246);--gold:#c8102e;--gold-ink:light-dark(#b31942,#ff7b8c);\n--under:light-dark(#b31942,#ff6b7f);--m1:light-dark(#d9e2f1,#16233a);--m2:light-dark(#9fb6dd,#244171);--m3:light-dark(#3f69b5,#3f69b5);--m4:light-dark(#0a3161,#a9c4f2);\n--era-pro:light-dark(#b31942,#ff6b7f);--era-col:light-dark(#0a3161,#7fa6e6);--era-jun:light-dark(#6f819c,#aab8cc);--era-ama:light-dark(#2f3a44,#c9d1d9)}\n.mast{background:linear-gradient(180deg,#0a3161 0%,#061d3b 100%)}\n.mast::after{height:9px;background:linear-gradient(#b31942 0 33.3%,#fff 33.3% 66.6%,#b31942 66.6%)}\n.tick .k,.board-head span:last-child{color:#c9d6ee}\n.bug .first{color:#0a3161}\n.bug img{aspect-ratio:auto;object-fit:contain;height:auto;border-color:#b31942}\n.flag{background:linear-gradient(90deg,#0a3161 0 42%,transparent 42%) top left/100% 54% no-repeat,repeating-linear-gradient(#b31942 0 1.385px,#fff 1.385px 2.77px)}\n.hm.car{background:color-mix(in srgb,#0a3161 16%,transparent)}\nfooter::before{background:linear-gradient(90deg,#b31942 0 50%,#0a3161 50%)}\n.olybar .zone,.ladderbar .z1{background:rgba(10,49,97,.30)}.olybar .zone.z2,.ladderbar .z2{background:rgba(10,49,97,.14)}.ladderbar .z3{background:rgba(179,25,66,.12)}"
   }
 }
