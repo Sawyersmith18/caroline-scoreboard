@@ -1,0 +1,72 @@
+# Builds Caroline's dashboard with the shared dashboard code from Sawyersmith18/carolina-scoreboard and publishes
+# dist/index.html to GitHub Pages. Her results live in raw/; player.json says which widgets she gets and how the page looks.
+# Runs when raw/ or player.json changes, by hand (Actions -> Build and publish -> Run workflow), and every Monday and Tuesday.
+name: Build and publish
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["raw/**", "player.json", "site/img/**", ".github/workflows/build.yml"]
+  schedule:
+    - cron: "41 10 * * 1,2"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - name: Get the shared dashboard code
+        uses: actions/checkout@v5
+        with:
+          repository: Sawyersmith18/carolina-scoreboard
+          ref: shared-player-settings      # switch to main once the shared code is merged there
+          path: engine
+          sparse-checkout: |
+            scripts
+            site
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Build
+        run: |
+          rm -rf scripts && cp -r engine/scripts scripts
+          for f in index.html app.js styles.css; do cp engine/site/$f site/$f; done
+          rm -rf site/vendor && cp -r engine/site/vendor site/vendor
+          python scripts/build_data.py .
+          python scripts/field_stats.py
+          python scripts/build_site.py .
+      - name: Commit the rebuilt data
+        run: |
+          git add data raw/field
+          if ! git diff --cached --quiet; then
+            git config user.name "results-bot"
+            git config user.email "results-bot@users.noreply.github.com"
+            git commit -m "Rebuild data $(date -u +%Y-%m-%d)"
+            git pull --rebase -X theirs origin main || git rebase --abort
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

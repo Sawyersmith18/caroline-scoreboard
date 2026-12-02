@@ -1,0 +1,195 @@
+{
+  "name": "Caroline Smith",
+  "first": "Caroline",
+  "last": "Smith",
+  "photo": "img/caroline.jpg",
+  "photo_alt": "Caroline Smith",
+  "build": {
+    "data": "generic",
+    "name": "Caroline Smith",
+    "wagr_url": "https://www.wagr.com/playerprofile/caroline-smith-24192",
+    "clippd_url": "https://scoreboard.clippd.com/players/12006",
+    "college_from": "2021-07-01",
+    "pro_from": "2025-08-10",
+    "college_teams": [
+      {
+        "team": "Wake Forest",
+        "from": "2021-07-01",
+        "to": "2023-07-31"
+      },
+      {
+        "team": "Indiana",
+        "from": "2023-08-01",
+        "to": "2025-07-31"
+      }
+    ],
+    "replaced_manual_prefixes": [
+      "man-2026-wapt-"
+    ],
+    "wapt_year": 2026,
+    "event_overrides": {
+      "wagr-54840": {
+        "drop_rounds": true,
+        "total": "153",
+        "r1": "",
+        "r2": "",
+        "rounds_played": "2",
+        "made_cut": "Y",
+        "data_level": "Finish only",
+        "note": "Stroke-play total 153 (Women's Western records guide; WAGR's 82-80 is wrong). Reached the 32-player match play."
+      }
+    }
+  },
+  "site": {
+    "replace": [
+      [
+        "index.html",
+        "<title>Carolina López-Chacarra · Career Scoreboard</title>",
+        "<title>Caroline Smith · Career Scoreboard</title>"
+      ],
+      [
+        "index.html",
+        "src=\"img/carolina.jpg\" alt=\"Carolina López-Chacarra in a Titleist cap\"",
+        "src=\"img/caroline.jpg\" alt=\"Caroline Smith\""
+      ],
+      [
+        "index.html",
+        "<div class=\"first\">Carolina</div>",
+        "<div class=\"first\">Caroline</div>"
+      ],
+      [
+        "index.html",
+        "<div class=\"last\">López-Chacarra</div>",
+        "<div class=\"last\">Smith</div>"
+      ],
+      [
+        "index.html",
+        "<span class=\"flag\" role=\"img\" aria-label=\"Spain\"></span><span>ESP · Madrid · LET &amp; LPGA</span>",
+        "<span class=\"flag\" role=\"img\" aria-label=\"United States\"></span><span>USA · Inverness, Illinois · Wake Forest &amp; Indiana · Pro</span>"
+      ],
+      [
+        "index.html",
+        "Can she make Spain's team for the 2028 Olympics? Qualification runs off the women's world ranking, with country limits.",
+        "Can she make the U.S. team for the 2028 Olympics in Los Angeles? Qualification runs off the women's world ranking, with country limits."
+      ],
+      [
+        "index.html",
+        "Her individual matches in college team match play and Spanish federation match play.",
+        "Her individual matches in college dual matches, the Women's Western Amateur and the U.S. Women's Amateur."
+      ],
+      [
+        "index.html",
+        "<th>Her match</th><th>Wake Forest</th>",
+        "<th>Her match</th><th>Her team</th>"
+      ],
+      [
+        "index.html",
+        "<span>Carolina López-Chacarra · career results dashboard</span>",
+        "<span>Caroline Smith · career results dashboard</span>"
+      ],
+      [
+        "app.js",
+        "`${wins} titles in ${D.events.length} events, from Spanish junior champion to Ladies European Tour winner`",
+        "`${wins} titles in ${D.events.length} events, from Illinois junior golf to pro wins on the NXXT tour`"
+      ],
+      [
+        "app.js",
+        "junior golf in Madrid and across Spain, the Spanish national team, Wake Forest, and her first seasons on the LPGA and LET (",
+        "junior golf in Illinois and at the Junior World Championships, Wake Forest and Indiana, the national amateurs, and her first pro seasons on the WAPT and NXXT tours and in LPGA qualifying ("
+      ],
+      [
+        "app.js",
+        "Sources: LPGA · LET · WAGR · Golfstat · Clippd · GolfBox · ESPN · RFEG/FGM",
+        "Sources: WAGR · Golfstat · Clippd · BlueGolf · USGA · LPGA"
+      ],
+      [
+        "app.js",
+        "const ERAS = ['Pro tours', 'College', 'Amateur', 'Junior', 'National team'];",
+        "const ERAS = ['Pro tours', 'College', 'Junior'];"
+      ],
+      [
+        "app.js",
+        "{ name: 'Carolina López-Chacarra', rk: her, me: true }",
+        "{ name: 'Caroline Smith', rk: her, me: true }"
+      ],
+      [
+        "app.js",
+        "spainOK ? `Spain spot yes; needs a higher world ranking` : rankOK ? 'Ranked high enough, but not among Spain\\'s top two'",
+        "spainOK ? `U.S. spot yes; needs a higher world ranking` : rankOK ? 'Ranked high enough, but not among the top Americans'"
+      ],
+      [
+        "app.js",
+        "Spain gets ${slots} place${slots > 1 ? 's' : ''} unless 3+ Spaniards are top 15",
+        "The U.S. gets ${slots} place${slots > 1 ? 's' : ''} (up to 4 when 4+ Americans are top 15)"
+      ],
+      [
+        "app.js",
+        "<span class=\"k\">Among Spaniards</span>",
+        "<span class=\"k\">Among Americans</span>"
+      ],
+      [
+        "app.js",
+        "${p.me ? 'CC ' :",
+        "${p.me ? 'CS ' :"
+      ],
+      [
+        "app.js",
+        "<h3>Spanish contenders (Rolex ranking)</h3>",
+        "<h3>American contenders (Rolex ranking)</h3>"
+      ],
+      [
+        "app.js",
+        "<tr class=\"me\"><td><b>Carolina López-Chacarra</b></td>",
+        "<tr class=\"me\"><td><b>Caroline Smith</b></td>"
+      ],
+      [
+        "app.js",
+        "In Paris, Spain sent ${O.paris.spain",
+        "In Paris, the U.S. sent ${O.paris.spain"
+      ],
+      [
+        "app.js",
+        "<b>${d3.mean(stR, (r) => r.putts).toFixed(1)}</b>",
+        "<b>${stR.length ? d3.mean(stR, (r) => r.putts).toFixed(1) : '–'}</b>"
+      ],
+      [
+        "app.js",
+        "const TIER_OF = (e) => (e.cat === 'LPGA' || e.cat === 'Major' || /LPGA/.test(e.tour) ? 'lpga' : e.cat === 'LET' || e.cat === 'Q-School' ? 'let' : e.cat === 'College' ? 'college' : /Team|International/.test(e.cat) ? 'team' : 'amateur');",
+        "const TIER_OF = (e) => (e.era === 'Pro tours' || e.cat === 'Major' ? 'lpga' : e.cat === 'College' ? 'college' : e.era === 'Junior' ? 'team' : 'amateur');"
+      ],
+      [
+        "app.js",
+        "const TIER_LABEL = { lpga: 'LPGA & majors', let: 'LET', college: 'College', amateur: 'Amateur', team: 'National team' };",
+        "const TIER_LABEL = { lpga: 'Pro & majors', let: 'LET', college: 'College', amateur: 'Amateur', team: 'Junior' };"
+      ],
+      [
+        "app.js",
+        "<span class=\"k\">LPGA &amp; majors</span><b>$${fmtN(Math.round(ru))}</b>",
+        "<span class=\"k\">Prize money (USD)</span><b>$${fmtN(Math.round(ru))}</b>"
+      ]
+    ],
+    "hide": [
+      ".lang",
+      "tab-riv",
+      "team",
+      "coverage",
+      "rolexsave",
+      "week",
+      "status",
+      "ranking",
+      "tracker",
+      "partgame",
+      "travel",
+      "situations",
+      "strength",
+      "[data-view=predict]"
+    ],
+    "move": [
+      [
+        "olympics",
+        "matchplay"
+      ]
+    ],
+    "css": ":root{--red:light-dark(#b22234,#d9434f);--red-deep:light-dark(#0a3161,#071f3d);--gold:#dfe6f1;--gold-ink:light-dark(#0a3161,#c9d4e6)}\n.mast{background:linear-gradient(180deg,#0a3161 0%,#071f3d 100%)}\n.mast::after{background:linear-gradient(#fff 0 34%,#b22234 34%)}\n.flag{background:linear-gradient(90deg,#0a3161 0 42%,transparent 42%) top left/100% 54% no-repeat,repeating-linear-gradient(#b22234 0 1.385px,#fff 1.385px 2.77px)}\n.bug img{aspect-ratio:auto;object-fit:contain;height:auto}"
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "games": "LA28",
+ "window": [
+  "2026-06-08",
+  "2028-06-05"
+ ],
+ "field": 60,
+ "top_n": 15,
+ "max_top": 4,
+ "max_country": 2,
+ "rules_src": "International Golf Federation, 9 June 2026",
+ "rules_url": "https://www.igfgolf.org/news/2026/06/09/olympic-golf-qualification-process-officially-underway-for-la28-olympic-games",
+ "event_dates": "Women's individual stroke play: 26–29 July 2028, The Riviera Country Club",
+ "paris": {
+  "last_rolex": 321,
+  "last_name": "Ines Laklalech (60th)",
+  "spain": [
+   [
+    "Nelly Korda",
+    1
+   ],
+   [
+    "Lilia Vu",
+    2
+   ],
+   [
+    "Rose Zhang",
+    9
+   ]
+  ],
+  "src": "USA Golf team (Rolex Rankings of 24 June 2024, NBC Sports)",
+  "url": "https://www.nbcsports.com/golf/news/olympic-womens-golf-field-full-list-of-60-players-who-qualified-for-paris"
+ },
+ "her": {
+  "rolex": null,
+  "as_of": "",
+  "src": "",
+  "url": ""
+ },
+ "rivals": [],
+ "note": "Add the leading Americans and their Rolex rankings below; your edits stay in this browser."
+}

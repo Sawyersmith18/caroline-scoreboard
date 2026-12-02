@@ -1,0 +1,10 @@
+# Copied in from carolina-scoreboard by the workflow; the shared code lives there.
+engine/
+scripts/
+site/index.html
+site/app.js
+site/styles.css
+site/vendor/
+site/data/
+dist/
+__pycache__/
