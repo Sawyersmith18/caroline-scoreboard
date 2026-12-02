@@ -250,6 +250,66 @@
    "course": "Wigwam Golf Club (Gold)",
    "location": "Litchfield Park, AZ",
    "src": "WAGR location: Litchfield Park"
+  },
+  "wagr-44056": {
+   "course": "Kearney Hill Golf Links",
+   "location": "Lexington, KY",
+   "src": "PGA of America (2018 Girls Junior PGA)"
+  },
+  "wagr-55057": {
+   "course": "Keney Park Golf Course",
+   "location": "Hartford, CT",
+   "src": "PGA of America (2019 Girls Junior PGA)"
+  },
+  "wagr-41194": {
+   "course": "Longbow Golf Club",
+   "location": "Mesa, AZ",
+   "src": "AmateurGolf.com (2018 Silver Belle)"
+  },
+  "wagr-52142": {
+   "course": "Longbow Golf Club",
+   "location": "Mesa, AZ",
+   "src": "AmateurGolf.com (2019 Silver Belle)"
+  },
+  "wagr-59372": {
+   "course": "Orange County National (Panther Lake)",
+   "location": "Winter Garden, FL",
+   "src": "AmateurGolf.com (Women's Orlando International Amateur)"
+  },
+  "wagr-221810": {
+   "course": "Orange County National (Panther Lake)",
+   "location": "Winter Garden, FL",
+   "src": "AmateurGolf.com (Women's Orlando International Amateur)"
+  },
+  "wagr-231369": {
+   "course": "Orange County National (Panther Lake)",
+   "location": "Winter Garden, FL",
+   "src": "AmateurGolf.com (Women's Orlando International Amateur)"
+  },
+  "wagr-38898": {
+   "course": "Furman University Golf Club",
+   "location": "Greenville, SC",
+   "src": "AJGA (Girls Championship at Furman since 2009)"
+  },
+  "wagr-44138": {
+   "course": "Furman University Golf Club",
+   "location": "Greenville, SC",
+   "src": "AJGA (Girls Championship at Furman since 2009)"
+  },
+  "wagr-55131": {
+   "course": "Furman University Golf Club",
+   "location": "Greenville, SC",
+   "src": "AJGA (Girls Championship at Furman since 2009)"
+  },
+  "wagr-38661": {
+   "course": "The Legend at Merrill Hills",
+   "location": "Waukesha, WI",
+   "src": "AJGA (Future Legends at Merrill Hills 2016-20)"
+  },
+  "wagr-57961": {
+   "course": "The Saint Andrew's Golf Club",
+   "location": "Hastings-on-Hudson, NY",
+   "src": "AJGA 2019 tournament page"
   }
  },
  "course_location": {
