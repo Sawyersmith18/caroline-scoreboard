@@ -16,9 +16,9 @@
 - match_play.txt: IU dual matches, Women's Western 2017/2019/2020/2022, 2025 U.S. Women's Amateur Round of 64.
 - wapt_2026.txt: all 12 WAPT events (P rows), 10 hole-by-hole cards (S rows), and round totals only for Grapevine and Michigan (X rows). wapt_2026_fields.txt holds all 12 leaderboards.
   - The WAPT P rows replace the 12 `man-2026-wapt-*` rows in manual_events.csv. Those rows have week-based dates and no scores.
-- jwgc.txt: Junior World Golf Championships, Girls 11-12. 2014 Callaway T59 (86-87-79) and 2015 IMG Academy T60 (86-83-85), with full fields. Not in the 2013 or 2016 fields. Cards pending a human check.
+- jwgc.txt: Junior World Golf Championships, Girls 11-12. 2014 Callaway T59 (86-87-79) and 2015 IMG Academy T60 (86-83-85), with full fields. Not in the 2013 or 2016 fields. Cards for both.
 - ilpga_iwo.txt: Illinois Women's Open at Mistwood. 2022 T4 (71-75) and 2024 T2 (69-73, tied with Carolina). Cards and fields for both. Not in the 2021, 2023 or 2025 fields.
-- nxxt_2026.txt: NXXT Women's Pro Tour 2026. Alaqua T25, Lake Jovita WD, Bobby Jones WIN (205, -8), Lake Jovita South WIN (211). She is #1 on the POY points list (1,031). Fields for all 4. Cards pending a human check. The 2024/25 season was searched; she's not in it.
+- nxxt_2026.txt: NXXT Women's Pro Tour 2026. Alaqua T25, Lake Jovita WD, Bobby Jones WIN (205, -8), Lake Jovita South WIN (211). She is #1 on the POY points list (1,031). Fields for all 4. Cards for the 3 events she finished. The 2024/25 season was searched; she's not in it.
 - BlueGolf access: these sites sit behind a "confirm you are human" check. It needs Sawyer's Chrome (Allow JavaScript from Apple Events) with the check done. After that, `fetch()` from the tab works. Scorecard pages sometimes need a second check. Leaderboard columns differ by site, so read the header row first.
 
 ## Decisions from Sawyer (see review.csv)
@@ -42,4 +42,5 @@
   - Verified: Carolina's CSVs, dashboard data and dist/index.html are byte-identical between old and new code.
 - player.json: names, USA styling, ERAS = Pro tours / College / Junior, tier labels, U.S. Olympics wording, hidden sections (language toggle, CC vs Sawyer tab, national team, coverage, Rolex inbox, week ahead, tour status, ranking history, 2027 tracker, part of the game, travel, situations, field strength, Predictor tab); Olympics moved below match play.
 - Merges: manual rows that match a WAGR event (U.S. Girls' Junior 2017/2019) enrich it; IWO 2024 cards attach to man-2024-il-womens-open; BlueGolf rows that match WAGR (Chick Evans 2016) are skipped; the 2019 Women's Western total is overridden to 153.
-- Still to do: Junior Worlds (2) and NXXT (3) hole-by-hole cards (need the BlueGolf human check on scorecard pages); WAPT/NXXT course locations and map pins (geocode); weather; ratings/model (Predictor hidden until then).
+- Junior Worlds 2014/2015 and NXXT Alaqua, Bobby Jones and Lake Jovita South cards added 2 Dec (2015 Junior Worlds course: The Heights Golf Club).
+- Still to do: WAPT/NXXT course locations and map pins (geocode); weather; ratings/model (Predictor hidden until then).
