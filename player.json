@@ -239,6 +239,11 @@
         "app.js",
         "r.gir != null ? `${r.gir}/18` : '—'",
         "r.gir != null ? `${r.gir}/${r.s.split(',').length}` : '—'"
+      ],
+      [
+        "index.html",
+        "Her next start on one card: course fit, the field, the simulated result and the forecast once it is within range.",
+        "Her next start on one card: the courses she may play, what they have hosted, and the weather."
       ]
     ],
     "hide": [
@@ -247,7 +252,6 @@
       "team",
       "coverage",
       "rolexsave",
-      "week",
       "status",
       "ranking",
       "tracker",
@@ -296,6 +300,10 @@
         "matchplay"
       ]
     ],
-    "css": "/* USA: navy leads, flag red accents, white */\n:root{--red:light-dark(#0a3161,#4371c4);--red-deep:light-dark(#061d3b,#0a2a55);--gold:#c8102e;--gold-ink:light-dark(#b31942,#ff7b8c);\n--under:light-dark(#b31942,#ff6b7f);--m1:light-dark(#d9e2f1,#16233a);--m2:light-dark(#9fb6dd,#244171);--m3:light-dark(#3f69b5,#3f69b5);--m4:light-dark(#0a3161,#a9c4f2);\n--era-pro:light-dark(#b31942,#ff6b7f);--era-col:light-dark(#0a3161,#7fa6e6);--era-jun:light-dark(#6f819c,#aab8cc);--era-ama:light-dark(#2f3a44,#c9d1d9)}\n.mast{background:linear-gradient(180deg,#0a3161 0%,#061d3b 100%)}\n.mast::after{height:9px;background:linear-gradient(#b31942 0 33.3%,#fff 33.3% 66.6%,#b31942 66.6%)}\n.tick .k,.board-head span:last-child{color:#c9d6ee}\n.bug .first{color:#0a3161}\n.bug img{aspect-ratio:auto;object-fit:contain;height:auto;border-color:#b31942}\n.flag{background:linear-gradient(90deg,#0a3161 0 42%,transparent 42%) top left/100% 54% no-repeat,repeating-linear-gradient(#b31942 0 1.385px,#fff 1.385px 2.77px)}\n.hm.car{background:color-mix(in srgb,#0a3161 16%,transparent)}\nfooter::before{background:linear-gradient(90deg,#b31942 0 50%,#0a3161 50%)}\n.olybar .zone,.ladderbar .z1{background:rgba(10,49,97,.30)}.olybar .zone.z2,.ladderbar .z2{background:rgba(10,49,97,.14)}.ladderbar .z3{background:rgba(179,25,66,.12)}\n/* no black: navy ink and cool blue-grey neutrals */\n:root{--bg:light-dark(#ffffff,#0c1f3f);--paper:light-dark(#f1f4f9,#11284f);--plate:light-dark(#ffffff,#15305c);--ink:light-dark(#0a2342,#f2f5fa);--muted:light-dark(#4c5b73,#b7c4da);--rule:light-dark(#d3dbe7,#2c4a7a);--land:light-dark(#e2e8f1,#1d3a6a)}\n.bug{color:#0a2342}.bug .meta{color:#3d4d66}.tick{background:rgba(255,255,255,.06)}.dlg{background:rgba(6,29,59,.6)}\n/* dark mode: deep blue, never black */\n@media (prefers-color-scheme:dark){.mast{background:linear-gradient(180deg,#123a73 0%,#0a2a55 100%)}}\n:root[data-theme=dark] .mast{background:linear-gradient(180deg,#123a73 0%,#0a2a55 100%)}"
+    "css": "/* USA: navy leads, flag red accents, white */\n:root{--red:light-dark(#0a3161,#4371c4);--red-deep:light-dark(#061d3b,#0a2a55);--gold:#c8102e;--gold-ink:light-dark(#b31942,#ff7b8c);\n--under:light-dark(#b31942,#ff6b7f);--m1:light-dark(#d9e2f1,#16233a);--m2:light-dark(#9fb6dd,#244171);--m3:light-dark(#3f69b5,#3f69b5);--m4:light-dark(#0a3161,#a9c4f2);\n--era-pro:light-dark(#b31942,#ff6b7f);--era-col:light-dark(#0a3161,#7fa6e6);--era-jun:light-dark(#6f819c,#aab8cc);--era-ama:light-dark(#2f3a44,#c9d1d9)}\n.mast{background:linear-gradient(180deg,#0a3161 0%,#061d3b 100%)}\n.mast::after{height:9px;background:linear-gradient(#b31942 0 33.3%,#fff 33.3% 66.6%,#b31942 66.6%)}\n.tick .k,.board-head span:last-child{color:#c9d6ee}\n.bug .first{color:#0a3161}\n.bug img{aspect-ratio:auto;object-fit:contain;height:auto;border-color:#b31942}\n.flag{background:linear-gradient(90deg,#0a3161 0 42%,transparent 42%) top left/100% 54% no-repeat,repeating-linear-gradient(#b31942 0 1.385px,#fff 1.385px 2.77px)}\n.hm.car{background:color-mix(in srgb,#0a3161 16%,transparent)}\nfooter::before{background:linear-gradient(90deg,#b31942 0 50%,#0a3161 50%)}\n.olybar .zone,.ladderbar .z1{background:rgba(10,49,97,.30)}.olybar .zone.z2,.ladderbar .z2{background:rgba(10,49,97,.14)}.ladderbar .z3{background:rgba(179,25,66,.12)}\n/* no black: navy ink and cool blue-grey neutrals */\n:root{--bg:light-dark(#ffffff,#0c1f3f);--paper:light-dark(#f1f4f9,#11284f);--plate:light-dark(#ffffff,#15305c);--ink:light-dark(#0a2342,#f2f5fa);--muted:light-dark(#4c5b73,#b7c4da);--rule:light-dark(#d3dbe7,#2c4a7a);--land:light-dark(#e2e8f1,#1d3a6a)}\n.bug{color:#0a2342}.bug .meta{color:#3d4d66}.tick{background:rgba(255,255,255,.06)}.dlg{background:rgba(6,29,59,.6)}\n/* dark mode: deep blue, never black */\n@media (prefers-color-scheme:dark){.mast{background:linear-gradient(180deg,#123a73 0%,#0a2a55 100%)}}\n:root[data-theme=dark] .mast{background:linear-gradient(180deg,#123a73 0%,#0a2a55 100%)}",
+    "scripts": [
+      "week-course.js"
+    ],
+    "week_ahead": "raw/week_ahead.json"
   }
 }
