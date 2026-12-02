@@ -1,0 +1,158 @@
+{
+ "_about": "Where each event was played, for the map. event_course: courses for events whose source gave only a country. course_location: the town for courses whose source gave no town. coords: map pins per course (copied from Carolina's venues.json where the course is the same; the build fills the rest from OpenStreetMap).",
+ "event_course": {
+  "wagr-38545": {
+   "course": "River Forest Country Club",
+   "location": "Elmhurst, IL",
+   "src": "womenswesternamateur.com history"
+  },
+  "wagr-54840": {
+   "course": "Royal Melbourne Country Club",
+   "location": "Long Grove, IL",
+   "src": "womenswesternamateur.com history"
+  },
+  "wagr-61758": {
+   "course": "Prestwick Country Club",
+   "location": "Frankfort, IL",
+   "src": "womenswesternamateur.com history"
+  },
+  "wagr-66857": {
+   "course": "Park Ridge Country Club",
+   "location": "Park Ridge, IL",
+   "src": "womenswesternamateur.com history"
+  },
+  "wagr-75538": {
+   "course": "Sunset Ridge Country Club",
+   "location": "Northfield, IL",
+   "src": "womenswesternamateur.com history"
+  },
+  "wagr-224739": {
+   "course": "White Eagle Golf Club",
+   "location": "Naperville, IL",
+   "src": "womenswesternamateur.com history"
+  },
+  "wagr-234626": {
+   "course": "Onwentsia Club",
+   "location": "Lake Forest, IL",
+   "src": "womenswesternamateur.com history"
+  },
+  "wagr-259053": {
+   "course": "Red Run Golf Club",
+   "location": "Royal Oak, MI",
+   "src": "womenswesternamateur.com history"
+  },
+  "wagr-253460": {
+   "course": "Lancaster Country Club",
+   "location": "Lancaster, PA",
+   "src": "USGA / NBC Sports U.S. Women's Open venues"
+  },
+  "wagr-67150": {
+   "course": "Westchester Country Club",
+   "location": "Rye, NY",
+   "src": "USGA"
+  },
+  "wagr-225230": {
+   "course": "Bel-Air Country Club",
+   "location": "Los Angeles, CA",
+   "src": "USGA fast facts 2023"
+  },
+  "wagr-235173": {
+   "course": "Southern Hills Country Club",
+   "location": "Tulsa, OK",
+   "src": "USGA (also in Carolina's dashboard)"
+  },
+  "wagr-259647": {
+   "course": "Bandon Dunes Golf Resort (Bandon Dunes)",
+   "location": "Bandon, OR",
+   "src": "USGA fast facts 2025"
+  },
+  "wagr-258039": {
+   "course": "The Grove Country Club",
+   "location": "Long Grove, IL",
+   "src": "CDGA 92nd Illinois State Women's Amateur"
+  }
+ },
+ "course_location": {
+  "Arlington Lakes GC": "Arlington Heights, IL",
+  "Bloomingdale Golf Club": "Bloomingdale, IL",
+  "Bonnie Dundee GC": "Carpentersville, IL",
+  "Broken Arrow GC- Sou/Eas": "Lockport, IL",
+  "Buffalo Grove GC": "Buffalo Grove, IL",
+  "Cog Hill Golf & CC - #1": "Lemont, IL",
+  "Countryside GC": "Mundelein, IL",
+  "Crystal Woods": "Woodstock, IL",
+  "Deerfield GC": "Riverwoods, IL",
+  "Deerpath Golf Course": "Lake Forest, IL",
+  "Foss Park GC": "North Chicago, IL",
+  "Glendale Lakes GC": "Glendale Heights, IL",
+  "Glenview Park Golf Club": "Glenview, IL",
+  "Golf Club of Illinois": "Algonquin, IL",
+  "Highland Park": "Highland Park, IL",
+  "Highlands of Elgin GC": "Elgin, IL",
+  "Inverness GC": "Inverness, IL",
+  "Kenosha CC": "Kenosha, WI",
+  "Knollwood Club": "Lake Forest, IL",
+  "Lake Barrington Shores": "Lake Barrington, IL",
+  "Lake Bluff Golf Club": "Lake Bluff, IL",
+  "Maple Meadows GC": "Wood Dale, IL",
+  "Medinah CC": "Medinah, IL",
+  "Mill Creek Golf Club": "Geneva, IL",
+  "Mistwood GC": "Romeoville, IL",
+  "Nickol Knoll": "Arlington Heights, IL",
+  "Old Orchard CC": "Mount Prospect, IL",
+  "Pine Meadow GC": "Mundelein, IL",
+  "Preserve at Oak Meadows": "Addison, IL",
+  "Ravisloe CC": "Homewood, IL",
+  "Springbrook GC": "Naperville, IL",
+  "St. Andrews G & CC": "West Chicago, IL",
+  "The Hawk Country Club": "St. Charles, IL",
+  "White Pines GC": "Bensenville, IL",
+  "Wilmette GC": "Wilmette, IL",
+  "Winnetka GC": "Winnetka, IL",
+  "Zigfield Troy GC": "Woodridge, IL",
+  "Grand Cypress GC New": "Orlando, FL",
+  "Shadow Wood CC North": "Estero, FL",
+  "Contraband Bayou GC": "Lake Charles, LA",
+  "Links on the Bayou": "Alexandria, LA",
+  "Beau Pre CC": "Natchez, MS",
+  "Abilene CC": "Abilene, TX",
+  "Indian Springs - River": "Broken Arrow, OK",
+  "Grapevine GC - Pecan/Mockingbird": "Grapevine, TX",
+  "Whitmoor - South": "St. Louis, MO",
+  "Metamora Fields GC": "Metamora, IL",
+  "Crystal Mt. - Mt. Ridge": "Thompsonville, MI",
+  "Texarkana CC": "Texarkana, AR",
+  "Todd Creek GC": "Denver, CO",
+  "Rolling Hills CC": "Wichita, KS"
+ },
+ "coords": {
+  "Onwentsia Club": [
+   42.25,
+   -87.85
+  ],
+  "Columbia Edgewater Country Club": [
+   45.584,
+   -122.617
+  ],
+  "Bandon Dunes Golf Resort (Bandon Dunes)": [
+   43.188,
+   -124.392
+  ],
+  "Southern Hills Country Club": [
+   36.068,
+   -95.957
+  ],
+  "Albany Golf Club": [
+   25.006,
+   -77.482
+  ],
+  "Bryan Park Champions Course": [
+   36.196,
+   -79.733
+  ],
+  "Mistwood Golf Club": [
+   41.636,
+   -88.106
+  ]
+ }
+}
