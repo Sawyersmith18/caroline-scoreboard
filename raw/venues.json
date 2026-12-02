@@ -360,6 +360,16 @@
    "course": "Shadow Wood Preserve",
    "location": "Fort Myers, FL",
    "src": "Kentucky Athletics (2025 tri-match)"
+  },
+  "wagr-68946": {
+   "course": "Pine Meadow GC",
+   "location": "Mundelein, IL",
+   "src": "Minnesota Athletics (2021 Illinois State Women's Amateur)"
+  },
+  "wagr-231064": {
+   "course": "Sun City Riverview Golf Course",
+   "location": "Sun City, AZ",
+   "src": "AmateurGolf.com (Cactus Collegiate Challenge course)"
   }
  },
  "course_location": {
