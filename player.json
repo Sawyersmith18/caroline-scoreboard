@@ -214,6 +214,31 @@
         "index.html",
         "every dot is a course she played, gold where she won.",
         "every dot is a course she played, red where she won."
+      ],
+      [
+        "app.js",
+        "const indiv = (r) => !r.team;",
+        "const indiv = (r) => !r.team && !r.n9;   // 9-hole rounds stay out of 18-hole stats\nconst as18 = (r) => (r.s || !r.s9 ? r : { ...r, p: r.p9, s: r.s9, y: r.y9 });"
+      ],
+      [
+        "app.js",
+        "(roundsBy.get(e.id) || []).some((r) => r.s);",
+        "(roundsBy.get(e.id) || []).some((r) => r.s || r.s9);"
+      ],
+      [
+        "app.js",
+        "const rs = (roundsBy.get(scSel) || []).filter((r) => r.s).sort((a, b) => a.rn - b.rn);",
+        "const rs = (roundsBy.get(scSel) || []).filter((r) => r.s || r.s9).map(as18).sort((a, b) => a.rn - b.rn);"
+      ],
+      [
+        "app.js",
+        "const cols = [1, 2, 3, 4, 5, 6, 7, 8, 9, 'OUT', 10, 11, 12, 13, 14, 15, 16, 17, 18, 'IN', 'TOT'];",
+        "const cols = rs.length && rs.every((r) => r.s.split(',').length === 9) ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 'TOT'] : [1, 2, 3, 4, 5, 6, 7, 8, 9, 'OUT', 10, 11, 12, 13, 14, 15, 16, 17, 18, 'IN', 'TOT'];"
+      ],
+      [
+        "app.js",
+        "r.gir != null ? `${r.gir}/18` : '—'",
+        "r.gir != null ? `${r.gir}/${r.s.split(',').length}` : '—'"
       ]
     ],
     "hide": [
