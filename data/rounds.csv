@@ -1,0 +1,390 @@
+event_id,round,date,course,team_score,par,score,to_par,front,back,eagles,birdies,pars,bogeys,doubles_plus,putts,fairways,fairways_possible,gir,sg_total,sg_ott,sg_app,sg_arg,sg_putt,holes_available,source,source_url
+wagr-259647,1,2025-08-04,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-259647,2,2025-08-05,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-259253,1,2025-07-22,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-259253,2,2025-07-23,,,,68,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-259253,3,2025-07-24,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-259053,1,2025-07-14,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-259053,2,2025-07-15,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-258490,1,2025-06-24,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-258490,2,2025-06-25,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-258039,1,2025-06-16,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-258039,2,2025-06-17,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-258039,3,2025-06-18,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-258038,1,2025-06-11,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-258038,2,2025-06-12,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-258038,3,2025-06-13,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-258038,4,2025-06-14,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-257775,1,2025-05-29,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-257775,2,2025-05-30,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-257775,3,2025-05-31,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-263740,1,2025-05-05,Keene Trace GC - Champion Trace Course,,72,74,2,37,37,0,2,12,4,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-263740,2,2025-05-06,Keene Trace GC - Champion Trace Course,,72,72,0,33,39,1,2,11,4,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-263740,3,2025-05-07,Keene Trace GC - Champion Trace Course,,72,68,-4,33,35,0,4,14,0,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256865,1,2025-04-18,Bulle Rock GC,,72,75,3,39,36,0,0,15,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256865,2,2025-04-19,Bulle Rock GC,,72,76,4,38,38,0,2,10,6,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256865,3,2025-04-20,Bulle Rock GC,,72,71,-1,35,36,0,4,11,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256714,1,2025-04-12,Ohio State University GC - Scarlet,,72,77,5,36,41,0,3,7,8,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256714,2,2025-04-13,Ohio State University GC - Scarlet,,72,75,3,37,38,0,3,10,4,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256714,3,2025-04-13,Ohio State University GC - Scarlet,,72,75,3,36,39,0,2,11,5,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256223,1,2025-03-21,Seminole Legacy GC,,72,75,3,36,39,0,3,9,6,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256223,2,2025-03-22,Seminole Legacy GC,,72,71,-1,33,38,1,3,10,4,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256223,3,2025-03-23,Seminole Legacy GC,,72,69,-3,33,36,0,6,9,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-262912,1,2025-03-10,Wigwam Resort - Blue,,70,73,3,36,37,0,4,9,4,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-262912,2,2025-03-11,Wigwam Resort - Blue,,70,72,2,36,36,0,2,12,4,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-262912,3,2025-03-12,Wigwam Resort - Blue,,70,68,-2,34,34,0,5,10,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256031,1,2025-02-24,GC Of Houston - Tournament,,72,71,-1,35,36,0,3,13,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256031,2,2025-02-25,GC Of Houston - Tournament,,72,71,-1,36,35,0,6,8,3,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-256031,3,2025-02-25,GC Of Houston - Tournament,,72,73,1,35,38,0,2,14,1,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-255787,1,2025-02-02,Eagle Creek GC Orlando,,72,75,3,37,38,0,0,15,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-255787,2,2025-02-03,Eagle Creek GC Orlando,,72,69,-3,34,35,0,4,13,1,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-255787,3,2025-02-04,Eagle Creek GC Orlando,,72,70,-2,34,36,0,4,13,0,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231064,1,2024-12-28,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-231064,2,2024-12-29,,,,70,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-231064,3,2024-12-30,,,,70,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-236615,1,2024-10-21,Old Waverly GC,,72,77,5,41,36,0,1,11,6,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-236615,2,2024-10-22,Old Waverly GC,,72,79,7,37,42,0,2,10,3,3,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-236615,3,2024-10-23,Old Waverly GC,,72,71,-1,36,35,0,1,17,0,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-254079,1,2024-10-07,Medinah CC - No. 2,,72,75,3,37,38,0,3,10,4,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-254079,2,2024-10-08,Medinah CC - No. 2,,72,68,-4,33,35,0,6,10,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-254079,3,2024-10-08,Medinah CC - No. 2,,72,69,-3,35,34,0,5,11,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-254062,1,2024-09-08,Champions Trace GC,,72,80,8,38,42,0,2,9,5,2,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-254062,2,2024-09-09,Champions Trace GC,,72,70,-2,33,37,1,2,13,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-254062,3,2024-09-10,Champions Trace GC,,72,80,8,37,43,0,2,8,6,2,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-235773,1,2024-09-02,Birck Boilermaker GC - Kampen,,72,74,2,36,38,0,0,16,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-235773,2,2024-09-03,Birck Boilermaker GC - Kampen,,72,74,2,40,34,0,4,10,2,2,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-235773,3,2024-09-03,Birck Boilermaker GC - Kampen,,72,77,5,38,39,0,1,11,6,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-235173,1,2024-08-05,,,,82,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-235173,2,2024-08-06,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-234626,1,2024-07-15,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-234626,2,2024-07-16,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-234421,1,2024-06-23,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-234421,2,2024-06-24,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-253460,1,2024-05-30,,,,80,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-253460,2,2024-05-31,,,,80,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-253324,1,2024-05-06,Forest Akers GC - West,,72,72,0,34,38,1,1,13,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-253324,2,2024-05-07,Forest Akers GC - West,,72,70,-2,34,36,0,4,12,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-253324,3,2024-05-08,Forest Akers GC - West,,72,72,0,36,36,0,3,12,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-232610,1,2024-04-19,Bulle Rock GC,,72,73,1,33,40,0,3,11,4,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-232610,2,2024-04-20,Bulle Rock GC,,72,71,-1,35,36,0,6,7,5,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-232610,3,2024-04-21,Bulle Rock GC,,72,67,-5,33,34,0,5,13,0,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-232455,1,2024-04-13,Ohio State University GC - Scarlet,,72,73,1,38,35,0,3,11,4,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-232455,2,2024-04-14,Ohio State University GC - Scarlet,,72,76,4,40,36,0,3,9,5,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-232455,3,2024-04-14,Ohio State University GC - Scarlet,,72,79,7,41,38,0,0,12,5,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231988,1,2024-03-15,Seminole Legacy GC,,72,75,3,36,39,0,2,12,3,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231988,2,2024-03-16,Seminole Legacy GC,,72,75,3,39,36,0,1,13,4,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231988,3,2024-03-17,Seminole Legacy GC,,72,79,7,40,39,0,2,9,5,2,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231831,1,2024-02-26,GC Of Houston - Tournament,,72,69,-3,35,34,1,4,10,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231831,2,2024-02-27,GC Of Houston - Tournament,,72,77,5,39,38,0,1,12,4,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231831,3,2024-02-27,GC Of Houston - Tournament,,72,73,1,41,32,0,6,8,2,2,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231612,1,2024-02-05,Osprey Point GC - Raven/Falcon,,72,74,2,35,39,0,1,14,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231612,2,2024-02-06,Osprey Point GC - Raven/Falcon,,72,75,3,36,39,0,3,11,2,2,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231612,3,2024-02-06,Osprey Point GC - Raven/Falcon,,72,77,5,38,39,1,0,11,5,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-231369,1,2024-01-04,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-231369,2,2024-01-05,,,,81,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-226470,1,2023-10-23,Old Waverly GC,,72,68,-4,35,33,0,5,12,1,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-226470,2,2023-10-24,Old Waverly GC,,72,77,5,38,39,0,3,8,6,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-226470,3,2023-10-25,Old Waverly GC,,72,70,-2,36,34,0,5,10,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-226103,1,2023-10-06,Princess Anne Country Club,,70,75,5,39,36,0,1,12,4,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-226103,2,2023-10-07,Princess Anne Country Club,,70,76,6,41,35,0,0,13,4,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-226103,3,2023-10-08,Princess Anne Country Club,,70,77,7,39,38,0,0,11,7,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-230313,1,2023-09-25,Inverness Club,,72,73,1,35,38,0,1,15,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-230313,2,2023-09-26,Inverness Club,,72,74,2,37,37,0,1,15,1,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-230313,3,2023-09-26,Inverness Club,,72,72,0,36,36,0,4,10,4,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-225962,1,2023-09-17,University Ridge Golf Course,,72,77,5,37,40,0,3,8,6,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-225962,2,2023-09-18,University Ridge Golf Course,,72,75,3,35,40,0,2,12,3,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-225962,3,2023-09-19,University Ridge Golf Course,,72,76,4,38,38,0,2,11,4,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-230044,1,2023-09-04,Birck Boilermaker GC - Kampen,,72,72,0,35,37,0,2,14,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-230044,2,2023-09-05,Birck Boilermaker GC - Kampen,,72,73,1,37,36,0,1,15,2,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-230044,3,2023-09-05,Birck Boilermaker GC - Kampen,,72,77,5,39,38,0,2,10,5,1,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+wagr-225230,1,2023-08-07,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-225230,2,2023-08-08,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-224802,1,2023-07-24,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-224802,2,2023-07-25,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-224802,3,2023-07-26,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-224739,1,2023-07-17,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-224739,2,2023-07-18,,,,81,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-227891,1,2023-02-13,Albany Golf Club,,72,79,7,43,36,1,2,7,5,3,,,,,,,,,,Y,Golfstat scorecards,https://results.golfstat.com/public/leaderboards/gsnav.cfm?pg=player&tid=26749
+wagr-227891,2,2023-02-14,Albany Golf Club,,72,77,5,41,36,0,0,15,2,1,,,,,,,,,,Y,Golfstat scorecards,https://results.golfstat.com/public/leaderboards/gsnav.cfm?pg=player&tid=26749
+wagr-227891,3,2023-02-15,Albany Golf Club,,72,83,11,47,36,0,2,7,6,3,,,,,,,,,,Y,Golfstat scorecards,https://results.golfstat.com/public/leaderboards/gsnav.cfm?pg=player&tid=26749
+wagr-221810,1,2023-01-04,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-221810,2,2023-01-05,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-221810,3,2023-01-06,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-77364,1,2022-09-26,Grandover Resort (Women's East),,72,79,7,39,40,0,1,10,6,1,,,,,,,,,,Y,Golfstat scorecards,https://results.golfstat.com/public/leaderboards/gsnav.cfm?pg=player&tid=26838
+wagr-77364,2,2022-09-27,Grandover Resort (Women's East),,72,81,9,44,37,0,1,9,7,1,,,,,,,,,,Y,Golfstat scorecards,https://results.golfstat.com/public/leaderboards/gsnav.cfm?pg=player&tid=26838
+wagr-77364,3,2022-09-27,Grandover Resort (Women's East),,72,80,8,42,38,0,1,10,5,2,,,,,,,,,,Y,Golfstat scorecards,https://results.golfstat.com/public/leaderboards/gsnav.cfm?pg=player&tid=26838
+wagr-75538,1,2022-07-18,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-75538,2,2022-07-19,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-74829,1,2022-06-15,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-74829,2,2022-06-16,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-70814,1,2021-12-16,,,,78,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-70814,2,2021-12-17,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-70814,3,2021-12-18,,,,83,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-68375,1,2021-09-26,Bryan Park Champions Course,,72,82,10,45,37,0,1,10,5,2,,,,,,,,,,Y,Golfstat scorecards,https://results.golfstat.com/public/leaderboards/gsnav.cfm?pg=player&tid=23487
+wagr-68375,2,2021-09-27,Bryan Park Champions Course,,72,71,-1,36,35,0,3,13,2,0,,,,,,,,,,Y,Golfstat scorecards,https://results.golfstat.com/public/leaderboards/gsnav.cfm?pg=player&tid=23487
+wagr-68375,3,2021-09-28,Bryan Park Champions Course,,72,75,3,37,38,0,2,11,5,0,,,,,,,,,,Y,Golfstat scorecards,https://results.golfstat.com/public/leaderboards/gsnav.cfm?pg=player&tid=23487
+wagr-67150,1,2021-08-02,,,,79,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-67150,2,2021-08-03,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-66857,1,2021-07-19,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-66857,2,2021-07-20,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-66558,1,2021-06-28,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-66558,2,2021-06-29,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-66558,3,2021-06-30,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-68786,1,2021-06-02,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-68786,2,2021-06-03,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-68786,3,2021-06-04,,,,69,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-61758,1,2020-07-20,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-61758,2,2020-07-21,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-61476,1,2020-07-06,,,,80,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-61476,2,2020-07-07,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-61476,3,2020-07-08,,,,72,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-64086,1,2020-05-25,,,,78,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-64086,2,2020-05-26,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-64086,3,2020-05-27,,,,78,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-59372,1,2020-01-03,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-59372,2,2020-01-04,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-59372,3,2020-01-05,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-52142,1,2019-12-28,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-52142,2,2019-12-29,,,,80,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-52142,3,2019-12-30,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-55131,1,2019-08-30,,,,82,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-55131,2,2019-08-31,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-55131,3,2019-09-01,,,,80,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-57961,1,2019-08-06,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-57961,2,2019-08-07,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-57961,3,2019-08-08,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54986,1,2019-07-22,SentryWorld,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54986,2,2019-07-23,SentryWorld,,,79,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-55057,1,2019-07-09,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-55057,2,2019-07-10,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54898,1,2019-07-02,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54898,2,2019-07-03,,,,68,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54898,3,2019-07-04,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54854,1,2019-06-18,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54854,2,2019-06-19,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54854,3,2019-06-20,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54582,1,2019-01-19,,,,81,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54582,2,2019-01-20,,,,89,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54582,3,2019-01-21,,,,82,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-41194,1,2018-12-28,,,,79,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-41194,2,2018-12-29,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-41194,3,2018-12-30,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44138,1,2018-09-01,,,,81,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44138,2,2018-09-02,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44138,3,2018-09-03,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44049,1,2018-08-06,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44049,2,2018-08-07,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44049,3,2018-08-08,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44056,1,2018-07-09,,,,69,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44056,2,2018-07-10,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44056,3,2018-07-11,,,,69,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-44056,4,2018-07-12,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-43913,1,2018-07-02,,,,83,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-43913,2,2018-07-03,,,,82,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-43913,3,2018-07-04,,,,79,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-43824,1,2018-06-12,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-43824,2,2018-06-13,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-43824,3,2018-06-14,,,,71,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-43886,1,2018-06-04,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-43886,2,2018-06-05,,,,78,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-43886,3,2018-06-06,,,,70,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-38898,1,2017-09-01,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-38898,2,2017-09-02,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-38898,3,2017-09-03,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-38716,1,2017-07-24,Boone Valley Golf Club,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-38716,2,2017-07-25,Boone Valley Golf Club,,,81,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-38545,1,2017-06-12,,,,82,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-38545,2,2017-06-13,,,,77,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-38189,1,2017-01-04,,,,82,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-38189,2,2017-01-05,,,,81,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-32143,1,2016-07-25,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-32143,2,2016-07-26,,,,76,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+clippd-233525,1,2025-01-20,Shadow Wood CC - Preserve,,72,71,-1,34,37,0,4,11,3,0,,,,,,,,,,Y,Clippd Scoreboard,https://scoreboard.clippd.com/players/12006
+bg-ijga19135,1,2019-06-10,The Hawk Country Club,,,83,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga19/event/ijga19135/contest/1/leaderboard.htm
+bg-ijga1988,1,2019-06-12,,,73,70,-3,34,36,0,5,11,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga19/event/ijga1988/contest/9/leaderboard.htm
+bg-ijga1911,1,2019-06-24,,,71,76,5,39,37,0,3,10,2,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga19/event/ijga1911/contest/1/leaderboard.htm
+bg-ijga1911,2,2019-06-25,,,71,74,3,36,38,0,1,13,4,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga19/event/ijga1911/contest/1/leaderboard.htm
+bg-ijga1830,1,2018-05-19,Maple Meadows GC,,,72,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga18/event/ijga1830/contest/17/leaderboard.htm
+bg-ijga1830,2,2018-05-20,Maple Meadows GC,,,76,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga18/event/ijga1830/contest/17/leaderboard.htm
+bg-ijga1874,1,2018-06-23,Pine Meadow GC,,,71,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga18/event/ijga1874/contest/36/leaderboard.htm
+bg-ijga17124,1,2017-05-15,Medinah CC,,,79,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga17/event/ijga17124/contest/5/leaderboard.htm
+bg-ijga17124,2,2017-05-15,Medinah CC,,,76,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga17/event/ijga17124/contest/5/leaderboard.htm
+bg-ijga175,1,2017-07-06,Gold,,70,70,0,35,35,0,2,14,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga17/event/ijga175/contest/5/leaderboard.htm
+bg-ijga175,2,2017-07-07,Gold,,70,73,3,37,36,0,2,11,5,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga17/event/ijga175/contest/5/leaderboard.htm
+bg-ijga166,1,2016-04-16,2016 MAJGT Girls,,70,78,8,38,40,0,2,9,6,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga166/contest/4/leaderboard.htm
+bg-ijga166,2,2016-04-17,2016 MAJGT Girls,,70,81,11,38,43,0,1,9,7,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga166/contest/4/leaderboard.htm
+bg-ijga1650,1,2016-04-30,White Pines GC,,,73,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1650/contest/10/leaderboard.htm
+bg-ijga1645,1,2016-05-09,Medinah CC,,,75,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1645/contest/4/leaderboard.htm
+bg-ijga1645,2,2016-05-09,Medinah CC,,,73,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1645/contest/4/leaderboard.htm
+bg-ijga1641,1,2016-05-21,Maple Meadows GC,,,73,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1641/contest/10/leaderboard.htm
+bg-ijga1641,2,2016-05-22,Maple Meadows GC,,,75,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1641/contest/10/leaderboard.htm
+bg-ijga1673,1,2016-06-03,,,71,77,6,38,39,0,1,11,5,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1673/contest/7/leaderboard.htm
+bg-ijga1611,1,2016-07-07,2016 MAJGT Girls,,70,76,6,38,38,0,3,7,7,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1611/contest/16/leaderboard.htm
+bg-ijga1611,2,2016-07-08,2016 MAJGT Girls,,70,79,9,37,42,0,3,6,7,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1611/contest/16/leaderboard.htm
+bg-ijga1660,1,2016-07-11,2015 IJGA Girls,,72,79,7,39,40,0,0,12,5,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1660/contest/10/leaderboard.htm
+bg-ijga1648,1,2016-07-18,Deerfield GC,,,80,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1648/contest/10/leaderboard.htm
+bg-ijga1648,2,2016-07-19,Deerfield GC,,,74,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1648/contest/10/leaderboard.htm
+bg-ijga16217,1,2016-07-21,Highland Park,,,80,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga16217/contest/7/leaderboard.htm
+bg-ijga16217,2,2016-07-22,Highland Park,,,78,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga16217/contest/7/leaderboard.htm
+bg-ijga1687,1,2016-08-04,,,71,74,3,36,38,0,2,11,5,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga1687/contest/4/leaderboard.htm
+bg-ijga16138,1,2016-08-08,2015 IJGA Girls POY,,72,75,3,37,38,0,2,11,5,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga16138/contest/13/leaderboard.htm
+bg-ijga16138,2,2016-08-08,2015 IJGA Girls POY,,72,80,8,43,37,0,3,5,9,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga16/event/ijga16138/contest/13/leaderboard.htm
+bg-ijga1575,1,2015-04-18,,,72,91,19,45,46,0,0,5,9,4,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1575/contest/4/leaderboard.htm
+bg-ijga1575,2,2015-04-19,,,72,74,2,39,35,0,3,11,3,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1575/contest/4/leaderboard.htm
+bg-ijga152,1,2015-05-02,2015 JES White,,71,77,6,40,37,0,1,11,5,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga152/contest/7/leaderboard.htm
+bg-ijga152,2,2015-05-03,2015 JES White,,71,84,13,41,43,0,0,9,5,4,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga152/contest/7/leaderboard.htm
+bg-ijga1526,1,2015-05-16,Preserve at Oak Meadows,,,76,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1526/contest/4/leaderboard.htm
+bg-ijga1526,2,2015-05-17,Preserve at Oak Meadows,,,80,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1526/contest/4/leaderboard.htm
+bg-ijga1572,1,2015-05-30,,,71,95,24,48,47,0,0,4,6,8,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1572/contest/4/leaderboard.htm
+bg-ijga1572,2,2015-05-31,,,71,82,11,42,40,0,0,10,6,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1572/contest/4/leaderboard.htm
+bg-ijga157,1,2015-06-06,2014 Jr. Elite Girls,,72,80,8,39,41,0,2,8,6,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga157/contest/7/leaderboard.htm
+bg-ijga157,2,2015-06-07,2014 Jr. Elite Girls,,72,72,0,37,35,0,5,10,2,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga157/contest/7/leaderboard.htm
+bg-ijga15122,1,2015-06-10,2015 IJGA Girls YDP 12-13 Girls,,72,75,3,41,34,0,3,10,4,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga15122/contest/7/leaderboard.htm
+bg-ijga15123,1,2015-06-12,2015 YDP Girls 12-13,,72,78,6,41,37,0,1,11,5,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga15123/contest/1/leaderboard.htm
+bg-ijga1568,1,2015-07-01,,,70,84,14,44,40,0,0,7,8,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1568/contest/4/leaderboard.htm
+bg-ijga1568,2,2015-07-02,,,70,77,7,40,37,0,2,9,5,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1568/contest/4/leaderboard.htm
+bg-ijga1540,1,2015-07-07,,,70,79,9,43,36,1,0,6,11,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1540/contest/37/leaderboard.htm
+bg-ijga154,1,2015-07-20,2015 FJES White,,72,82,10,41,41,0,1,9,5,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga154/contest/13/leaderboard.htm
+bg-ijga154,2,2015-07-21,2015 FJES White,,72,75,3,37,38,0,3,10,4,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga154/contest/13/leaderboard.htm
+bg-ijga1564,1,2015-07-23,2015 Girls 12-18 Kenosha Classic,,70,84,14,39,45,0,0,9,7,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1564/contest/4/leaderboard.htm
+bg-ijga1564,2,2015-07-24,2015 Girls 12-18 Kenosha Classic,,70,77,7,40,37,0,3,8,4,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1564/contest/4/leaderboard.htm
+bg-ijga1547,1,2015-07-28,White,,72,74,2,37,37,0,3,11,3,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1547/contest/50/leaderboard.htm
+bg-ijga1550,1,2015-08-03,,,72,72,0,38,34,0,4,11,2,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1550/contest/55/leaderboard.htm
+bg-ijga1510,1,2015-08-10,2012 White YDP Girls,,72,79,7,39,40,0,1,9,8,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1510/contest/4/leaderboard.htm
+bg-ijga1510,2,2015-08-11,2012 White YDP Girls,,72,75,3,36,39,0,2,11,5,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1510/contest/4/leaderboard.htm
+bg-ijga155,1,2015-09-26,2013 JES White,,70,77,7,38,39,0,3,6,8,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga155/contest/25/leaderboard.htm
+bg-ijga155,2,2015-09-27,2013 JES White,,70,74,4,37,37,0,4,8,5,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga155/contest/25/leaderboard.htm
+bg-ijga159,1,2015-10-10,2015 FJES White,,72,76,4,38,38,0,1,13,3,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga159/contest/25/leaderboard.htm
+bg-ijga159,2,2015-10-11,2015 FJES White,,72,77,5,38,39,0,2,10,5,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga159/contest/25/leaderboard.htm
+bg-ijga156,1,2015-10-17,,,71,75,4,37,38,0,1,12,5,0,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga156/contest/22/leaderboard.htm
+bg-ijga156,2,2015-10-18,,,71,79,8,38,41,0,3,7,6,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga156/contest/22/leaderboard.htm
+bg-ijga1559,1,2015-10-24,,,72,82,10,39,43,0,1,9,5,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1559/contest/4/leaderboard.htm
+bg-ijga1559,2,2015-10-25,,,72,80,8,39,41,0,0,12,5,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1559/contest/4/leaderboard.htm
+bg-ijga1558,1,2015-10-31,,,72,87,15,46,41,0,0,6,9,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1558/contest/4/leaderboard.htm
+bg-ijga1558,2,2015-11-01,,,72,80,8,39,41,0,1,9,7,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga15/event/ijga1558/contest/4/leaderboard.htm
+bg-majgt1415,1,2014-10-25,,,72,92,20,47,45,0,0,5,9,4,,,,,,,,,,Y,BlueGolf scorecards,https://majgt.bluegolf.com/bluegolf/majgt14/event/majgt1415/contest/4/leaderboard.htm
+bg-majgt1415,2,2014-10-26,Mistwood GC,,,45,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://majgt.bluegolf.com/bluegolf/majgt14/event/majgt1415/contest/4/leaderboard.htm
+bg-ijga1472,1,2014-05-17,Preserve at Oak Meadows,,,88,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1472/contest/4/leaderboard.htm
+bg-ijga1472,2,2014-05-18,Preserve at Oak Meadows,,,86,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1472/contest/4/leaderboard.htm
+bg-ijga1435,1,2014-05-31,2014 Jr. Elite Girls,,72,92,20,46,46,0,1,4,7,6,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1435/contest/19/leaderboard.htm
+bg-ijga1435,2,2014-06-01,2014 Jr. Elite Girls,,72,85,13,41,44,0,1,5,10,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1435/contest/19/leaderboard.htm
+bg-ijga1455,1,2014-06-13,2014 YDP Girls 12-13,,72,94,22,51,43,0,1,6,5,6,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1455/contest/16/leaderboard.htm
+bg-ijga1429,1,2014-06-16,,,70,90,20,44,46,0,0,5,9,4,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1429/contest/19/leaderboard.htm
+bg-ijga1429,2,2014-06-17,,,70,86,16,44,42,0,0,4,12,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1429/contest/19/leaderboard.htm
+bg-ijga1459,1,2014-06-20,2014 White YDP Girls,,72,92,20,46,46,0,0,4,9,5,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1459/contest/4/leaderboard.htm
+bg-ijga1483,1,2014-06-30,2012 YDP White,,72,92,20,49,43,0,0,5,8,5,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1483/contest/45/leaderboard.htm
+bg-ijga1485,1,2014-07-02,,,71,83,12,43,40,0,2,7,5,4,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1485/contest/1/leaderboard.htm
+bg-ijga1487,1,2014-07-08,,,70,82,12,41,41,0,1,7,7,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1487/contest/25/leaderboard.htm
+bg-ijga1494,1,2014-07-22,2014 YDP White,,72,85,13,45,40,0,2,8,2,6,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1494/contest/22/leaderboard.htm
+bg-ijga1496,1,2014-08-04,Deerfield GC,,,40,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1496/contest/43/leaderboard.htm
+bg-ijga1498,1,2014-08-06,,,69,78,9,41,37,0,0,10,7,1,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1498/contest/43/leaderboard.htm
+bg-ijga14102,1,2014-08-11,2012 YDP POY WHITE,,72,81,9,38,43,0,3,6,7,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga14102/contest/1/leaderboard.htm
+bg-ijga14102,2,2014-08-12,2012 YDP POY WHITE,,72,83,11,42,41,0,1,8,7,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga14102/contest/1/leaderboard.htm
+bg-ijga1432,1,2014-09-27,2013 JES White,,70,76,6,40,36,0,1,12,3,2,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1432/contest/10/leaderboard.htm
+bg-ijga1432,2,2014-09-28,2013 JES White,,70,82,12,44,38,0,1,7,7,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1432/contest/10/leaderboard.htm
+bg-ijga1434,1,2014-10-18,2012 FJES White,,71,85,14,42,43,0,0,7,8,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1434/contest/4/leaderboard.htm
+bg-ijga1434,2,2014-10-19,2012 FJES White,,71,87,16,38,49,0,1,5,8,4,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga14/event/ijga1434/contest/4/leaderboard.htm
+bg-ijga1352,1,2013-06-28,Zigfield Troy GC,,,45,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga1352/contest/7/leaderboard.htm
+bg-ijga1361,1,2013-07-12,Nickol Knoll,,,39,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga1361/contest/1/leaderboard.htm
+bg-ijga13105,1,2013-07-15,Arlington Lakes GC,,,51,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga13105/contest/1/leaderboard.htm
+bg-ijga1371,1,2013-07-22,Arlington Lakes GC,,,48,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga1371/contest/7/leaderboard.htm
+bg-ijga1392,1,2013-07-25,,,70,98,28,48,50,0,0,2,7,9,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga1392/contest/13/leaderboard.htm
+bg-ijga1359,1,2013-07-29,Twin Lakes,,,33,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga1359/contest/1/leaderboard.htm
+bg-ijga1395,1,2013-07-31,Old Orchard CC,,,50,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga1395/contest/13/leaderboard.htm
+bg-ijga1374,1,2013-08-05,,,72,103,31,51,52,0,0,2,7,9,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga1374/contest/16/leaderboard.htm
+bg-ijga13110,1,2013-08-12,2012 YDP POY SILVER,,72,108,36,53,55,0,0,1,5,12,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga13110/contest/7/leaderboard.htm
+bg-ijga13102,1,2013-09-28,2013 JES White,,70,98,28,50,48,0,0,4,6,8,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga13102/contest/19/leaderboard.htm
+bg-ijga13102,2,2013-09-29,2013 JES White,,70,97,27,46,51,0,0,3,5,10,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga13102/contest/19/leaderboard.htm
+bg-ijga13104,1,2013-10-19,2012 FJES White,,71,94,23,47,47,0,0,3,10,5,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga13104/contest/4/leaderboard.htm
+bg-ijga13104,2,2013-10-20,2012 FJES White,,71,90,19,44,46,0,0,4,11,3,,,,,,,,,,Y,BlueGolf scorecards,https://ijga.bluegolf.com/bluegolf/ijga13/event/ijga13104/contest/4/leaderboard.htm
+man-2014-iesa-state,1,2014-10-04,Kellogg Golf Course,,70,81,11,42,39,0,0,10,5,3,,,,,,,,,,Y,IESA state final results,https://www.iesa.org/activities/go/results_Individual_Girls.asp?Year=2014
+man-2015-iesa-sect,1,2015-09-26,Lake of the Woods Golf Course,,,82,,,,,,,,,,,,,,,,,,N,IESA sectional results,https://www.iesa.org/activities/go/results_Sectional_Indiv.asp?Year=2015&Gender=Girls
+man-2015-iesa-state,1,2015-10-03,Kellogg Golf Course,,70,70,0,37,33,0,6,6,6,0,,,,,,,,,,Y,IESA state final results,https://www.iesa.org/activities/go/results_Individual_Girls.asp?Year=2015
+man-2016-ihsa-reg,1,2016-10-05,,,,83,,,,,,,,,,,,,,,,,,N,IHSA regional results,https://www.ihsa.org/archive/gog/2016-17/2winner188106.htm
+man-2016-ihsa-sect,1,2016-10-10,Buffalo Grove Golf Club,,,76,,,,,,,,,,,,,,,,,,N,IHSA sectional results,https://www.ihsa.org/archive/gog/2016-17/2winner188077.htm
+man-2016-ihsa-state,1,2016-10-14,Hickory Point Golf Club,,72,77,5,38,39,0,1,13,2,2,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2016-17/2ires1.htm
+man-2016-ihsa-state,2,2016-10-15,Hickory Point Golf Club,,72,74,2,38,36,0,2,13,2,1,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2016-17/2ires2.htm
+man-2017-ihsa-reg,1,2017-10-04,,,,70,,,,,,,,,,,,,,,,,,N,IHSA regional results,https://www.ihsa.org/archive/gog/2017-18/2winner194111.htm
+man-2017-ihsa-sect,1,2017-10-09,,,,74,,,,,,,,,,,,,,,,,,N,IHSA sectional results,https://www.ihsa.org/archive/gog/2017-18/2winner192912.htm
+man-2017-ihsa-state,1,2017-10-13,Hickory Point Golf Club,,72,75,3,38,37,0,2,11,5,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2017-18/2ires1.htm
+man-2017-ihsa-state,2,2017-10-14,Hickory Point Golf Club,,72,70,-2,35,35,0,4,12,2,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2017-18/2ires2.htm
+man-2018-ihsa-reg,1,2018-10-03,,,,75,,,,,,,,,,,,,,,,,,N,IHSA regional results,https://www.ihsa.org/archive/gog/2018-19/2winner199096.htm
+man-2018-ihsa-sect,1,2018-10-08,Blackstone Golf Club,,,69,,,,,,,,,,,,,,,,,,N,IHSA sectional results,https://www.ihsa.org/archive/gog/2018-19/2winner199040.htm
+man-2018-ihsa-state,1,2018-10-12,Hickory Point Golf Club,,72,80,8,36,44,0,3,6,8,1,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2018-19/2ires1.htm
+man-2018-ihsa-state,2,2018-10-13,Hickory Point Golf Club,,72,71,-1,32,39,0,6,8,3,1,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2018-19/2ires2.htm
+man-2019-uswafb,1,2019-04-27,Timuquana Country Club,,,70,,,,,,,,,,,,,,,,,,N,USGA 2021 Women’s Amateur Four-Ball record book (2019 results),https://www.usga.org/content/dam/usga/pdf/2021/media-guide/21%20U.S.%20WomenAm%20Four%20Ball.pdf
+man-2019-uswafb,2,2019-04-28,Timuquana Country Club,,,74,,,,,,,,,,,,,,,,,,N,USGA 2021 Women’s Amateur Four-Ball record book (2019 results),https://www.usga.org/content/dam/usga/pdf/2021/media-guide/21%20U.S.%20WomenAm%20Four%20Ball.pdf
+man-2019-ihsa-reg,1,2019-10-10,Buffalo Grove Golf Club,,,75,,,,,,,,,,,,,,,,,,N,IHSA regional results,https://www.ihsa.org/archive/gog/2019-20/2winner204654.htm
+man-2019-ihsa-sect,1,2019-10-14,,,,67,,,,,,,,,,,,,,,,,,N,IHSA sectional results,https://www.ihsa.org/archive/gog/2019-20/2winner204598.htm
+man-2019-ihsa-state,1,2019-10-18,Hickory Point Golf Club,,72,74,2,37,37,0,3,10,5,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2019-20/2ires1.htm
+man-2019-ihsa-state,2,2019-10-19,Hickory Point Golf Club,,72,74,2,37,37,1,1,11,5,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2019-20/2ires2.htm
+man-2021-uswa-q,1,2021-07-07,Oak Grove Golf Club,,,68,,,,,,,,,,,,,,,,,,N,USGA 2021 U.S. Women’s Amateur qualifying results,https://www.usga.org/content/usga/home-page/championships/2021/2021-us-womens-amateur-qualifying-results.html
+man-2021-ky-womens-open,1,2021-07-12,Danville Country Club,,,71,,,,,,,,,,,,,,,,,,N,Kentucky PGA (kygolf.org),https://www.kygolf.org/championships/womens-open/content/sweet-caroline-sweet-victory-caroline-smith-wins-kentucky-womens-open
+man-2021-ky-womens-open,2,2021-07-13,Danville Country Club,,,69,,,,,,,,,,,,,,,,,,N,Kentucky PGA (kygolf.org),https://www.kygolf.org/championships/womens-open/content/sweet-caroline-sweet-victory-caroline-smith-wins-kentucky-womens-open
+man-2022-uswafb,1,2022-04-20,Grand Reserve Golf Club,,,71,,,,,,,,,,,,,,,,,,N,USGA 2023 Women’s Amateur Four-Ball record book (2022 results),https://www.usga.org/content/dam/usga/pdf/media-resources/2023-media-guide/23-WomensAmFourBall.pdf
+man-2022-uswafb,2,2022-04-21,Grand Reserve Golf Club,,,72,,,,,,,,,,,,,,,,,,N,USGA 2023 Women’s Amateur Four-Ball record book (2022 results),https://www.usga.org/content/dam/usga/pdf/media-resources/2023-media-guide/23-WomensAmFourBall.pdf
+man-2024-uswo-q,1,2024-05-13,Briarwood Country Club,,71,73,2,35,38,0,1,15,1,1,,,,,,,,,,Y,CDGA live scoring,https://events.cdga.org/app/indexLS.html?target=liveScoring&cID=-1&eID=2955&q=8702079#/liveScoring
+man-2024-uswo-q,2,2024-05-13,Briarwood Country Club,,71,69,-2,33,36,0,5,10,3,0,,,,,,,,,,Y,CDGA live scoring,https://events.cdga.org/app/indexLS.html?target=liveScoring&cID=-1&eID=2955&q=8702079#/liveScoring
+man-2025-lpga-portland,1,2025-08-14,Columbia Edgewater Country Club,,72,75,3,38,37,0,1,14,2,1,,,,,,,,,,Y,lpga.com scorecard feed,https://www.lpga.com/tournaments/the-standard-portland-classic/results?year=2025
+man-2025-lpga-qs-pre-tx,1,2025-09-25,Denton Country Club,,,76,,,,,,,,,,,,,,,,,,N,LPGA qualifying results PDF,https://www.lpga.com/-/media/files/qualifying-tournament/2025/final-results/tx-round_3_tournament_summary.pdf
+man-2025-lpga-qs-pre-tx,2,2025-09-26,Denton Country Club,,,76,,,,,,,,,,,,,,,,,,N,LPGA qualifying results PDF,https://www.lpga.com/-/media/files/qualifying-tournament/2025/final-results/tx-round_3_tournament_summary.pdf
+man-2026-lpga-qs-pre-tx,1,2026-09-23,TPC Houston (Pecan Course),,72,73,1,38,35,0,2,13,3,0,,,,,,,,,,Y,LPGA Q-Series live scoring,https://live.lpgascoring.com/seniors/site/QSScorecard.aspx?TournamentID=2026066&PlayerID=105053
+man-2026-lpga-qs-pre-tx,2,2026-09-24,TPC Houston (Pecan Course),,72,73,1,37,36,0,4,9,5,0,,,,,,,,,,Y,LPGA Q-Series live scoring,https://live.lpgascoring.com/seniors/site/QSScorecard.aspx?TournamentID=2026066&PlayerID=105053
+man-2026-lpga-qs-pre-tx,3,2026-09-25,TPC Houston (Pecan Course),,72,72,0,37,35,0,5,8,5,0,,,,,,,,,,Y,LPGA Q-Series live scoring,https://live.lpgascoring.com/seniors/site/QSScorecard.aspx?TournamentID=2026066&PlayerID=105053
+bg-wapt262,1,2026-04-08,,,71,71,0,35,36,0,3,12,3,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt262/contest/1/leaderboard.htm
+bg-wapt262,2,2026-04-09,,,71,70,-1,34,36,0,5,10,2,1,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt262/contest/1/leaderboard.htm
+bg-wapt262,3,2026-04-10,,,71,72,1,35,37,0,1,15,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt262/contest/1/leaderboard.htm
+bg-wapt262,4,2026-04-11,,,71,73,2,36,37,0,3,11,3,1,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt262/contest/1/leaderboard.htm
+bg-wapt261,1,2026-04-16,,,72,64,-8,33,31,0,8,10,0,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt261/contest/1/leaderboard.htm
+bg-wapt261,2,2026-04-17,,,72,73,1,39,34,0,2,13,3,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt261/contest/1/leaderboard.htm
+bg-wapt261,3,2026-04-18,,,72,72,0,36,36,0,2,14,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt261/contest/1/leaderboard.htm
+bg-wapt263,1,2026-04-22,,,72,76,4,40,36,0,1,13,3,1,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt263/contest/1/leaderboard.htm
+bg-wapt263,2,2026-04-23,,,72,69,-3,33,36,0,5,11,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt263/contest/1/leaderboard.htm
+bg-wapt263,3,2026-04-24,,,72,68,-4,33,35,1,4,11,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt263/contest/1/leaderboard.htm
+bg-wapt269,1,2026-05-05,ANNIKA WAPT 2026,,70,68,-2,35,33,0,3,14,1,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt269/contest/1/leaderboard.htm
+bg-wapt269,2,2026-05-06,ANNIKA WAPT 2026,,70,74,4,36,38,0,3,9,5,1,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt269/contest/1/leaderboard.htm
+bg-wapt269,3,2026-05-07,ANNIKA WAPT 2026,,70,70,0,34,36,0,2,14,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt269/contest/1/leaderboard.htm
+bg-wapt264,1,2026-05-13,2026 ANNIKA WAPT,,72,75,3,38,37,0,0,15,3,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt264/contest/1/leaderboard.htm
+bg-wapt264,2,2026-05-14,2026 ANNIKA WAPT,,72,72,0,37,35,0,3,12,3,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt264/contest/1/leaderboard.htm
+bg-wapt264,3,2026-05-15,2026 ANNIKA WAPT,,72,79,7,42,37,0,0,13,4,1,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt264/contest/1/leaderboard.htm
+bg-wapt2613,1,2026-05-27,Grapevine GC - Pecan/Mockingbird,,,70,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2613/contest/1/leaderboard.htm
+bg-wapt2613,2,2026-05-28,Grapevine GC - Pecan/Mockingbird,,,73,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2613/contest/1/leaderboard.htm
+bg-wapt2613,3,2026-05-29,Grapevine GC - Pecan/Mockingbird,,,75,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2613/contest/1/leaderboard.htm
+bg-wapt265,1,2026-06-18,2026 ANNIKA WAPT Tees,,72,76,4,38,38,0,3,10,4,1,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt265/contest/5/leaderboard.htm
+bg-wapt265,2,2026-06-19,2026 ANNIKA WAPT Tees,,72,76,4,35,41,0,2,10,6,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt265/contest/5/leaderboard.htm
+bg-wapt266,1,2026-06-24,ANNIKA 2026,,71,75,4,37,38,0,5,6,5,2,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt266/contest/1/leaderboard.htm
+bg-wapt266,2,2026-06-25,ANNIKA 2026,,71,73,2,37,36,0,2,12,4,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt266/contest/1/leaderboard.htm
+bg-wapt2614,1,2026-06-30,Crystal Mt. - Mt. Ridge,,,70,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2614/contest/1/leaderboard.htm
+bg-wapt2614,2,2026-07-01,Crystal Mt. - Mt. Ridge,,,75,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2614/contest/1/leaderboard.htm
+bg-wapt2614,3,2026-07-02,Crystal Mt. - Mt. Ridge,,,70,,,,,,,,,,,,,,,,,,N,BlueGolf results,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2614/contest/1/leaderboard.htm
+bg-wapt267,1,2026-07-15,,,72,72,0,35,37,0,5,8,5,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt267/contest/5/leaderboard.htm
+bg-wapt267,2,2026-07-16,,,72,73,1,36,37,0,3,12,2,1,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt267/contest/5/leaderboard.htm
+bg-wapt267,3,2026-07-17,,,72,69,-3,34,35,0,4,13,1,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt267/contest/5/leaderboard.htm
+bg-wapt267,4,2026-07-18,,,72,76,4,38,38,0,0,14,4,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt267/contest/5/leaderboard.htm
+bg-wapt268,1,2026-08-18,,,72,74,2,36,38,0,2,12,4,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt268/contest/1/leaderboard.htm
+bg-wapt268,2,2026-08-19,,,72,71,-1,35,36,0,2,15,1,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt268/contest/1/leaderboard.htm
+bg-wapt268,3,2026-08-20,,,72,77,5,39,38,0,0,14,3,1,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt268/contest/1/leaderboard.htm
+bg-wapt268,4,2026-08-21,,,72,70,-2,36,34,0,5,10,3,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt268/contest/1/leaderboard.htm
+bg-wapt2611,1,2026-09-10,,,72,74,2,40,34,0,2,12,4,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2611/contest/1/leaderboard.htm
+bg-wapt2611,2,2026-09-11,,,72,72,0,37,35,0,2,14,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2611/contest/1/leaderboard.htm
+bg-wapt2611,3,2026-09-12,,,72,70,-2,37,33,1,3,11,3,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2611/contest/1/leaderboard.htm
+bg-wapt2611,4,2026-09-13,,,72,71,-1,38,33,1,3,10,4,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt2611/contest/1/leaderboard.htm
+bg-jwgc141,1,2014-07-15,"Rancho Bernardo Inn, San Diego, CA",,73,86,13,,,,,,,,,,,,,,,,,N,BlueGolf results,https://jwgc.bluegolf.com/bluegolf/jwgc14/event/jwgc141/contest/21/leaderboard.htm
+bg-jwgc141,2,2014-07-16,"Rancho Bernardo Inn, San Diego, CA",,73,87,14,,,,,,,,,,,,,,,,,N,BlueGolf results,https://jwgc.bluegolf.com/bluegolf/jwgc14/event/jwgc141/contest/21/leaderboard.htm
+bg-jwgc141,3,2014-07-17,"Rancho Bernardo Inn, San Diego, CA",,73,79,6,,,,,,,,,,,,,,,,,N,BlueGolf results,https://jwgc.bluegolf.com/bluegolf/jwgc14/event/jwgc141/contest/21/leaderboard.htm
+bg-jwgc151,1,2015-07-14,", San Diego, CA",,72,86,14,,,,,,,,,,,,,,,,,N,BlueGolf results,https://jwgc.bluegolf.com/bluegolf/jwgc15/event/jwgc151/contest/15/leaderboard.htm
+bg-jwgc151,2,2015-07-15,", San Diego, CA",,72,83,11,,,,,,,,,,,,,,,,,N,BlueGolf results,https://jwgc.bluegolf.com/bluegolf/jwgc15/event/jwgc151/contest/15/leaderboard.htm
+bg-jwgc151,3,2015-07-16,", San Diego, CA",,72,85,13,,,,,,,,,,,,,,,,,N,BlueGolf results,https://jwgc.bluegolf.com/bluegolf/jwgc15/event/jwgc151/contest/15/leaderboard.htm
+bg-ilpga226,1,2022-07-25,Mistwood GC,,72,71,-1,34,37,0,3,13,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://ilpga.bluegolf.com/bluegolf/ilpga22/event/ilpga226/contest/9/leaderboard.htm
+bg-ilpga226,2,2022-07-26,Mistwood GC,,72,75,3,39,36,0,1,16,0,1,,,,,,,,,,Y,BlueGolf scorecards,https://ilpga.bluegolf.com/bluegolf/ilpga22/event/ilpga226/contest/9/leaderboard.htm
+man-2024-il-womens-open,1,2024-07-22,Mistwood GC,,72,69,-3,36,33,0,4,13,1,0,,,,,,,,,,Y,BlueGolf scorecards,https://ilpga.bluegolf.com/bluegolf/ilpga24/event/ilpga2434/contest/21/leaderboard.htm
+man-2024-il-womens-open,2,2024-07-23,Mistwood GC,,72,73,1,38,35,0,3,11,4,0,,,,,,,,,,Y,BlueGolf scorecards,https://ilpga.bluegolf.com/bluegolf/ilpga24/event/ilpga2434/contest/21/leaderboard.htm
+bg-nxxtwpt263,1,2026-02-09,"Alaqua CC, Longwood FL",,71,70,-1,,,,,,,,,,,,,,,,,N,BlueGolf results,https://nxxtwpt.bluegolf.com/bluegolf/nxxtwpt26/event/nxxtwpt263/contest/5/leaderboard.htm
+bg-nxxtwpt263,2,2026-02-10,"Alaqua CC, Longwood FL",,71,79,8,,,,,,,,,,,,,,,,,N,BlueGolf results,https://nxxtwpt.bluegolf.com/bluegolf/nxxtwpt26/event/nxxtwpt263/contest/5/leaderboard.htm
+bg-nxxtwpt263,3,2026-02-11,"Alaqua CC, Longwood FL",,71,71,0,,,,,,,,,,,,,,,,,N,BlueGolf results,https://nxxtwpt.bluegolf.com/bluegolf/nxxtwpt26/event/nxxtwpt263/contest/5/leaderboard.htm
+bg-nxxtwpt2625,1,2026-10-17,"Bobby Jones GC, Sarasota FL",,71,71,0,,,,,,,,,,,,,,,,,N,BlueGolf results,https://nxxtwpt.bluegolf.com/bluegolf/nxxtwpt26/event/nxxtwpt2625/contest/5/leaderboard.htm
+bg-nxxtwpt2625,2,2026-10-18,"Bobby Jones GC, Sarasota FL",,71,67,-4,,,,,,,,,,,,,,,,,N,BlueGolf results,https://nxxtwpt.bluegolf.com/bluegolf/nxxtwpt26/event/nxxtwpt2625/contest/5/leaderboard.htm
+bg-nxxtwpt2625,3,2026-10-19,"Bobby Jones GC, Sarasota FL",,71,67,-4,,,,,,,,,,,,,,,,,N,BlueGolf results,https://nxxtwpt.bluegolf.com/bluegolf/nxxtwpt26/event/nxxtwpt2625/contest/5/leaderboard.htm
+bg-nxxtwpt2621,1,2026-11-21,Lake Jovita G&CC,,72,71,-1,,,,,,,,,,,,,,,,,N,BlueGolf results,https://nxxtwpt.bluegolf.com/bluegolf/nxxtwpt26/event/nxxtwpt2621/contest/1/leaderboard.htm
+bg-nxxtwpt2621,2,2026-11-22,Lake Jovita G&CC,,72,72,0,,,,,,,,,,,,,,,,,N,BlueGolf results,https://nxxtwpt.bluegolf.com/bluegolf/nxxtwpt26/event/nxxtwpt2621/contest/1/leaderboard.htm
+bg-nxxtwpt2621,3,2026-11-23,Lake Jovita G&CC,,72,68,-4,,,,,,,,,,,,,,,,,N,BlueGolf results,https://nxxtwpt.bluegolf.com/bluegolf/nxxtwpt26/event/nxxtwpt2621/contest/1/leaderboard.htm

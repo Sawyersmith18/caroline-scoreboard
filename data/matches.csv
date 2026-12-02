@@ -1,0 +1,10 @@
+match_id,event_id,date,event,season,match_round,opponent,opponent_team,result,outcome,team_result,team_score,source,source_url
+clippd-231636-1,clippd-231636,2024-01-16,Indiana v Louisville,2023-24,Singles,Beatriz Barrios,Louisville,3&2,L,Lost,Louisville 5-0,Clippd Scoreboard,https://scoreboard.clippd.com/tournaments/231636
+clippd-231637-1,clippd-231637,2024-01-28,Indiana v Kentucky,2023-24,Singles,Brooke Oberparleiter,Kentucky,4&3,W,Lost,Kentucky 4-1,Clippd Scoreboard,https://scoreboard.clippd.com/tournaments/231637
+wagr-38545-1,wagr-38545,2017-06-12,Women's Western National Amateur Championship,2017,R64,Mary Parsons,"Delta, BC, Canada",3&1,L,,,Women's Western Amateur records guide,
+wagr-54840-1,wagr-54840,2019-07-16,Women's Western Amateur Championship,2019,R32,Julie Houston,"Allen, TX",19 holes,L,,,Women's Western Amateur records guide,
+wagr-61758-1,wagr-61758,2020-07-20,Women's Western Amateur Championship,2020,R32,Marissa Wenzler,"Dayton, OH",2&1,L,,,womenswesternamateur.com/2020-scores,
+wagr-75538-1,wagr-75538,2022-07-18,Women's Western Amateur Championship,2022,R32,Sky Sudberry,"The Woodlands, TX",19 holes,W,,,WWGA release 21 Jul 2022,
+wagr-75538-2,wagr-75538,2022-07-18,Women's Western Amateur Championship,2022,R16,Jackie Lucena,"Chico, CA",4&2,W,,,WWGA release 21 Jul 2022,
+wagr-75538-3,wagr-75538,2022-07-18,Women's Western Amateur Championship,2022,QF,Brooke Biermann,"Wildwood, MO",1 up,L,,,"WWGA release 22 Jul 2022 and records guide: 4 down after 9, squared it through 15, lost 16",
+wagr-259647-1,wagr-259647,2025-08-04,U.S. Women's Amateur Championship,2025,R64,Kiara Romero,"San Jose, CA",4&3,L,,,USGA 2026 Women's Amateur record book bracket,
