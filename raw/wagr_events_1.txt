@@ -71,9 +71,9 @@ W|43824|Judie Oppenheimer Memorial Junior|2018-06-12|2018-06-14|United States||A
 W|43886|St. Francisville Area Foundation Junior at The Bluffs|2018-06-04|2018-06-07|United States||AJGA|Junior|Strokeplay|3|0|3|223|75-78-70|6
 W|38898|AJGA Girls Championship|2017-09-01|2017-09-04|United States||AJGA|Junior|Strokeplay|3|0|24|226|77-76-73|43
 W|38716|U.S. Girls' Junior Championship|2017-07-24|2017-07-29|United States||USGA|Junior|Strokeplay/Matchplay|2|6|MC|157|76-81|84
-W|38661|Wincraft / McArthur Towel & Sports Future Legends|2017-07-10||United States||AJGA|Junior|Strokeplay|||7|||
+W|38661|Wincraft / McArthur Towel & Sports Future Legends|2017-07-10||United States||AJGA|Junior|Strokeplay|3|0|7|231|73-79-79|
 W|39078|Illinois State Amateur Championship|2017-06-20|2017-06-22|United States||Illinois Women's Golf Association|All Ages|Matchplay|0|5|9|||8
 W|38545|Women's Western National Amateur Championship|2017-06-12|2017-06-17|United States||Women's Western Golf Association|All Ages|Strokeplay/Matchplay|2|6|33|159|82-77|65
-W|39431|Strategic Communications / Justin Thomas Junior Championship presented by Phocus|2017-04-17||United States||AJGA|Junior|Strokeplay|||19|||
+W|39431|Strategic Communications / Justin Thomas Junior Championship presented by Phocus|2017-04-17||United States||AJGA|Junior|Strokeplay|3|0|19|248|86-83-79|
 W|38189|Harder Hall Women's Invitational|2017-01-04|2017-01-07|United States||Citrus Golf Trail Ladies Invitational|All Ages|Strokeplay|4|0|MC|163|82-81|52
 W|32143|Chick Evans Junior Amateur|2016-07-25|2016-07-29|United States||Illinois Junior Golf Association|Junior|Strokeplay/Matchplay|2|4|1|149|73-76|3
