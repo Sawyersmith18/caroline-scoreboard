@@ -15,7 +15,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  issues: write
 
 concurrency:
   group: build
@@ -47,14 +46,6 @@ jobs:
           python scripts/build_data.py .
           python scripts/field_stats.py
           python scripts/build_site.py .
-      - name: Check for missing week-ahead data (opens a GitHub issue, which GitHub emails)
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GMAIL_USER: ${{ secrets.GMAIL_USER }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          NOTIFY_TO: sawyeresmith18@gmail.com
-        run: python scripts/check_data.py .
       - name: Commit the rebuilt data
         run: |
           git add data raw/field raw/venues.json
