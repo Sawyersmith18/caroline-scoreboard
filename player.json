@@ -304,6 +304,6 @@
     "scripts": [
       "week-course.js"
     ],
-    "week_ahead": "raw/week_ahead.json"
+    "week_ahead": {"append": false}
   }
 }

@@ -1,6 +1,8 @@
 {
  "LET": [
-  {"name": "Lalla Aicha Q-School Pre-Qualifier", "start": "2026-12-10", "end": "2026-12-12", "tour": "LET Q-School", "status": "Entered", "loc": "Marrakech, Morocco"}
+  {"name": "Lalla Aicha Q-School Pre-Qualifier", "start": "2026-12-10", "end": "2026-12-12", "tour": "LET Q-School", "status": "Entered", "loc": "Marrakech, Morocco", "lat": 31.63, "lon": -8.0,
+   "courses": ["Samanah Golf by Nicklaus", "Noria Golf Club", "The Montgomerie Marrakech", "Akenza Golf"],
+   "first": "Her first start outside the Americas: every one of her 190 events so far has been in the United States, plus one in the Bahamas and one in Puerto Rico."}
  ],
  "checked": {"LET Q-School": "2026-12-02"}
 }
