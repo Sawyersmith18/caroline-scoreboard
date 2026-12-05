@@ -45,6 +45,7 @@ jobs:
           rm -rf site/vendor && cp -r engine/site/vendor site/vendor
           python scripts/build_data.py .
           python scripts/field_stats.py
+          python scripts/insights.py .
           python scripts/build_site.py .
       - name: Commit the rebuilt data
         run: |
