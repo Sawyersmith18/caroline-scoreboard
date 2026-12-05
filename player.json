@@ -4,6 +4,10 @@
   "last": "Smith",
   "photo": "img/caroline.jpg",
   "photo_alt": "Caroline Smith",
+  "home_bases": [
+    {"name": "Inverness, IL", "lat": 42.1181, "lon": -88.0962, "tz": "America/Chicago", "ctry": "USA"},
+    {"name": "St. Petersburg, FL", "lat": 27.7676, "lon": -82.6403, "tz": "America/New_York", "ctry": "USA"}
+  ],
   "build": {
     "data": "generic",
     "name": "Caroline Smith",
