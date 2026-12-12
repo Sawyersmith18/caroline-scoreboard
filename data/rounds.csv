@@ -155,6 +155,8 @@ wagr-57961,2,2019-08-07,,,71,76,5,38,38,0,2,9,7,0,,,,,,,,,,Y,AJGA (Golf Genius s
 wagr-57961,3,2019-08-08,,,71,77,6,37,40,0,0,13,4,1,,,,,,,,,,Y,AJGA (Golf Genius scoring),https://www.ajga.org/tournament/2019/uhy-llp-cpas-new-york-junior/leaderboard
 wagr-54986,1,2019-07-22,SentryWorld,,72,75,3,36,39,0,2,12,3,1,,,,,,,,,,Y,USGA championship scoring,https://www.usga.org/content/usga/home-page/championships/2019/u-s--girls--junior.html#!scoring
 wagr-54986,2,2019-07-23,SentryWorld,,72,79,7,40,39,0,1,9,8,0,,,,,,,,,,Y,USGA championship scoring,https://www.usga.org/content/usga/home-page/championships/2019/u-s--girls--junior.html#!scoring
+wagr-54840,1,2019-07-16,,,,73,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
+wagr-54840,2,2019-07-17,,,,80,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-55057,1,2019-07-09,,,,74,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-55057,2,2019-07-10,,,,75,,,,,,,,,,,,,,,,,,N,WAGR,https://www.wagr.com/playerprofile/caroline-smith-24192
 wagr-54898,1,2019-07-02,,,72,77,5,38,39,0,2,10,5,1,,,,,,,,,,Y,AJGA (Golf Genius scoring),https://www.ajga.org/tournaments/2019/circle-k-junior-championship-hosted-by-otter-creek/leaderboard
@@ -324,7 +326,7 @@ man-2019-ihsa-reg,1,2019-10-10,Buffalo Grove Golf Club,,,75,,,,,,,,,,,,,,,,,,N,I
 man-2019-ihsa-sect,1,2019-10-14,,,,67,,,,,,,,,,,,,,,,,,N,IHSA sectional results,https://www.ihsa.org/archive/gog/2019-20/2winner204598.htm
 man-2019-ihsa-state,1,2019-10-18,Hickory Point Golf Club,,72,74,2,37,37,0,3,10,5,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2019-20/2ires1.htm
 man-2019-ihsa-state,2,2019-10-19,Hickory Point Golf Club,,72,74,2,37,37,1,1,11,5,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2019-20/2ires2.htm
-man-2021-uswa-q,1,2021-07-07,Oak Grove Golf Club,,,68,,,,,,,,,,,,,,,,,,N,USGA 2021 U.S. Women’s Amateur qualifying results,https://www.usga.org/content/usga/home-page/championships/2021/2021-us-womens-amateur-qualifying-results.html
+man-2021-uswa-q,1,2021-07-07,Oak Grove Golf Club,,,68,,,,,,,,,,,,,,,,,,N, 6,167 yards; 31 players finished.
 man-2021-ky-womens-open,1,2021-07-12,Danville Country Club,,,71,,,,,,,,,,,,,,,,,,N,Kentucky PGA (kygolf.org),https://www.kygolf.org/championships/womens-open/content/sweet-caroline-sweet-victory-caroline-smith-wins-kentucky-womens-open
 man-2021-ky-womens-open,2,2021-07-13,Danville Country Club,,,69,,,,,,,,,,,,,,,,,,N,Kentucky PGA (kygolf.org),https://www.kygolf.org/championships/womens-open/content/sweet-caroline-sweet-victory-caroline-smith-wins-kentucky-womens-open
 man-2022-uswafb,1,2022-04-20,Grand Reserve Golf Club,Y,72,71,-1,34,37,0,2,15,1,0,,,,,,,,,,Y,USGA championship scoring,https://www.usga.org/content/usga/home-page/championships/2022/u-s--women-s-amateur-four-ball.html#!scoring
