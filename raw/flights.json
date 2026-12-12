@@ -1,0 +1,6 @@
+{
+ "_about": "How she actually got to an event, where it's known. Each trip: the event_id it arrives at, and the stops in order (a home base name from player.json, or an airport code from the engine's scripts/airports.json). The Travel widget and the flight map follow these routes instead of a straight line from the previous event.",
+ "trips": [
+  {"to": "man-2026-let-qs-pre", "route": ["St. Petersburg, FL", "ORD", "EWR", "RAK"], "note": "St. Petersburg to Chicago O'Hare to Newark to Marrakech (per Sawyer, Dec 2026)."}
+ ]
+}
