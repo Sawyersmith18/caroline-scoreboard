@@ -1,6 +1,8 @@
 # Builds Caroline's dashboard with the shared dashboard code from Sawyersmith18/carolina-scoreboard and publishes
 # dist/index.html to GitHub Pages. Her results live in raw/; player.json says which widgets she gets and how the page looks.
-# Runs when raw/ or player.json changes, by hand (Actions -> Build and publish -> Run workflow), and every Monday and Tuesday.
+# Runs when raw/ or player.json changes, by hand (Actions -> Build and publish -> Run workflow), every Monday and Tuesday,
+# and every evening Dec 14-21 for LET Q-School week (her round, the whole field and the next day's tee times).
+# Before building it pulls her LET events from the tour's scoring feed (scripts/let_manual.py) and adds missing weather.
 name: Build and publish
 
 on:
@@ -10,6 +12,7 @@ on:
     paths: ["raw/**", "player.json", "site/img/**", ".github/workflows/build.yml"]
   schedule:
     - cron: "41 10 * * 1,2"
+    - cron: "19 21 14-21 12 *"   # 21:19 UTC, after play in Marrakech; costs about two minutes a run
 
 permissions:
   contents: write
@@ -38,18 +41,29 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Build
+      - name: Copy the shared code
         run: |
           rm -rf scripts && cp -r engine/scripts scripts
           cp engine/site/*.html engine/site/*.js engine/site/*.css site/
           rm -rf site/vendor && cp -r engine/site/vendor site/vendor
+      - name: Pull LET scoring (her result, cards, the whole field, tee times)
+        continue-on-error: true
+        run: |
+          pip install -q timezonefinder || true
+          python scripts/let_manual.py
+      - name: Add missing weather (Open-Meteo)
+        continue-on-error: true
+        run: python scripts/weather.py --limit 60
+      - name: Build
+        run: |
           python scripts/build_data.py .
           python scripts/field_stats.py
           python scripts/insights.py .
           python scripts/build_site.py .
       - name: Commit the rebuilt data
         run: |
-          git add data raw/field raw/venues.json
+          git add data raw/field raw/venues.json raw/manual_events.csv raw/manual_cards.txt
+          git add raw/next_tee.json raw/let_status.json raw/weather.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git config user.name "results-bot"
             git config user.email "results-bot@users.noreply.github.com"
