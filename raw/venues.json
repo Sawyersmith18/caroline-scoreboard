@@ -122,9 +122,9 @@
    "src": "North & South Women's Amateur (Pinehurst)"
   },
   "wagr-54582": {
-   "course": "Reunion Resort",
-   "location": "Kissimmee, FL",
-   "src": "event's home course"
+   "course": "World Golf Village (Slammer & Squire)",
+   "location": "St. Augustine, FL",
+   "src": "ajga.org: ANNIKA Invitational USA 2018-2020 at World Golf Village - Slammer & Squire (Reunion hosted 2009-2017)"
   },
   "wagr-54854": {
    "course": "Buffalo Dunes Golf Course",
@@ -157,14 +157,14 @@
    "src": "WAGR organiser: Sea Island Golf Club"
   },
   "wagr-74829": {
-   "course": "Desert Mountain Club",
+   "course": "Desert Mountain Club (Geronimo)",
    "location": "Scottsdale, AZ",
-   "src": "WAGR organiser: Desert Mountain Club, AZ"
+   "src": "amateurgolf.com: 2022 Southwestern Amateur on the Geronimo Course"
   },
   "wagr-258038": {
-   "course": "Desert Mountain Club",
+   "course": "Desert Mountain Club (Outlaw)",
    "location": "Scottsdale, AZ",
-   "src": "WAGR organiser: Desert Mountain Club, AZ"
+   "src": "amateurgolf.com: 2025 Southwestern Amateur on the Outlaw Course"
   },
   "wagr-230044": {
    "course": "Birck Boilermaker Golf Complex (Kampen)",
@@ -1004,6 +1004,10 @@
   "Al Maaden GC / Royal Golf Marrakech": [
    31.606,
    -7.97
+  ],
+  "World Golf Village (Slammer & Squire)": [
+   29.995,
+   -81.468
   ]
  }
 }
