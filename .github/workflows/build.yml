@@ -1,5 +1,6 @@
 # Builds Caroline's dashboard with the shared dashboard code from Sawyersmith18/carolina-scoreboard and publishes
 # dist/index.html to GitHub Pages. Her results live in raw/; player.json says which widgets she gets and how the page looks.
+# Hole maps come from the engine's maps/ folder (its Hole maps workflow keeps them up to date).
 # Runs when raw/ or player.json changes, by hand (Actions -> Build and publish -> Run workflow), every Monday and Tuesday,
 # and every evening Dec 14-21 for LET Q-School week (her round, the whole field and the next day's tee times).
 # Before building it pulls her LET events from the tour's scoring feed (scripts/let_manual.py) and adds missing weather.
@@ -38,6 +39,7 @@ jobs:
           sparse-checkout: |
             scripts
             site
+            maps
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -46,6 +48,7 @@ jobs:
           rm -rf scripts && cp -r engine/scripts scripts
           cp engine/site/*.html engine/site/*.js engine/site/*.css site/
           rm -rf site/vendor && cp -r engine/site/vendor site/vendor
+          rm -rf maps && if [ -d engine/maps ]; then cp -r engine/maps maps; fi   # hole maps, shared by both dashboards
       - name: Pull LET scoring (her result, cards, the whole field, tee times)
         continue-on-error: true
         run: |

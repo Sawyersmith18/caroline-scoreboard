@@ -9,3 +9,4 @@ site/vendor/
 site/data/
 dist/
 __pycache__/
+maps/
