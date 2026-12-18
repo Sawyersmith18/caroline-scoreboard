@@ -1,5 +1,45 @@
 {
- "event": null,
- "rounds": [],
- "fetched": "2026-12-12T20:15Z"
+ "event": "Lalla Aicha Q-School Final Qualifier",
+ "tour": "LET",
+ "start": "2026-12-16",
+ "end": "2026-12-20",
+ "course": "Al Maaden GC / Royal Golf Marrakech",
+ "tz": "Africa/Casablanca",
+ "code": "QB24",
+ "tv": [],
+ "rounds": [
+  {
+   "rn": 1,
+   "t": "2026-12-16T09:30Z",
+   "start": 10,
+   "group": 14,
+   "dur": "04:43",
+   "course": "Al Maaden Golf Marrakech",
+   "partners": [
+    {
+     "name": "Saanvi Somu"
+    },
+    {
+     "name": "Sophie Bert"
+    }
+   ]
+  },
+  {
+   "rn": 2,
+   "t": "2026-12-17T10:30Z",
+   "start": 1,
+   "group": 7,
+   "dur": "04:56",
+   "course": "Royal Golf Marrakech",
+   "partners": [
+    {
+     "name": "Saanvi Somu"
+    },
+    {
+     "name": "Sophie Bert"
+    }
+   ]
+  }
+ ],
+ "fetched": "2026-12-18T00:47Z"
 }
