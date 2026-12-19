@@ -17,10 +17,10 @@
    "course": "Al Maaden Golf Marrakech",
    "partners": [
     {
-     "name": "Saanvi Somu"
+     "name": "Sophie Bert"
     },
     {
-     "name": "Sophie Bert"
+     "name": "Saanvi Somu"
     }
    ]
   },
@@ -33,10 +33,10 @@
    "course": "Royal Golf Marrakech",
    "partners": [
     {
-     "name": "Saanvi Somu"
+     "name": "Sophie Bert"
     },
     {
-     "name": "Sophie Bert"
+     "name": "Saanvi Somu"
     }
    ]
   },
@@ -49,13 +49,29 @@
    "course": "Al Maaden Golf Marrakech",
    "partners": [
     {
-     "name": "Silje Torvund Ohma"
+     "name": "Tereza Kazar Melecka"
     },
     {
-     "name": "Tereza Kazar Melecka"
+     "name": "Silje Torvund Ohma"
+    }
+   ]
+  },
+  {
+   "rn": 4,
+   "t": "2026-12-19T10:40Z",
+   "start": 1,
+   "group": 8,
+   "dur": "04:55",
+   "course": "Royal Golf Marrakech",
+   "partners": [
+    {
+     "name": "Marina Escobar Domingo"
+    },
+    {
+     "name": "Caitlyn Macnab"
     }
    ]
   }
  ],
- "fetched": "2026-12-19T00:41Z"
+ "fetched": "2026-12-19T23:55Z"
 }
