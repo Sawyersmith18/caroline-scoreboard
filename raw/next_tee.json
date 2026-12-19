@@ -39,7 +39,23 @@
      "name": "Sophie Bert"
     }
    ]
+  },
+  {
+   "rn": 3,
+   "t": "2026-12-18T10:20Z",
+   "start": 1,
+   "group": 6,
+   "dur": "04:43",
+   "course": "Al Maaden Golf Marrakech",
+   "partners": [
+    {
+     "name": "Silje Torvund Ohma"
+    },
+    {
+     "name": "Tereza Kazar Melecka"
+    }
+   ]
   }
  ],
- "fetched": "2026-12-18T00:47Z"
+ "fetched": "2026-12-19T00:41Z"
 }
