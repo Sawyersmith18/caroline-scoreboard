@@ -790,7 +790,7 @@
       "note": "Blaire McDuffee has no score."
     },
     "man-2017-fenwick": {
-      "date": "2017-08-24",
+      "date": "2017-08",
       "pages": "9, 40–43",
       "team_score": 324,
       "team_place": 2,
@@ -802,7 +802,7 @@
       "score": 81,
       "position": "T6",
       "to_par": 8,
-      "date_precision": "day",
+      "date_precision": "month",
       "team_results": [
         [
           "Loyola",
@@ -1218,7 +1218,7 @@
       "coverage": "scored field",
       "field_size": 60,
       "field_mean": 101.217,
-      "date_note": "Fenwick is dated August 24 by family. The contemporaneous Daily Herald article on pages 48–49 also places Caroline at Palatine Hills for a nine-hole match on Thursday August 24. Retain both results and verify the overlap."
+      "date_note": "Exact date unresolved. August 24 was previously supplied by family but the contemporary Herald article confirms a Palatine Hills match that day. Season book places Fenwick between the August 15 Classic and August 21 Lake County Invitational; August 19 is a sorting placeholder only. Internet research did not establish a date."
     },
     "man-2017-waukegan": {
       "date": "2017-09-09",
@@ -1233,7 +1233,7 @@
           39
         ]
       ],
-      "par_source": "Course reference only. Tournament setup unverified. https://www.ihsa.org/archive/gog/2016-17/188107.pdf",
+      "par_source": "Confirmed by family (Bonnie Brook tournament par 72).",
       "course": "Bonnie Brook Golf Course",
       "location": "Waukegan, IL",
       "score": 74,
@@ -1565,7 +1565,9 @@
         }
       ],
       "coverage": "partial",
-      "date_note": "Date confirmed by family."
+      "date_note": "Date confirmed by family.",
+      "estimated_field_size": 108,
+      "field_size_estimate_basis": "18 teams × six roster slots per team; actual starters may differ. Only 34 individual scores documented."
     },
     "man-2017-decatur": {
       "date": "2017-09-16",
@@ -2770,7 +2772,10 @@
           "position": "31"
         }
       ],
-      "coverage": "partial"
+      "coverage": "partial",
+      "note": "Book p. 65 gives all 12 team totals but stops at individual place 31. All six Barrington scores present. At least 21 additional scores needed to reconcile four scoring golfers for every team. Article pp. 66–69 provides no additional named totals; Caroline birdied hole 2. No complete field found online.",
+      "estimated_field_size": 72,
+      "field_size_estimate_basis": "12 teams × six roster slots per team; actual starters may differ. Only 31 individual scores documented."
     },
     "man-2017-ihsa-reg": {
       "date": "2017-10-04",
@@ -2821,201 +2826,402 @@
         ],
         [
           "Palatine",
-          354
+          384
         ],
         [
           "Hersey",
-          372
+          397
         ],
         [
           "Fremd",
-          406
+          407
         ]
       ],
       "leaderboard": [
         {
           "name": "Caroline Smith",
           "school": "Barrington",
-          "score": 70
+          "score": 70,
+          "position": "1"
         },
         {
           "name": "Kelly Kavanagh",
           "school": "Prospect",
-          "score": 72
+          "score": 72,
+          "position": "2"
         },
         {
           "name": "Nicole Ciskowski",
           "school": "Barrington",
-          "score": 74
+          "score": 74,
+          "position": "3"
         },
         {
           "name": "Kelly Dong",
           "school": "Stevenson",
-          "score": 77
+          "score": 77,
+          "position": "T4"
         },
         {
           "name": "Haeri Lee",
           "school": "Buffalo Grove",
-          "score": 77
+          "score": 77,
+          "position": "T4"
         },
         {
           "name": "Jasmine Yi",
           "school": "Buffalo Grove",
-          "score": 77
+          "score": 77,
+          "position": "T4"
         },
         {
           "name": "Elyse Emerzian",
           "school": "Deerfield",
-          "score": 77
+          "score": 77,
+          "position": "T4"
         },
         {
           "name": "Adrienne Rohwedder",
           "school": "Wheeling",
-          "score": 77
+          "score": 77,
+          "position": "T4"
         },
         {
           "name": "Emily Fleming",
           "school": "Prospect",
-          "score": 79
+          "score": 79,
+          "position": "T9"
         },
         {
           "name": "Kailey Bertram",
           "school": "Deerfield",
-          "score": 79
+          "score": 79,
+          "position": "T9"
         },
         {
           "name": "Stephanie Su",
           "school": "Barrington",
-          "score": 80
+          "score": 80,
+          "position": "11"
         },
         {
           "name": "Joyce Bai",
           "school": "Stevenson",
-          "score": 81
+          "score": 81,
+          "position": "T12"
         },
         {
           "name": "Symantha Rohwedder",
           "school": "Wheeling",
-          "score": 81
+          "score": 81,
+          "position": "T12"
         },
         {
           "name": "Maggie Hoffman",
           "school": "Barrington",
-          "score": 83
+          "score": 83,
+          "position": "T14"
         },
         {
           "name": "Grace Baddeley",
           "school": "Deerfield",
-          "score": 83
+          "score": 83,
+          "position": "T14"
         },
         {
           "name": "Julia Shafir",
           "school": "Highland Park",
-          "score": 83
-        },
-        {
-          "name": "Olivia Lee",
-          "school": "Barrington",
-          "score": 84
-        },
-        {
-          "name": "Ishani Majmudar",
-          "school": "Barrington",
-          "score": 84
-        },
-        {
-          "name": "Amanda Stein",
-          "school": "Prospect",
-          "score": 85
-        },
-        {
-          "name": "Emma Gries",
-          "school": "Prospect",
-          "score": 85
-        },
-        {
-          "name": "Olivia Stomberg",
-          "school": "Stevenson",
-          "score": 85
-        },
-        {
-          "name": "Margherite Pettenuzzo",
-          "school": "Prospect",
-          "score": 86
-        },
-        {
-          "name": "Katherine Hannahs",
-          "school": "Stevenson",
-          "score": 86
-        },
-        {
-          "name": "Jennifer Berardi",
-          "school": "Highland Park",
-          "score": 87
-        },
-        {
-          "name": "Sophia Zhuang",
-          "school": "Stevenson",
-          "score": 88
-        },
-        {
-          "name": "Lexi Kovitz",
-          "school": "Highland Park",
-          "score": 88
-        },
-        {
-          "name": "Bryana Hogan",
-          "school": "Lake Zurich",
-          "score": 88
-        },
-        {
-          "name": "Allison Buck",
-          "school": "Prospect",
-          "score": 90
-        },
-        {
-          "name": "Julia Yoo",
-          "school": "Stevenson",
-          "score": 90
-        },
-        {
-          "name": "Riley Donahue",
-          "school": "Buffalo Grove",
-          "score": 90
-        },
-        {
-          "name": "Grace Loverde",
-          "school": "Lake Zurich",
-          "score": 91
+          "score": 83,
+          "position": "T14"
         },
         {
           "name": "Jenny Myslinski",
           "school": "Palatine",
-          "score": 91
+          "score": 83,
+          "position": "T14"
+        },
+        {
+          "name": "Olivia Lee",
+          "school": "Barrington",
+          "score": 84,
+          "position": "T18"
+        },
+        {
+          "name": "Ishani Majmudar",
+          "school": "Barrington",
+          "score": 84,
+          "position": "T18"
+        },
+        {
+          "name": "Amanda Stein",
+          "school": "Prospect",
+          "score": 85,
+          "position": "T20"
+        },
+        {
+          "name": "Emma Gries",
+          "school": "Prospect",
+          "score": 85,
+          "position": "T20"
+        },
+        {
+          "name": "Olivia Stomberg",
+          "school": "Stevenson",
+          "score": 85,
+          "position": "T20"
+        },
+        {
+          "name": "Margherite Pettenuzzo",
+          "school": "Prospect",
+          "score": 86,
+          "position": "T23"
+        },
+        {
+          "name": "Katherine Hannahs",
+          "school": "Stevenson",
+          "score": 86,
+          "position": "T23"
+        },
+        {
+          "name": "Jennifer Berardi",
+          "school": "Highland Park",
+          "score": 87,
+          "position": "25"
+        },
+        {
+          "name": "Sophia Zhuang",
+          "school": "Stevenson",
+          "score": 88,
+          "position": "T26"
+        },
+        {
+          "name": "Lexi Kovitz",
+          "school": "Highland Park",
+          "score": 88,
+          "position": "T26"
+        },
+        {
+          "name": "Bryana Hogan",
+          "school": "Lake Zurich",
+          "score": 88,
+          "position": "T26"
+        },
+        {
+          "name": "Allison Buck",
+          "school": "Prospect",
+          "score": 90,
+          "position": "T29"
+        },
+        {
+          "name": "Julia Yoo",
+          "school": "Stevenson",
+          "score": 90,
+          "position": "T29"
+        },
+        {
+          "name": "Riley Donahue",
+          "school": "Buffalo Grove",
+          "score": 90,
+          "position": "T29"
+        },
+        {
+          "name": "Grace Loverde",
+          "school": "Lake Zurich",
+          "score": 91,
+          "position": "32"
         },
         {
           "name": "Kellie Liu",
           "school": "Fremd",
-          "score": 93
+          "score": 93,
+          "position": "33"
         },
         {
           "name": "Alexandria Leitl",
           "school": "Lake Zurich",
-          "score": 94
+          "score": 94,
+          "position": "34"
         },
         {
           "name": "Kelsey Kee",
           "school": "Lake Zurich",
-          "score": 95
+          "score": 95,
+          "position": "T35"
         },
         {
           "name": "Claire Rogowski",
           "school": "Hersey",
-          "score": 95
+          "score": 95,
+          "position": "T35"
+        },
+        {
+          "name": "Samantha Fahn",
+          "school": "Highland Park",
+          "score": 96,
+          "position": "T37"
+        },
+        {
+          "name": "Emilia Schwenk",
+          "school": "Highland Park",
+          "score": 96,
+          "position": "T37"
+        },
+        {
+          "name": "Olivia Radtke",
+          "school": "Palatine",
+          "score": 96,
+          "position": "T37"
+        },
+        {
+          "name": "Alisa Patel",
+          "school": "Buffalo Grove",
+          "score": 97,
+          "position": "T40"
+        },
+        {
+          "name": "Krista Thuer",
+          "school": "Hersey",
+          "score": 97,
+          "position": "T40"
+        },
+        {
+          "name": "Meghan Fortunato",
+          "school": "Palatine",
+          "score": 100,
+          "position": "T42"
+        },
+        {
+          "name": "Liz Prigge",
+          "school": "Deerfield",
+          "score": 100,
+          "position": "T42"
+        },
+        {
+          "name": "Zoe Childs",
+          "school": "Buffalo Grove",
+          "score": 101,
+          "position": "T44"
+        },
+        {
+          "name": "Alyson Kee",
+          "school": "Fremd",
+          "score": 101,
+          "position": "T44"
+        },
+        {
+          "name": "Kelly Hannon",
+          "school": "Buffalo Grove",
+          "score": 101,
+          "position": "T44"
+        },
+        {
+          "name": "Caroline Cunniff",
+          "school": "Lake Zurich",
+          "score": 102,
+          "position": "T47"
+        },
+        {
+          "name": "Taylor Schwab",
+          "school": "Hersey",
+          "score": 102,
+          "position": "T47"
+        },
+        {
+          "name": "Claire McLoone",
+          "school": "Highland Park",
+          "score": 103,
+          "position": "T49"
+        },
+        {
+          "name": "Elena Falkiner",
+          "school": "Lake Zurich",
+          "score": 103,
+          "position": "T49"
+        },
+        {
+          "name": "Hannah Krugman",
+          "school": "Buffalo Grove",
+          "score": 104,
+          "position": "T51"
+        },
+        {
+          "name": "Renae Curtis",
+          "school": "Wheeling",
+          "score": 104,
+          "position": "T51"
+        },
+        {
+          "name": "Jorie Lazarus",
+          "school": "Deerfield",
+          "score": 105,
+          "position": "T53"
+        },
+        {
+          "name": "Malysia Gresham",
+          "school": "Hersey",
+          "score": 105,
+          "position": "T53"
+        },
+        {
+          "name": "Kyla Guru",
+          "school": "Deerfield",
+          "score": 106,
+          "position": "T55"
+        },
+        {
+          "name": "Shreyah Prasad",
+          "school": "Palatine",
+          "score": 106,
+          "position": "T55"
+        },
+        {
+          "name": "Victoria Fitzgerald",
+          "school": "Fremd",
+          "score": 107,
+          "position": "T57"
+        },
+        {
+          "name": "Allie Prigge",
+          "school": "Fremd",
+          "score": 107,
+          "position": "T57"
+        },
+        {
+          "name": "Ariel Blanchard",
+          "school": "Palatine",
+          "score": 108,
+          "position": "59"
+        },
+        {
+          "name": "Cindy Dang",
+          "school": "Wheeling",
+          "score": 111,
+          "position": "T60"
+        },
+        {
+          "name": "Aerin Oh",
+          "school": "Hersey",
+          "score": 111,
+          "position": "T60"
+        },
+        {
+          "name": "Lauren Kim",
+          "school": "Wheeling",
+          "score": 118,
+          "position": "62"
+        },
+        {
+          "name": "Madeline Ritter",
+          "school": "Fremd",
+          "score": 120,
+          "position": "63"
         }
       ],
-      "coverage": "partial",
-      "note": "Team standings as printed. Check Palatine and Hersey totals and Myslinski score against original IHSA results."
+      "coverage": "scored field",
+      "note": "Full IHSA PDF supplies 63 scored individuals. Official IHSA HTML (https://www.ihsa.org/archive/gog/2017-18/2winner194111.htm) supersedes conflicting PDF totals for Palatine 384, Hersey 397, Fremd 407 and Jenny Myslinski 83. The published team totals for Deerfield, Wheeling, Palatine, Hersey and Fremd still differ from recomputed top-four scores (339, 373, 385, 399, 408 respectively); individual scores retained as printed except verified Myslinski correction.",
+      "field_size": 63,
+      "field_mean": 92.444,
+      "results_url": "https://www.ihsa.org/archive/gog/2017-18/194111.pdf"
     },
     "man-2017-ihsa-sect": {
       "date": "2017-10-09",
@@ -3302,7 +3508,7 @@
           "Victoria Simons": 57
         }
       },
-      "date_note": "Fenwick is dated August 24 by family. The contemporaneous Daily Herald article on pages 48–49 also places Caroline at Palatine Hills for a nine-hole match on Thursday August 24. Retain both results and verify the overlap."
+      "date_note": "Contemporary Daily Herald article on pp. 48–49 dated August 24 describes the Thursday match and Caroline's 37. Family agrees with August 24."
     },
     {
       "event_id": "man-2017-rob-roy-tri",
@@ -3344,11 +3550,11 @@
     }
   ],
   "review": [
-    "All nine tournament dates are day-level. August 10 (Barrington Invitational), August 24 (Fenwick) and September 9 (Waukegan) confirmed by family; verify the August 24 overlap with Palatine Hills.",
+    "Eight of nine 18-hole tournament dates are confirmed to day level. Fenwick remains month precision; the prior August 24 date is disputed by the contemporaneous Palatine Hills article.",
     "Classic p. 31 and p. 39 supersede third on p. 8. Waukegan p. 60 applies the tiebreaker. Decatur p. 64 supersedes second on p. 10.",
     "No individual entry for Lake County or the August 31 meet. The August 23 recap gives no individual score.",
     "Use IHSA cards for state. The Friday 73 in the p. 94 recap contradicts 75 on pp. 98 and 102.",
-    "Lake County team total conflict retained. Palatine regional team ranks 9–10 conflict with scores. Regional Myslinski listed 91 at T14. Check printed standings before using these rows.",
+    "Lake County team total conflict retained. Regional official HTML supersedes conflicting printed team totals and Myslinski score. Residual team reconciliation discrepancies flagged.",
     "Partial leaderboards are excluded from field averages. Only top ten places for Classic and Decatur use printed tiebreaks. Other unlisted ranks in complete fields use gross scores.",
     "Elk Grove 219 on pp. 7 and 54 vs 210 on scoreboard p. 53. No Caroline score assigned from team totals."
   ],
