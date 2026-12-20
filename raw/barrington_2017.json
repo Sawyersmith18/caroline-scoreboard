@@ -790,7 +790,7 @@
       "note": "Blaire McDuffee has no score."
     },
     "man-2017-fenwick": {
-      "date": "2017-08",
+      "date": "2017-08-19",
       "pages": "9, 40–43",
       "team_score": 324,
       "team_place": 2,
@@ -802,7 +802,7 @@
       "score": 81,
       "position": "T6",
       "to_par": 8,
-      "date_precision": "month",
+      "date_precision": "day",
       "team_results": [
         [
           "Loyola",
@@ -1218,7 +1218,7 @@
       "coverage": "scored field",
       "field_size": 60,
       "field_mean": 101.217,
-      "date_note": "Exact date unresolved. August 24 was previously supplied by family but the contemporary Herald article confirms a Palatine Hills match that day. Season book places Fenwick between the August 15 Classic and August 21 Lake County Invitational; August 19 is a sorting placeholder only. Internet research did not establish a date."
+      "date_note": "August 19 is the family-selected assumed date; not independently verified. Season book places Fenwick between August 15 and August 21."
     },
     "man-2017-waukegan": {
       "date": "2017-09-09",
@@ -3550,12 +3550,12 @@
     }
   ],
   "review": [
-    "Eight of nine 18-hole tournament dates are confirmed to day level. Fenwick remains month precision; the prior August 24 date is disputed by the contemporaneous Palatine Hills article.",
+    "Eight independently supported day-level dates; Fenwick assigned August 19 at family direction, not independently verified.",
     "Classic p. 31 and p. 39 supersede third on p. 8. Waukegan p. 60 applies the tiebreaker. Decatur p. 64 supersedes second on p. 10.",
     "No individual entry for Lake County or the August 31 meet. The August 23 recap gives no individual score.",
     "Use IHSA cards for state. The Friday 73 in the p. 94 recap contradicts 75 on pp. 98 and 102.",
     "Lake County team total conflict retained. Regional official HTML supersedes conflicting printed team totals and Myslinski score. Residual team reconciliation discrepancies flagged.",
-    "Partial leaderboards are excluded from field averages. Only top ten places for Classic and Decatur use printed tiebreaks. Other unlisted ranks in complete fields use gross scores.",
+    "Partial leaderboards are excluded from field averages but named scored opponents are included in head-to-head. Only top ten places for Classic and Decatur use printed tiebreaks. Other unlisted ranks in complete fields use gross scores.",
     "Elk Grove 219 on pp. 7 and 54 vs 210 on scoreboard p. 53. No Caroline score assigned from team totals."
   ],
   "team_only": {
@@ -4180,5 +4180,25 @@
       "pages": "7"
     }
   ],
-  "round_metadata": true
+  "round_metadata": true,
+  "head_to_head": true,
+  "h2h_distinct_keys": [
+    "p chen",
+    "s sun",
+    "t beck",
+    "a wu",
+    "m becker",
+    "l jones",
+    "a smith",
+    "m raines",
+    "m jackson",
+    "k liu",
+    "l kim",
+    "a johnson",
+    "s brown",
+    "j park",
+    "d guzman",
+    "a singh",
+    "m palmer"
+  ]
 }
