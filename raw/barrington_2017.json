@@ -1,0 +1,160 @@
+{
+  "source": "Barrington Girls Golf 2017 Season",
+  "player": "Caroline Smith",
+  "school": "Barrington",
+  "year": "Sophomore",
+  "events": {
+    "man-2017-barrington-invite": {
+      "date": "2017-08",
+      "pages": "8, 35–37",
+      "team_score": 295,
+      "team_place": 1,
+      "par_per_round": 71,
+      "yards": null,
+      "nine_splits": null
+    },
+    "man-2017-barrington-classic": {
+      "date": "2017-08-15",
+      "pages": "8, 31, 38–39",
+      "team_score": 305,
+      "team_place": 2,
+      "par_per_round": 71,
+      "yards": null,
+      "nine_splits": null
+    },
+    "man-2017-fenwick": {
+      "date": "2017-08",
+      "pages": "9, 40–41",
+      "team_score": 324,
+      "team_place": 2,
+      "par_per_round": 73,
+      "yards": 5389,
+      "nine_splits": null
+    },
+    "man-2017-waukegan": {
+      "date": "2017-09",
+      "pages": "9, 58–60",
+      "team_score": 311,
+      "team_place": 1,
+      "par_per_round": null,
+      "yards": null,
+      "nine_splits": [
+        [
+          35,
+          39
+        ]
+      ]
+    },
+    "man-2017-decatur": {
+      "date": "2017-09",
+      "pages": "10, 61–64",
+      "team_score": 310,
+      "team_place": 3,
+      "par_per_round": null,
+      "yards": null,
+      "nine_splits": [
+        [
+          37,
+          36
+        ]
+      ]
+    },
+    "man-2017-msl": {
+      "date": "2017-09-26",
+      "pages": "10, 13, 17, 65–69",
+      "team_score": 302,
+      "team_place": 1,
+      "par_per_round": 70,
+      "yards": 5616,
+      "nine_splits": null
+    },
+    "man-2017-ihsa-reg": {
+      "date": "2017-10-04",
+      "pages": "11, 70–75",
+      "team_score": 307,
+      "team_place": 1,
+      "par_per_round": 72,
+      "yards": 5251,
+      "nine_splits": null
+    },
+    "man-2017-ihsa-sect": {
+      "date": "2017-10-09",
+      "pages": "11, 17, 77–85",
+      "team_score": 305,
+      "team_place": 1,
+      "par_per_round": 71,
+      "yards": 5250,
+      "nine_splits": null,
+      "field_size": 112,
+      "field_mean": 93.375,
+      "field_note": "The shared dashboard computes comparison averages from 50–110 strokes only. Ten scores above 110 are retained in the source field."
+    },
+    "man-2017-ihsa-state": {
+      "date": "2017-10-13",
+      "pages": "12, 14, 16–17, 93–115",
+      "team_score": 613,
+      "team_place": 2,
+      "par_per_round": 72,
+      "yards": null,
+      "nine_splits": [
+        [
+          38,
+          37
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      "end": "2017-10-14",
+      "team_rounds": [
+        313,
+        300
+      ]
+    }
+  },
+  "nine_hole_matches": [
+    {
+      "event_id": "man-2017-palatine-tri",
+      "date": "2017-08-24",
+      "course": "Palatine Hills Golf Course",
+      "city": "Palatine, IL",
+      "holes": 9,
+      "par": 36,
+      "score": 37,
+      "to_par": 1,
+      "position": null,
+      "team_score": 155,
+      "opponents": {
+        "Prospect": 164,
+        "Palatine": 203
+      },
+      "pages": "7, 48–49",
+      "source": "Daily Herald, John Leusch, Things are looking up for Barrington golfers"
+    },
+    {
+      "event_id": "man-2017-rob-roy-tri",
+      "date": "2017-08-29",
+      "course": "Rob Roy Golf Course",
+      "city": "Prospect Heights, IL",
+      "holes": 9,
+      "par": 36,
+      "score": 36,
+      "to_par": 0,
+      "position": 1,
+      "team_score": 152,
+      "opponents": {
+        "Schaumburg": 177,
+        "Hersey": 185
+      },
+      "pages": "7, 50–52",
+      "source": "Daily Herald, John Leusch, Smith, Barrington right on par"
+    }
+  ],
+  "review": [
+    "Month precision uses calendar placeholders in manual_events.csv. Only the month is supported for those events.",
+    "Classic p. 31 and p. 39 supersede third on p. 8. Waukegan p. 60 applies the tiebreaker. Decatur p. 64 supersedes second on p. 10.",
+    "No individual entry for Lake County or the August 31 meet. The August 23 recap gives no individual score.",
+    "Use IHSA cards for state. The Friday 73 in the p. 94 recap contradicts 75 on pp. 98 and 102."
+  ]
+}
