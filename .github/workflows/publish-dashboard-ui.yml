@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      # Republish shared UI fixes, including stylesheet updates, without refreshing results.
+      # Republish shared UI fixes and Caroline-specific navigation visibility without refreshing results.
       - name: Copy shared dashboard engine
         run: |
           rm -rf scripts && cp -r engine/scripts scripts
