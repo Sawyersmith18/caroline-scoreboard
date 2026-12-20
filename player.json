@@ -5,8 +5,20 @@
   "photo": "img/caroline.jpg",
   "photo_alt": "Caroline Smith",
   "home_bases": [
-    {"name": "Inverness, IL", "lat": 42.1181, "lon": -88.0962, "tz": "America/Chicago", "ctry": "United States"},
-    {"name": "St. Petersburg, FL", "lat": 27.7676, "lon": -82.6403, "tz": "America/New_York", "ctry": "United States"}
+    {
+      "name": "Inverness, IL",
+      "lat": 42.1181,
+      "lon": -88.0962,
+      "tz": "America/Chicago",
+      "ctry": "United States"
+    },
+    {
+      "name": "St. Petersburg, FL",
+      "lat": 27.7676,
+      "lon": -82.6403,
+      "tz": "America/New_York",
+      "ctry": "United States"
+    }
   ],
   "build": {
     "data": "generic",
@@ -247,6 +259,21 @@
         "index.html",
         "Her next start on one card: course fit, the field, the simulated result and the forecast once it is within range.",
         "Her next start on one card: the courses she may play, what they have hosted, and the weather."
+      ],
+      [
+        "app.js",
+        "cols.map((c) => `<th>${c}</th>`).join('')",
+        "cols.map((c) => `<th>${typeof c === 'number' && rs[0].n9 ? c + (rs[0].start9 || 1) - 1 : c}</th>`).join('')"
+      ],
+      [
+        "app.js",
+        "h: i + 1, par: +r.p[i], sc: v, d: v - +r.p[i]",
+        "h: i + (r.start9 || 1), par: +r.p[i], sc: v, d: v - +r.p[i]"
+      ],
+      [
+        "app.js",
+        "const x0 = x(ri * 18);",
+        "const x0 = x(pts.findIndex((p) => p.ri === ri));"
       ]
     ],
     "hide": [
@@ -304,6 +331,8 @@
     "scripts": [
       "week-course.js"
     ],
-    "week_ahead": {"append": false}
+    "week_ahead": {
+      "append": false
+    }
   }
 }
