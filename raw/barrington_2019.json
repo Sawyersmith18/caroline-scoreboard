@@ -1,0 +1,3919 @@
+{
+  "source": "Barrington Girls Golf 2019 Season",
+  "player": "Caroline Smith",
+  "school": "Barrington",
+  "year": "Senior",
+  "round_metadata": true,
+  "head_to_head": true,
+  "events": {
+    "man-2019-barrington": {
+      "date": "2019-08-15",
+      "date_precision": "day",
+      "course": "Bonnie Dundee Golf Club",
+      "location": "Carpentersville, IL",
+      "score": 71,
+      "position": "T1",
+      "par_per_round": 71,
+      "to_par": 0,
+      "team_score": 296,
+      "team_place": 1,
+      "nine_splits": [
+        [
+          35,
+          36
+        ]
+      ],
+      "coverage": "complete",
+      "holes": 18,
+      "yards": null,
+      "teams": 11,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 71,
+          "name": "Sami Krutz",
+          "position": "T1"
+        },
+        {
+          "score": 71,
+          "name": "Caroline Smith",
+          "position": "T1"
+        },
+        {
+          "score": 72,
+          "name": "Effie Perakis",
+          "position": "3"
+        },
+        {
+          "score": 73,
+          "name": "Sarah Balding",
+          "position": "4"
+        },
+        {
+          "score": 74,
+          "name": "Sophia Sulkar",
+          "position": "5"
+        },
+        {
+          "score": 75,
+          "name": "Phebe Chen",
+          "position": "6"
+        },
+        {
+          "score": 76,
+          "name": "Maria Perakis",
+          "position": "T7"
+        },
+        {
+          "score": 76,
+          "name": "Ally Kovitz",
+          "position": "T7"
+        },
+        {
+          "score": 76,
+          "name": "Maddie Pyle",
+          "position": "T7"
+        },
+        {
+          "score": 76,
+          "name": "Samantha Saile",
+          "position": "T7"
+        },
+        {
+          "score": 77,
+          "name": "Carly Schiene",
+          "position": "11"
+        },
+        {
+          "score": 79,
+          "name": "Symantha Rohwedder",
+          "position": "T12"
+        },
+        {
+          "score": 79,
+          "name": "Bryana Hogan",
+          "position": "T12"
+        },
+        {
+          "score": 79,
+          "name": "Elizabeth Lyon",
+          "position": "T12"
+        },
+        {
+          "score": 80,
+          "name": "Chloe Lee",
+          "position": "T15"
+        },
+        {
+          "score": 80,
+          "name": "Simran Singh",
+          "position": "T15"
+        },
+        {
+          "score": 81,
+          "name": "Emilia Schwenk",
+          "position": "17"
+        },
+        {
+          "score": 82,
+          "name": "Samantha Fahn",
+          "position": "T18"
+        },
+        {
+          "score": 82,
+          "name": "Sydney Miron",
+          "position": "T18"
+        },
+        {
+          "score": 82,
+          "name": "Gianna Martino",
+          "position": "T18"
+        },
+        {
+          "score": 83,
+          "name": "Caitlyn Parrish",
+          "position": "T21"
+        },
+        {
+          "score": 83,
+          "name": "Sarah Podjasek",
+          "position": "T21"
+        },
+        {
+          "score": 83,
+          "name": "Kyley Wipper",
+          "position": "T21"
+        },
+        {
+          "score": 83,
+          "name": "Erin Rosencrantz",
+          "position": "T21"
+        },
+        {
+          "score": 84,
+          "name": "Paige Breslin",
+          "position": "T25"
+        },
+        {
+          "score": 84,
+          "name": "Susa Carlson",
+          "position": "T25"
+        },
+        {
+          "score": 84,
+          "name": "Sophia Denison",
+          "position": "T25"
+        },
+        {
+          "score": 85,
+          "name": "Charlotte Harrigan",
+          "position": "T28"
+        },
+        {
+          "score": 85,
+          "name": "Ella Tassone",
+          "position": "T28"
+        },
+        {
+          "score": 85,
+          "name": "Payton DeBruler",
+          "position": "T28"
+        },
+        {
+          "score": 85,
+          "name": "Eva Kumer",
+          "position": "T28"
+        },
+        {
+          "score": 85,
+          "name": "CJ Romero",
+          "position": "T28"
+        },
+        {
+          "score": 87,
+          "name": "Claire Dubois",
+          "position": "33"
+        },
+        {
+          "score": 88,
+          "name": "Alisa Patel",
+          "position": "T34"
+        },
+        {
+          "score": 88,
+          "name": "Ysabella Arrojo",
+          "position": "T34"
+        },
+        {
+          "score": 89,
+          "name": "Alyson Kee",
+          "position": "T36"
+        },
+        {
+          "score": 89,
+          "name": "Abby Watt",
+          "position": "T36"
+        },
+        {
+          "score": 89,
+          "name": "Michelyn Ward",
+          "position": "T36"
+        },
+        {
+          "score": 91,
+          "name": "Lucy Rogers",
+          "position": "T39"
+        },
+        {
+          "score": 91,
+          "name": "Courtney Simpson",
+          "position": "T39"
+        },
+        {
+          "score": 92,
+          "name": "Kelly Allaire",
+          "position": "41"
+        },
+        {
+          "score": 93,
+          "name": "Rosie Ezgur",
+          "position": "T42"
+        },
+        {
+          "score": 93,
+          "name": "Emily Kaminsky",
+          "position": "T42"
+        },
+        {
+          "score": 93,
+          "name": "Olivia DeMattia",
+          "position": "T42"
+        },
+        {
+          "score": 95,
+          "name": "Emma Vander Wall",
+          "position": "T45"
+        },
+        {
+          "score": 95,
+          "name": "Ella Marsden",
+          "position": "T45"
+        },
+        {
+          "score": 95,
+          "name": "Kiana Pouyat",
+          "position": "T45"
+        },
+        {
+          "score": 95,
+          "name": "Lily McAuliffe",
+          "position": "T45"
+        },
+        {
+          "score": 96,
+          "name": "Eva Ruterschmidt",
+          "position": "49"
+        },
+        {
+          "score": 97,
+          "name": "Megan Fontanetta",
+          "position": "T50"
+        },
+        {
+          "score": 97,
+          "name": "Emma Fields",
+          "position": "T50"
+        },
+        {
+          "score": 99,
+          "name": "Sumana Danielson",
+          "position": "T52"
+        },
+        {
+          "score": 99,
+          "name": "Lexie Hill",
+          "position": "T52"
+        },
+        {
+          "score": 100,
+          "name": "Emily Charles",
+          "position": "54"
+        },
+        {
+          "score": 101,
+          "name": "Aleesa Luecker",
+          "position": "T55"
+        },
+        {
+          "score": 101,
+          "name": "Ashi Chikani",
+          "position": "T55"
+        },
+        {
+          "score": 102,
+          "name": "Caroline Millen",
+          "position": "57"
+        },
+        {
+          "score": 105,
+          "name": "Ellie Coniaris",
+          "position": "T58"
+        },
+        {
+          "score": 105,
+          "name": "Abby Buechle",
+          "position": "T58"
+        },
+        {
+          "score": 107,
+          "name": "Anna Jones",
+          "position": "T60"
+        },
+        {
+          "score": 107,
+          "name": "Emma Wilkerson",
+          "position": "T60"
+        },
+        {
+          "score": 108,
+          "name": "Hannah Mueller",
+          "position": "T62"
+        },
+        {
+          "score": 108,
+          "name": "Caroline Kelly",
+          "position": "T62"
+        },
+        {
+          "score": 110,
+          "name": "Vivien Skutnik",
+          "position": "64"
+        },
+        {
+          "score": 114,
+          "name": "Katie Lenting",
+          "position": "65"
+        },
+        {
+          "score": 121,
+          "name": "Susie Kirsh",
+          "position": "66"
+        },
+        {
+          "score": 122,
+          "name": "Mya Langfelder",
+          "position": "67"
+        }
+      ],
+      "documented_players": 67
+    },
+    "man-2019-midlothian": {
+      "date": "2019-08-17",
+      "date_precision": "day",
+      "course": "Midlothian Country Club",
+      "location": "Midlothian, IL",
+      "score": 70,
+      "position": "",
+      "par_per_round": null,
+      "to_par": null,
+      "team_score": 303,
+      "team_place": 1,
+      "nine_splits": [
+        [
+          35,
+          35
+        ]
+      ],
+      "coverage": "partial",
+      "holes": 18,
+      "yards": null,
+      "teams": 15,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 70,
+          "name": "Caroline Smith",
+          "position": null
+        },
+        {
+          "score": 75,
+          "name": "Sophia Sulkar",
+          "position": null
+        },
+        {
+          "score": 76,
+          "name": "Mara Janess",
+          "position": null
+        },
+        {
+          "score": 82,
+          "name": "Samantha Saile",
+          "position": null
+        },
+        {
+          "score": 86,
+          "name": "Sophia Denison",
+          "position": null
+        }
+      ],
+      "documented_players": 5
+    },
+    "man-2019-dual-schaumburg": {
+      "date": "2019-09-03",
+      "date_precision": "day",
+      "course": "Makray Memorial Golf Club",
+      "location": "Barrington, IL",
+      "score": 38,
+      "position": "3",
+      "par_per_round": 35,
+      "to_par": 3,
+      "team_score": 147,
+      "team_place": 1,
+      "nine_splits": null,
+      "coverage": "nine-hole complete",
+      "holes": 9,
+      "yards": null,
+      "teams": 3,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 33,
+          "name": "Samantha Saile",
+          "position": "1"
+        },
+        {
+          "score": 36,
+          "name": "Mara Janess",
+          "position": "2"
+        },
+        {
+          "score": 38,
+          "name": "Caroline Smith",
+          "position": "3"
+        },
+        {
+          "score": 40,
+          "name": "Sophia Sulkar",
+          "position": "4"
+        },
+        {
+          "score": 43,
+          "name": "Sophia Denison",
+          "position": "5"
+        },
+        {
+          "score": 46,
+          "name": "Phebe Chen",
+          "position": "T6"
+        },
+        {
+          "score": 46,
+          "name": "Sydney Ohr",
+          "position": "T6"
+        },
+        {
+          "score": 48,
+          "name": "Madeline Ritter",
+          "position": "8"
+        },
+        {
+          "score": 51,
+          "name": "Lauren Christians",
+          "position": "T9"
+        },
+        {
+          "score": 51,
+          "name": "Sarah Ebert",
+          "position": "T9"
+        },
+        {
+          "score": 51,
+          "name": "Erin Neary",
+          "position": "T9"
+        },
+        {
+          "score": 51,
+          "name": "Lauren Steininger",
+          "position": "T9"
+        },
+        {
+          "score": 54,
+          "name": "Emily Akers",
+          "position": "13"
+        },
+        {
+          "score": 56,
+          "name": "Kathryn Costello",
+          "position": "14"
+        },
+        {
+          "score": 59,
+          "name": "Kaylyn Mackrie",
+          "position": "15"
+        },
+        {
+          "score": 60,
+          "name": "Uday (Schaumburg)",
+          "position": "16"
+        },
+        {
+          "score": 61,
+          "name": "Anna Scanlan",
+          "position": "T17"
+        },
+        {
+          "score": 61,
+          "name": "Jessica Wise",
+          "position": "T17"
+        }
+      ],
+      "documented_players": 18
+    },
+    "man-2019-dual-rolling": {
+      "date": "2019-09-04",
+      "date_precision": "day",
+      "course": "Makray Memorial Golf Club",
+      "location": "Barrington, IL",
+      "score": 34,
+      "position": "2",
+      "par_per_round": 35,
+      "to_par": -1,
+      "team_score": 144,
+      "team_place": 1,
+      "nine_splits": null,
+      "coverage": "nine-hole complete",
+      "holes": 9,
+      "yards": null,
+      "teams": 3,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 33,
+          "name": "Symantha Rohwedder",
+          "position": "1"
+        },
+        {
+          "score": 34,
+          "name": "Caroline Smith",
+          "position": "2"
+        },
+        {
+          "score": 36,
+          "name": "Mara Janess",
+          "position": "T3"
+        },
+        {
+          "score": 36,
+          "name": "Samantha Saile",
+          "position": "T3"
+        },
+        {
+          "score": 38,
+          "name": "Sophia Sulkar",
+          "position": "5"
+        },
+        {
+          "score": 40,
+          "name": "Sophia Denison",
+          "position": "T6"
+        },
+        {
+          "score": 40,
+          "name": "Phebe Chen",
+          "position": "T6"
+        },
+        {
+          "score": 49,
+          "name": "Natalie Anderson",
+          "position": "8"
+        },
+        {
+          "score": 51,
+          "name": "Taylor Lindsey",
+          "position": "9"
+        },
+        {
+          "score": 52,
+          "name": "Sarah Tanny",
+          "position": "T10"
+        },
+        {
+          "score": 52,
+          "name": "Lauren Schiele",
+          "position": "T10"
+        },
+        {
+          "score": 54,
+          "name": "Julia Moran",
+          "position": "12"
+        },
+        {
+          "score": 57,
+          "name": "Lennon (Rolling Meadows)",
+          "position": "13"
+        },
+        {
+          "score": 61,
+          "name": "Jojo Stepek",
+          "position": "14"
+        },
+        {
+          "score": 65,
+          "name": "Diane Purdes",
+          "position": "15"
+        }
+      ],
+      "documented_players": 15
+    },
+    "man-2019-dual-elk": {
+      "date": "2019-09-05",
+      "date_precision": "day",
+      "course": "Fox Run Golf Links",
+      "location": "Elk Grove Village, IL",
+      "score": 35,
+      "position": "T1",
+      "par_per_round": 35,
+      "to_par": 0,
+      "team_score": 141,
+      "team_place": 1,
+      "nine_splits": null,
+      "coverage": "nine-hole complete",
+      "holes": 9,
+      "yards": null,
+      "teams": 3,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 35,
+          "name": "Caroline Smith",
+          "position": "T1"
+        },
+        {
+          "score": 35,
+          "name": "Sophia Sulkar",
+          "position": "T1"
+        },
+        {
+          "score": 35,
+          "name": "Mara Janess",
+          "position": "T1"
+        },
+        {
+          "score": 36,
+          "name": "Samantha Saile",
+          "position": "4"
+        },
+        {
+          "score": 43,
+          "name": "Alisa Patel",
+          "position": "5"
+        },
+        {
+          "score": 44,
+          "name": "Sophia Denison",
+          "position": "T6"
+        },
+        {
+          "score": 44,
+          "name": "Phebe Chen",
+          "position": "T6"
+        },
+        {
+          "score": 46,
+          "name": "Grace Majer",
+          "position": "8"
+        },
+        {
+          "score": 48,
+          "name": "Kelly Allaire",
+          "position": "9"
+        },
+        {
+          "score": 49,
+          "name": "Eva Ruterschmidt",
+          "position": "10"
+        },
+        {
+          "score": 50,
+          "name": "Teodora Evtimova",
+          "position": "T11"
+        },
+        {
+          "score": 50,
+          "name": "Megan Steffens",
+          "position": "T11"
+        },
+        {
+          "score": 50,
+          "name": "Grace Engwall",
+          "position": "T11"
+        },
+        {
+          "score": 51,
+          "name": "Megan Fontanetta",
+          "position": "14"
+        },
+        {
+          "score": 54,
+          "name": "Caroline Branas",
+          "position": "T15"
+        },
+        {
+          "score": 54,
+          "name": "Grace Cloherty",
+          "position": "T15"
+        },
+        {
+          "score": 56,
+          "name": "Neswold (Buffalo Grove)",
+          "position": "17"
+        },
+        {
+          "score": 60,
+          "name": "Rachel Gore",
+          "position": "18"
+        }
+      ],
+      "documented_players": 18
+    },
+    "man-2019-waukegan": {
+      "date": "2019-09-07",
+      "date_precision": "day",
+      "course": "Bonnie Brook Golf Course",
+      "location": "Waukegan, IL",
+      "score": 70,
+      "position": "1",
+      "par_per_round": 72,
+      "to_par": -2,
+      "team_score": 312,
+      "team_place": 2,
+      "nine_splits": [
+        [
+          36,
+          34
+        ]
+      ],
+      "coverage": "complete",
+      "holes": 18,
+      "yards": null,
+      "teams": 19,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 70,
+          "name": "Caroline Smith",
+          "position": "1"
+        },
+        {
+          "score": 74,
+          "name": "Emily Nay",
+          "position": "2"
+        },
+        {
+          "score": 75,
+          "name": "Sarah Thornton",
+          "position": "T3"
+        },
+        {
+          "score": 75,
+          "name": "Sydney Miron",
+          "position": "T3"
+        },
+        {
+          "score": 76,
+          "name": "Mara Janess",
+          "position": "T5"
+        },
+        {
+          "score": 76,
+          "name": "Allie Santos",
+          "position": "T5"
+        },
+        {
+          "score": 76,
+          "name": "Emily Duan",
+          "position": "T5"
+        },
+        {
+          "score": 77,
+          "name": "Sophia Zhuang",
+          "position": "T8"
+        },
+        {
+          "score": 77,
+          "name": "Kelly Dong",
+          "position": "T8"
+        },
+        {
+          "score": 77,
+          "name": "Kelly Kavanagh",
+          "position": "T8"
+        },
+        {
+          "score": 77,
+          "name": "Gabby Hammond",
+          "position": "T8"
+        },
+        {
+          "score": 77,
+          "name": "Catie Nekola",
+          "position": "T8"
+        },
+        {
+          "score": 78,
+          "name": "Carly Schiene",
+          "position": "T13"
+        },
+        {
+          "score": 78,
+          "name": "Joyce Bai",
+          "position": "T13"
+        },
+        {
+          "score": 78,
+          "name": "Mary Boesen",
+          "position": "T13"
+        },
+        {
+          "score": 80,
+          "name": "Audrey Tir",
+          "position": "T16"
+        },
+        {
+          "score": 80,
+          "name": "Emma Lin",
+          "position": "T16"
+        },
+        {
+          "score": 80,
+          "name": "Isabella Spinazze",
+          "position": "T16"
+        },
+        {
+          "score": 81,
+          "name": "Grace Kryscio",
+          "position": "T19"
+        },
+        {
+          "score": 81,
+          "name": "Samantha Saile",
+          "position": "T19"
+        },
+        {
+          "score": 82,
+          "name": "Emilia Schwenk",
+          "position": "T21"
+        },
+        {
+          "score": 82,
+          "name": "Lily Fuchs",
+          "position": "T21"
+        },
+        {
+          "score": 82,
+          "name": "Caitlyn Parrish",
+          "position": "T21"
+        },
+        {
+          "score": 82,
+          "name": "Bailey Bitbabo",
+          "position": "T21"
+        },
+        {
+          "score": 83,
+          "name": "Maddy Palmer",
+          "position": "T25"
+        },
+        {
+          "score": 83,
+          "name": "Brooke Bayless",
+          "position": "T25"
+        },
+        {
+          "score": 83,
+          "name": "Gianna Martino",
+          "position": "T25"
+        },
+        {
+          "score": 83,
+          "name": "Caroline Magner",
+          "position": "T25"
+        },
+        {
+          "score": 83,
+          "name": "Olivia Siebert",
+          "position": "T25"
+        },
+        {
+          "score": 83,
+          "name": "Carter Sichol",
+          "position": "T25"
+        },
+        {
+          "score": 84,
+          "name": "Emma Kirvan",
+          "position": "T31"
+        },
+        {
+          "score": 84,
+          "name": "Faith Wang",
+          "position": "T31"
+        },
+        {
+          "score": 85,
+          "name": "Emily Ascher",
+          "position": "T33"
+        },
+        {
+          "score": 85,
+          "name": "Phebe Chen",
+          "position": "T33"
+        },
+        {
+          "score": 86,
+          "name": "Grace Ellison",
+          "position": "T35"
+        },
+        {
+          "score": 86,
+          "name": "Olivia Accardi",
+          "position": "T35"
+        },
+        {
+          "score": 87,
+          "name": "Jessica Joy",
+          "position": "T37"
+        },
+        {
+          "score": 87,
+          "name": "Sophia Denison",
+          "position": "T37"
+        },
+        {
+          "score": 87,
+          "name": "Elise Parker",
+          "position": "T37"
+        },
+        {
+          "score": 87,
+          "name": "Rei Hemmer",
+          "position": "T37"
+        },
+        {
+          "score": 88,
+          "name": "Caroline Stevenson",
+          "position": "T41"
+        },
+        {
+          "score": 88,
+          "name": "Libby Larson",
+          "position": "T41"
+        },
+        {
+          "score": 88,
+          "name": "Ally Heniff",
+          "position": "T41"
+        },
+        {
+          "score": 88,
+          "name": "Bella Peshek",
+          "position": "T41"
+        },
+        {
+          "score": 89,
+          "name": "Erica Lei",
+          "position": "T45"
+        },
+        {
+          "score": 89,
+          "name": "Ally Kovitz",
+          "position": "T45"
+        },
+        {
+          "score": 89,
+          "name": "Sophia Evers",
+          "position": "T45"
+        },
+        {
+          "score": 89,
+          "name": "Theresa Daly",
+          "position": "T45"
+        },
+        {
+          "score": 90,
+          "name": "Elizabeth Lyon",
+          "position": "T49"
+        },
+        {
+          "score": 90,
+          "name": "Amy Beanblossom",
+          "position": "T49"
+        },
+        {
+          "score": 90,
+          "name": "Maya Chavez",
+          "position": "T49"
+        },
+        {
+          "score": 92,
+          "name": "Samantha Fahn",
+          "position": "T52"
+        },
+        {
+          "score": 92,
+          "name": "Cate O'Brien",
+          "position": "T52"
+        },
+        {
+          "score": 93,
+          "name": "Sydney Bornhorst",
+          "position": "T54"
+        },
+        {
+          "score": 93,
+          "name": "Talia Gafrick",
+          "position": "T54"
+        },
+        {
+          "score": 93,
+          "name": "Ellie Coniaris",
+          "position": "T54"
+        },
+        {
+          "score": 94,
+          "name": "Rosie Ezgur",
+          "position": "T57"
+        },
+        {
+          "score": 94,
+          "name": "Kendall Bertsch",
+          "position": "T57"
+        },
+        {
+          "score": 95,
+          "name": "Anna Jones",
+          "position": "T59"
+        },
+        {
+          "score": 95,
+          "name": "Maddie Pyle",
+          "position": "T59"
+        },
+        {
+          "score": 95,
+          "name": "Peyton Sichol",
+          "position": "T59"
+        },
+        {
+          "score": 95,
+          "name": "Kaelyn Cronin",
+          "position": "T59"
+        },
+        {
+          "score": 95,
+          "name": "Allison Kennedy",
+          "position": "T59"
+        },
+        {
+          "score": 95,
+          "name": "McKenna Sosnowski",
+          "position": "T59"
+        },
+        {
+          "score": 96,
+          "name": "Claire Dubois",
+          "position": "T65"
+        },
+        {
+          "score": 96,
+          "name": "Emma Preissing",
+          "position": "T65"
+        },
+        {
+          "score": 96,
+          "name": "Diya Iyer",
+          "position": "T65"
+        },
+        {
+          "score": 96,
+          "name": "Lucy Rogers",
+          "position": "T65"
+        },
+        {
+          "score": 96,
+          "name": "Abby Knott",
+          "position": "T65"
+        },
+        {
+          "score": 97,
+          "name": "Ella Knee",
+          "position": "T70"
+        },
+        {
+          "score": 97,
+          "name": "Kendall Beil",
+          "position": "T70"
+        },
+        {
+          "score": 98,
+          "name": "Ella O'Connell",
+          "position": "T72"
+        },
+        {
+          "score": 98,
+          "name": "Simran Singh",
+          "position": "T72"
+        },
+        {
+          "score": 98,
+          "name": "Aliana Goeden",
+          "position": "T72"
+        },
+        {
+          "score": 98,
+          "name": "Anna Talerico",
+          "position": "T72"
+        },
+        {
+          "score": 98,
+          "name": "Kendall DePaul",
+          "position": "T72"
+        },
+        {
+          "score": 99,
+          "name": "Susa Carlson",
+          "position": "77"
+        },
+        {
+          "score": 101,
+          "name": "Sydney Mullady",
+          "position": "T78"
+        },
+        {
+          "score": 101,
+          "name": "Emma Vander Wall",
+          "position": "T78"
+        },
+        {
+          "score": 102,
+          "name": "McKenna Anderson",
+          "position": "80"
+        },
+        {
+          "score": 103,
+          "name": "Kailey Gara",
+          "position": "81"
+        },
+        {
+          "score": 104,
+          "name": "Lily Ciser",
+          "position": "T82"
+        },
+        {
+          "score": 104,
+          "name": "Mia Bornhorst",
+          "position": "T82"
+        },
+        {
+          "score": 104,
+          "name": "Maya Kotur",
+          "position": "T82"
+        },
+        {
+          "score": 105,
+          "name": "Blaire McDuffie",
+          "position": "T85"
+        },
+        {
+          "score": 105,
+          "name": "Jamie Daniels",
+          "position": "T85"
+        },
+        {
+          "score": 105,
+          "name": "Ali Biagi",
+          "position": "T85"
+        },
+        {
+          "score": 106,
+          "name": "Katie Lenting",
+          "position": "88"
+        },
+        {
+          "score": 107,
+          "name": "Kylee Wiltse",
+          "position": "T89"
+        },
+        {
+          "score": 107,
+          "name": "Mia Cosnotti",
+          "position": "T89"
+        },
+        {
+          "score": 108,
+          "name": "Caroline Millen",
+          "position": "91"
+        },
+        {
+          "score": 112,
+          "name": "Izzy Fawcett",
+          "position": "T92"
+        },
+        {
+          "score": 112,
+          "name": "Rachel Hoffman",
+          "position": "T92"
+        },
+        {
+          "score": 114,
+          "name": "Teresa Hudgens",
+          "position": "94"
+        },
+        {
+          "score": 118,
+          "name": "Caroline Kelly",
+          "position": "T95"
+        },
+        {
+          "score": 118,
+          "name": "Klaudia Zarebski",
+          "position": "T95"
+        },
+        {
+          "score": 121,
+          "name": "Maris Henkel",
+          "position": "97"
+        },
+        {
+          "score": 124,
+          "name": "Izabela Batorowitz",
+          "position": "98"
+        },
+        {
+          "score": 125,
+          "name": "Sumana Danielson",
+          "position": "99"
+        },
+        {
+          "score": 126,
+          "name": "Alexis Kougias",
+          "position": "100"
+        },
+        {
+          "score": 127,
+          "name": "Ivory Arista",
+          "position": "101"
+        },
+        {
+          "score": 134,
+          "name": "Brandy Morales",
+          "position": "T102"
+        },
+        {
+          "score": 134,
+          "name": "Litzy Estrada",
+          "position": "T102"
+        },
+        {
+          "score": 137,
+          "name": "Angela Morales",
+          "position": "T104"
+        },
+        {
+          "score": 137,
+          "name": "Gia Memenga",
+          "position": "T104"
+        },
+        {
+          "score": 144,
+          "name": "Olivia Langille",
+          "position": "106"
+        },
+        {
+          "score": 153,
+          "name": "Naomi Catalla",
+          "position": "T107"
+        },
+        {
+          "score": 153,
+          "name": "Hita Bharwad",
+          "position": "T107"
+        },
+        {
+          "score": 161,
+          "name": "Aymara Avilez",
+          "position": "109"
+        },
+        {
+          "score": 163,
+          "name": "Meagan Mercado",
+          "position": "110"
+        }
+      ],
+      "documented_players": 110
+    },
+    "man-2019-dual-hoffman": {
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "course": "Highland Woods Golf Course",
+      "location": "Hoffman Estates, IL",
+      "score": 36,
+      "position": "1",
+      "par_per_round": 36,
+      "to_par": 0,
+      "team_score": 155,
+      "team_place": 1,
+      "nine_splits": null,
+      "coverage": "nine-hole complete",
+      "holes": 9,
+      "yards": null,
+      "teams": 2,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 36,
+          "name": "Caroline Smith",
+          "position": "1"
+        },
+        {
+          "score": 38,
+          "name": "Sophia Sulkar",
+          "position": "2"
+        },
+        {
+          "score": 40,
+          "name": "Mara Janess",
+          "position": "3"
+        },
+        {
+          "score": 41,
+          "name": "Sophia Denison",
+          "position": "4"
+        },
+        {
+          "score": 43,
+          "name": "Phebe Chen",
+          "position": "5"
+        },
+        {
+          "score": 44,
+          "name": "Samantha Saile",
+          "position": "6"
+        },
+        {
+          "score": 56,
+          "name": "Maya Evans",
+          "position": "7"
+        },
+        {
+          "score": 58,
+          "name": "Matilda Prusnick",
+          "position": "8"
+        },
+        {
+          "score": 59,
+          "name": "Sophia Steele",
+          "position": "9"
+        },
+        {
+          "score": 63,
+          "name": "Ryan Cloherty",
+          "position": "10"
+        },
+        {
+          "score": 65,
+          "name": "Hanna Rabbani",
+          "position": "11"
+        }
+      ],
+      "documented_players": 11
+    },
+    "man-2019-dual-conant": {
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "course": "Makray Memorial Golf Club",
+      "location": "Barrington, IL",
+      "score": 35,
+      "position": "T1",
+      "par_per_round": 36,
+      "to_par": -1,
+      "team_score": 144,
+      "team_place": 1,
+      "nine_splits": null,
+      "coverage": "nine-hole complete",
+      "holes": 9,
+      "yards": null,
+      "teams": 2,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 35,
+          "name": "Caroline Smith",
+          "position": "T1"
+        },
+        {
+          "score": 35,
+          "name": "Sophia Sulkar",
+          "position": "T1"
+        },
+        {
+          "score": 36,
+          "name": "Samantha Saile",
+          "position": "3"
+        },
+        {
+          "score": 38,
+          "name": "Mara Janess",
+          "position": "4"
+        },
+        {
+          "score": 41,
+          "name": "Sophia Denison",
+          "position": "5"
+        },
+        {
+          "score": 43,
+          "name": "Phebe Chen",
+          "position": "6"
+        },
+        {
+          "score": 46,
+          "name": "Sadie Zorrilla",
+          "position": "7"
+        },
+        {
+          "score": 51,
+          "name": "Molly McFadden",
+          "position": "8"
+        },
+        {
+          "score": 53,
+          "name": "Demitra Ganas",
+          "position": "9"
+        },
+        {
+          "score": 54,
+          "name": "Cassie Hyland",
+          "position": "10"
+        },
+        {
+          "score": 57,
+          "name": "Brand (Conant)",
+          "position": "11"
+        },
+        {
+          "score": 60,
+          "name": "Sarah Carr",
+          "position": "12"
+        }
+      ],
+      "documented_players": 12
+    },
+    "man-2019-dual-prospect": {
+      "date": "2019-09-19",
+      "date_precision": "day",
+      "course": "Mount Prospect Golf Club",
+      "location": "Mount Prospect, IL",
+      "score": 38,
+      "position": "T5",
+      "par_per_round": 35,
+      "to_par": 3,
+      "team_score": 144,
+      "team_place": 1,
+      "nine_splits": null,
+      "coverage": "nine-hole complete",
+      "holes": 9,
+      "yards": null,
+      "teams": 3,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 34,
+          "name": "Kelly Kavanagh",
+          "position": "1"
+        },
+        {
+          "score": 35,
+          "name": "Mara Janess",
+          "position": "T2"
+        },
+        {
+          "score": 35,
+          "name": "Phebe Chen",
+          "position": "T2"
+        },
+        {
+          "score": 36,
+          "name": "Samantha Saile",
+          "position": "4"
+        },
+        {
+          "score": 38,
+          "name": "Caroline Smith",
+          "position": "T5"
+        },
+        {
+          "score": 38,
+          "name": "Bri Arzbaecher",
+          "position": "T5"
+        },
+        {
+          "score": 39,
+          "name": "Emma Preissing",
+          "position": "7"
+        },
+        {
+          "score": 42,
+          "name": "Lizzy Dini",
+          "position": "8"
+        },
+        {
+          "score": 43,
+          "name": "Sophia Sulkar",
+          "position": "9"
+        },
+        {
+          "score": 45,
+          "name": "Olivia Radtke",
+          "position": "10"
+        },
+        {
+          "score": 46,
+          "name": "Bella Peshek",
+          "position": "11"
+        },
+        {
+          "score": 47,
+          "name": "Olivia Accardi",
+          "position": "12"
+        },
+        {
+          "score": 48,
+          "name": "Sophia Denison",
+          "position": "13"
+        },
+        {
+          "score": 57,
+          "name": "Caitlin Quinn",
+          "position": "14"
+        },
+        {
+          "score": 60,
+          "name": "Allison Mirczuk",
+          "position": "T15"
+        },
+        {
+          "score": 60,
+          "name": "Abbey Van Brunt",
+          "position": "T15"
+        },
+        {
+          "score": 62,
+          "name": "Caden Bargowski",
+          "position": "17"
+        },
+        {
+          "score": 63,
+          "name": "Aylin Garcia",
+          "position": "18"
+        }
+      ],
+      "documented_players": 18
+    },
+    "man-2019-rusk": {
+      "date": "2019-09-21",
+      "date_precision": "day",
+      "course": "Hickory Point Golf Club",
+      "location": "Forsyth, IL",
+      "score": 76,
+      "position": "T6",
+      "par_per_round": 72,
+      "to_par": 4,
+      "team_score": 307,
+      "team_place": 2,
+      "nine_splits": [
+        [
+          35,
+          41
+        ]
+      ],
+      "coverage": "complete",
+      "holes": 18,
+      "yards": null,
+      "teams": 14,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 72,
+          "name": "Grace Kryscio",
+          "position": "1"
+        },
+        {
+          "score": 72,
+          "name": "Sophia Sulkar",
+          "position": "2"
+        },
+        {
+          "score": 75,
+          "name": "Bailey Bitbabo",
+          "position": "T3"
+        },
+        {
+          "score": 75,
+          "name": "Raegen Kennedy",
+          "position": "T3"
+        },
+        {
+          "score": 75,
+          "name": "Kira Wolf",
+          "position": "T3"
+        },
+        {
+          "score": 76,
+          "name": "Caroline Smith",
+          "position": "T6"
+        },
+        {
+          "score": 76,
+          "name": "Mara Janess",
+          "position": "T6"
+        },
+        {
+          "score": 76,
+          "name": "Audrey Tir",
+          "position": "T6"
+        },
+        {
+          "score": 78,
+          "name": "Jadyn Spinks",
+          "position": "T9"
+        },
+        {
+          "score": 78,
+          "name": "Emma Winterland",
+          "position": "T9"
+        },
+        {
+          "score": 78,
+          "name": "Olivia Siebert",
+          "position": "T9"
+        },
+        {
+          "score": 79,
+          "name": "Mary Boesen",
+          "position": "12"
+        },
+        {
+          "score": 80,
+          "name": "Mackenzie Biggs",
+          "position": "13"
+        },
+        {
+          "score": 81,
+          "name": "Cate O'Brien",
+          "position": "T14"
+        },
+        {
+          "score": 81,
+          "name": "Amanda Gravelle",
+          "position": "T14"
+        },
+        {
+          "score": 81,
+          "name": "Rachel Ducaji",
+          "position": "T14"
+        },
+        {
+          "score": 82,
+          "name": "Carter Sichol",
+          "position": "T17"
+        },
+        {
+          "score": 82,
+          "name": "Lexi Onsrud",
+          "position": "T17"
+        },
+        {
+          "score": 82,
+          "name": "Sofia Lowis",
+          "position": "T17"
+        },
+        {
+          "score": 83,
+          "name": "Samantha Saile",
+          "position": "T20"
+        },
+        {
+          "score": 83,
+          "name": "Jaelyn Kelly",
+          "position": "T20"
+        },
+        {
+          "score": 84,
+          "name": "Phebe Chen",
+          "position": "T22"
+        },
+        {
+          "score": 84,
+          "name": "Caroline Magner",
+          "position": "T22"
+        },
+        {
+          "score": 84,
+          "name": "Jaiden Mapugay",
+          "position": "T22"
+        },
+        {
+          "score": 85,
+          "name": "Elise Parker",
+          "position": "T25"
+        },
+        {
+          "score": 85,
+          "name": "Addi Eades",
+          "position": "T25"
+        },
+        {
+          "score": 86,
+          "name": "Alyvia Burr",
+          "position": "27"
+        },
+        {
+          "score": 87,
+          "name": "Peyton Sichol",
+          "position": "T28"
+        },
+        {
+          "score": 87,
+          "name": "Anna Marriott",
+          "position": "T28"
+        },
+        {
+          "score": 88,
+          "name": "Hannah Harpster",
+          "position": "T30"
+        },
+        {
+          "score": 88,
+          "name": "Elena White",
+          "position": "T30"
+        },
+        {
+          "score": 88,
+          "name": "Natalie Schroeder",
+          "position": "T30"
+        },
+        {
+          "score": 89,
+          "name": "Amy Beanblossom",
+          "position": "T33"
+        },
+        {
+          "score": 89,
+          "name": "Ella Haas",
+          "position": "T33"
+        },
+        {
+          "score": 90,
+          "name": "Cassie To",
+          "position": "35"
+        },
+        {
+          "score": 91,
+          "name": "Callan Haldorsen",
+          "position": "T36"
+        },
+        {
+          "score": 91,
+          "name": "Kendall Beil",
+          "position": "T36"
+        },
+        {
+          "score": 91,
+          "name": "Lauren Cervantes",
+          "position": "T36"
+        },
+        {
+          "score": 93,
+          "name": "Sophia Denison",
+          "position": "T39"
+        },
+        {
+          "score": 93,
+          "name": "Emily Yu",
+          "position": "T39"
+        },
+        {
+          "score": 95,
+          "name": "Charli Thurlow",
+          "position": "T41"
+        },
+        {
+          "score": 95,
+          "name": "Sydni Thurlow",
+          "position": "T41"
+        },
+        {
+          "score": 96,
+          "name": "Emily Dusin",
+          "position": "43"
+        },
+        {
+          "score": 97,
+          "name": "Grace Baedke",
+          "position": "44"
+        },
+        {
+          "score": 98,
+          "name": "Dominick Fuentes",
+          "position": "45"
+        },
+        {
+          "score": 100,
+          "name": "Elle Tanner",
+          "position": "46"
+        },
+        {
+          "score": 102,
+          "name": "Taryn Pearson",
+          "position": "47"
+        },
+        {
+          "score": 104,
+          "name": "Brittany Streitmatter",
+          "position": "48"
+        },
+        {
+          "score": 106,
+          "name": "Kathryn Curry",
+          "position": "T49"
+        },
+        {
+          "score": 106,
+          "name": "Stacey Zerbst",
+          "position": "T49"
+        },
+        {
+          "score": 106,
+          "name": "Addison Rhoades",
+          "position": "T49"
+        },
+        {
+          "score": 108,
+          "name": "Emma Espinoza",
+          "position": "52"
+        },
+        {
+          "score": 109,
+          "name": "Hannah Baedke",
+          "position": "T53"
+        },
+        {
+          "score": 109,
+          "name": "Rylie Houser",
+          "position": "T53"
+        },
+        {
+          "score": 109,
+          "name": "Rileigh Babbs",
+          "position": "T53"
+        },
+        {
+          "score": 110,
+          "name": "Evelyn Reese",
+          "position": "T56"
+        },
+        {
+          "score": 110,
+          "name": "Remi Wagemann",
+          "position": "T56"
+        },
+        {
+          "score": 111,
+          "name": "Morgan Teubel",
+          "position": "T58"
+        },
+        {
+          "score": 111,
+          "name": "Jaycie Cole",
+          "position": "T58"
+        },
+        {
+          "score": 112,
+          "name": "Grace Pugh",
+          "position": "60"
+        },
+        {
+          "score": 113,
+          "name": "Madelynn Lutt",
+          "position": "T61"
+        },
+        {
+          "score": 113,
+          "name": "Olivia Graber",
+          "position": "T61"
+        },
+        {
+          "score": 114,
+          "name": "Madeline Sanders",
+          "position": "T63"
+        },
+        {
+          "score": 114,
+          "name": "Ava Ray",
+          "position": "T63"
+        },
+        {
+          "score": 114,
+          "name": "Livvy Kline",
+          "position": "T63"
+        },
+        {
+          "score": 115,
+          "name": "Morgan Sarsany",
+          "position": "66"
+        },
+        {
+          "score": 116,
+          "name": "Lauren Kyburz",
+          "position": "67"
+        },
+        {
+          "score": 117,
+          "name": "Alexis Leathery",
+          "position": "T68"
+        },
+        {
+          "score": 117,
+          "name": "Emily Naber",
+          "position": "T68"
+        },
+        {
+          "score": 117,
+          "name": "Maddie Allison",
+          "position": "T68"
+        },
+        {
+          "score": 120,
+          "name": "Alexuy Paine",
+          "position": "71"
+        },
+        {
+          "score": 123,
+          "name": "Maddy Weinland",
+          "position": "72"
+        },
+        {
+          "score": 124,
+          "name": "Lauren Minkel",
+          "position": "T73"
+        },
+        {
+          "score": 124,
+          "name": "Ella Pruitt",
+          "position": "T73"
+        },
+        {
+          "score": 126,
+          "name": "Olivia Torrey",
+          "position": "75"
+        },
+        {
+          "score": 128,
+          "name": "Malia Hodges",
+          "position": "76"
+        },
+        {
+          "score": 129,
+          "name": "Ashley Wefel",
+          "position": "77"
+        },
+        {
+          "score": 131,
+          "name": "Bethany Warner",
+          "position": "78"
+        },
+        {
+          "score": 132,
+          "name": "Bridget Stock",
+          "position": "T79"
+        },
+        {
+          "score": 132,
+          "name": "Hannah Schoon",
+          "position": "T79"
+        },
+        {
+          "score": 134,
+          "name": "Taylor Barry",
+          "position": "81"
+        },
+        {
+          "score": 140,
+          "name": "Cheyanne Critchfield",
+          "position": "82"
+        },
+        {
+          "score": 142,
+          "name": "Crystal Thomas",
+          "position": "T83"
+        },
+        {
+          "score": 142,
+          "name": "Khadija Dear",
+          "position": "T83"
+        }
+      ],
+      "documented_players": 84
+    },
+    "man-2019-conway": {
+      "date": "2019-09-23",
+      "date_precision": "day",
+      "course": "Conway Farms Golf Club",
+      "location": "Lake Forest, IL",
+      "score": 70,
+      "position": "",
+      "par_per_round": 71,
+      "to_par": -1,
+      "team_score": 302,
+      "team_place": 1,
+      "nine_splits": [
+        [
+          34,
+          36
+        ]
+      ],
+      "coverage": "partial",
+      "holes": 18,
+      "yards": null,
+      "teams": 6,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 70,
+          "name": "Caroline Smith",
+          "position": null
+        },
+        {
+          "score": 75,
+          "name": "Mara Janess",
+          "position": null
+        },
+        {
+          "score": 76,
+          "name": "Sophia Sulkar",
+          "position": null
+        },
+        {
+          "score": 81,
+          "name": "Samantha Saile",
+          "position": null
+        },
+        {
+          "score": 91,
+          "name": "Phebe Chen",
+          "position": null
+        }
+      ],
+      "documented_players": 5
+    },
+    "man-2019-dual-fremd": {
+      "date": "2019-09-24",
+      "date_precision": "day",
+      "course": "Makray Memorial Golf Club",
+      "location": "Barrington, IL",
+      "score": 38,
+      "position": "3",
+      "par_per_round": 35,
+      "to_par": 3,
+      "team_score": 153,
+      "team_place": 1,
+      "nine_splits": null,
+      "coverage": "nine-hole complete",
+      "holes": 9,
+      "yards": null,
+      "teams": 2,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 37,
+          "name": "Sophia Sulkar",
+          "position": "T1"
+        },
+        {
+          "score": 37,
+          "name": "Mara Janess",
+          "position": "T1"
+        },
+        {
+          "score": 38,
+          "name": "Caroline Smith",
+          "position": "3"
+        },
+        {
+          "score": 41,
+          "name": "Samantha Saile",
+          "position": "T4"
+        },
+        {
+          "score": 41,
+          "name": "Phebe Chen",
+          "position": "T4"
+        },
+        {
+          "score": 46,
+          "name": "Liz Prigge",
+          "position": "6"
+        },
+        {
+          "score": 50,
+          "name": "Sophia Denison",
+          "position": "T7"
+        },
+        {
+          "score": 50,
+          "name": "Allie Prigge",
+          "position": "T7"
+        },
+        {
+          "score": 51,
+          "name": "Kellie Liu",
+          "position": "9"
+        },
+        {
+          "score": 53,
+          "name": "Aerin Oh",
+          "position": "10"
+        },
+        {
+          "score": 57,
+          "name": "Mayu Aso",
+          "position": "11"
+        },
+        {
+          "score": 61,
+          "name": "McKenna Schneider",
+          "position": "12"
+        }
+      ],
+      "documented_players": 12
+    },
+    "man-2019-dual-stevenson": {
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "course": "Makray Memorial Golf Club",
+      "location": "Barrington, IL",
+      "score": 43,
+      "position": "9",
+      "par_per_round": 35,
+      "to_par": 8,
+      "team_score": 166,
+      "team_place": 2,
+      "nine_splits": null,
+      "coverage": "nine-hole partial",
+      "holes": 9,
+      "yards": null,
+      "teams": 2,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 39,
+          "name": "Mara Janess",
+          "position": null
+        },
+        {
+          "score": 39,
+          "name": "Samantha Saile",
+          "position": null
+        },
+        {
+          "score": 43,
+          "name": "Caroline Smith",
+          "position": null
+        },
+        {
+          "score": 45,
+          "name": "Sophia Sulkar",
+          "position": null
+        },
+        {
+          "score": 47,
+          "name": "Phebe Chen",
+          "position": null
+        },
+        {
+          "score": 49,
+          "name": "Sophia Denison",
+          "position": null
+        }
+      ],
+      "documented_players": 6
+    },
+    "man-2019-msl": {
+      "date": "2019-10-01",
+      "date_precision": "day",
+      "course": "Mount Prospect Golf Club",
+      "location": "Mount Prospect, IL",
+      "score": 69,
+      "position": "2",
+      "par_per_round": 70,
+      "to_par": -1,
+      "team_score": 298,
+      "team_place": 1,
+      "nine_splits": [
+        [
+          35,
+          34
+        ]
+      ],
+      "coverage": "complete",
+      "holes": 18,
+      "yards": null,
+      "teams": 12,
+      "source_url": "",
+      "leaderboard": [
+        {
+          "score": 68,
+          "name": "Mara Janess",
+          "position": "1"
+        },
+        {
+          "score": 69,
+          "name": "Caroline Smith",
+          "position": "2"
+        },
+        {
+          "score": 74,
+          "name": "Kelly Kavanagh",
+          "position": "3"
+        },
+        {
+          "score": 79,
+          "name": "Sophia Sulkar",
+          "position": "T4"
+        },
+        {
+          "score": 79,
+          "name": "Symantha Rohwedder",
+          "position": "T4"
+        },
+        {
+          "score": 82,
+          "name": "Samantha Saile",
+          "position": "6"
+        },
+        {
+          "score": 86,
+          "name": "Phebe Chen",
+          "position": "T7"
+        },
+        {
+          "score": 86,
+          "name": "Alisa Patel",
+          "position": "T7"
+        },
+        {
+          "score": 86,
+          "name": "Olivia Accardi",
+          "position": "T7"
+        },
+        {
+          "score": 86,
+          "name": "Emma Preissing",
+          "position": "T7"
+        },
+        {
+          "score": 86,
+          "name": "Bella Peshek",
+          "position": "T7"
+        },
+        {
+          "score": 87,
+          "name": "Sydney Ohr",
+          "position": "T12"
+        },
+        {
+          "score": 87,
+          "name": "Madeline Ritter",
+          "position": "T12"
+        },
+        {
+          "score": 88,
+          "name": "Eva Ruterschmidt",
+          "position": "T14"
+        },
+        {
+          "score": 88,
+          "name": "Natalie Anderson",
+          "position": "T14"
+        },
+        {
+          "score": 88,
+          "name": "Abby Knott",
+          "position": "T14"
+        },
+        {
+          "score": 89,
+          "name": "Sophia Denison",
+          "position": "17"
+        },
+        {
+          "score": 90,
+          "name": "Sadie Zorrilla",
+          "position": "T18"
+        },
+        {
+          "score": 90,
+          "name": "Taylor Lindsey",
+          "position": "T18"
+        },
+        {
+          "score": 90,
+          "name": "Olivia Radtke",
+          "position": "T18"
+        },
+        {
+          "score": 90,
+          "name": "Lauren Christians",
+          "position": "T18"
+        },
+        {
+          "score": 91,
+          "name": "Kelly Allaire",
+          "position": "22"
+        },
+        {
+          "score": 92,
+          "name": "Demitra Ganas",
+          "position": "T23"
+        },
+        {
+          "score": 92,
+          "name": "Bri Arzbaecher",
+          "position": "T23"
+        },
+        {
+          "score": 93,
+          "name": "Grace Majer",
+          "position": "25"
+        },
+        {
+          "score": 94,
+          "name": "Liz Prigge",
+          "position": "T26"
+        },
+        {
+          "score": 94,
+          "name": "Emily Akers",
+          "position": "T26"
+        },
+        {
+          "score": 95,
+          "name": "Kellie Liu",
+          "position": "28"
+        },
+        {
+          "score": 96,
+          "name": "Aerin Oh",
+          "position": "T29"
+        },
+        {
+          "score": 96,
+          "name": "Allie Prigge",
+          "position": "T29"
+        },
+        {
+          "score": 96,
+          "name": "Mayu Aso",
+          "position": "T29"
+        },
+        {
+          "score": 96,
+          "name": "Kathryn Costello",
+          "position": "T29"
+        },
+        {
+          "score": 97,
+          "name": "Teodora Evtimova",
+          "position": "33"
+        },
+        {
+          "score": 98,
+          "name": "Cassie Hyland",
+          "position": "T34"
+        },
+        {
+          "score": 98,
+          "name": "Megan Steffens",
+          "position": "T34"
+        },
+        {
+          "score": 98,
+          "name": "Lauren Schiele",
+          "position": "T34"
+        },
+        {
+          "score": 98,
+          "name": "Julia Moran",
+          "position": "T34"
+        },
+        {
+          "score": 99,
+          "name": "Sarah Carr",
+          "position": "T38"
+        },
+        {
+          "score": 99,
+          "name": "Lauren Steininger",
+          "position": "T38"
+        },
+        {
+          "score": 102,
+          "name": "Sarah Ebert",
+          "position": "40"
+        },
+        {
+          "score": 103,
+          "name": "Sarah Tanny",
+          "position": "41"
+        },
+        {
+          "score": 105,
+          "name": "Molly McFadden",
+          "position": "42"
+        },
+        {
+          "score": 106,
+          "name": "Grace Cloherty",
+          "position": "T43"
+        },
+        {
+          "score": 106,
+          "name": "Jessica Perns",
+          "position": "T43"
+        },
+        {
+          "score": 108,
+          "name": "Hannah Mueller",
+          "position": "T45"
+        },
+        {
+          "score": 108,
+          "name": "Marissa Kurowski",
+          "position": "T45"
+        },
+        {
+          "score": 108,
+          "name": "Allison Mirczuk",
+          "position": "T45"
+        },
+        {
+          "score": 108,
+          "name": "Caitlin Quinn",
+          "position": "T45"
+        },
+        {
+          "score": 111,
+          "name": "Caroline Branas",
+          "position": "T49"
+        },
+        {
+          "score": 111,
+          "name": "Caden Bargowski",
+          "position": "T49"
+        },
+        {
+          "score": 111,
+          "name": "Abbey Van Brunt",
+          "position": "T49"
+        },
+        {
+          "score": 112,
+          "name": "Grace Engwall",
+          "position": "T52"
+        },
+        {
+          "score": 112,
+          "name": "McKenna Schneider",
+          "position": "T52"
+        },
+        {
+          "score": 112,
+          "name": "Erin Neary",
+          "position": "T52"
+        },
+        {
+          "score": 112,
+          "name": "Maya Evans",
+          "position": "T52"
+        },
+        {
+          "score": 112,
+          "name": "Jessica Wise",
+          "position": "T52"
+        },
+        {
+          "score": 113,
+          "name": "Sophia Steele",
+          "position": "T57"
+        },
+        {
+          "score": 113,
+          "name": "Ryan Cloherty",
+          "position": "T57"
+        },
+        {
+          "score": 114,
+          "name": "Aylin Garcia",
+          "position": "T59"
+        },
+        {
+          "score": 114,
+          "name": "Emma Davenport",
+          "position": "T59"
+        },
+        {
+          "score": 115,
+          "name": "Arina Shah",
+          "position": "61"
+        },
+        {
+          "score": 116,
+          "name": "Kaylyn Mackrie",
+          "position": "T62"
+        },
+        {
+          "score": 116,
+          "name": "Anna Scanlan",
+          "position": "T62"
+        },
+        {
+          "score": 117,
+          "name": "Jojo Stepek",
+          "position": "64"
+        },
+        {
+          "score": 122,
+          "name": "Diane Purdes",
+          "position": "65"
+        },
+        {
+          "score": 125,
+          "name": "Rachel Gore",
+          "position": "66"
+        },
+        {
+          "score": 129,
+          "name": "Matilda Prusnick",
+          "position": "67"
+        },
+        {
+          "score": 136,
+          "name": "Hanna Rabbani",
+          "position": "68"
+        },
+        {
+          "score": 137,
+          "name": "Michelle Olechno",
+          "position": "69"
+        },
+        {
+          "score": 144,
+          "name": "Gaby Plascensia",
+          "position": "70"
+        }
+      ],
+      "documented_players": 70
+    },
+    "man-2019-ihsa-reg": {
+      "date": "2019-10-10",
+      "date_precision": "day",
+      "course": "Buffalo Grove Golf Club",
+      "location": "Buffalo Grove, IL",
+      "score": 75,
+      "position": "4",
+      "par_per_round": 75,
+      "to_par": 0,
+      "team_score": 311,
+      "team_place": 2,
+      "nine_splits": [
+        [
+          37,
+          38
+        ]
+      ],
+      "coverage": "complete",
+      "holes": 18,
+      "yards": 5712,
+      "teams": 10,
+      "source_url": "https://www.ihsa.org/archive/gog/2019-20/204654.pdf",
+      "leaderboard": [
+        {
+          "score": 69,
+          "name": "Symantha Rohwedder",
+          "position": "1"
+        },
+        {
+          "score": 73,
+          "name": "Sophia Zhuang",
+          "position": "2"
+        },
+        {
+          "score": 74,
+          "name": "Mara Janess",
+          "position": "3"
+        },
+        {
+          "score": 75,
+          "name": "Caroline Smith",
+          "position": "4"
+        },
+        {
+          "score": 76,
+          "name": "Allie Santos",
+          "position": "5"
+        },
+        {
+          "score": 77,
+          "name": "Emily Duan",
+          "position": "T6"
+        },
+        {
+          "score": 77,
+          "name": "Kelly Kavanagh",
+          "position": "T6"
+        },
+        {
+          "score": 78,
+          "name": "Joyce Bai",
+          "position": "8"
+        },
+        {
+          "score": 80,
+          "name": "Kelly Dong",
+          "position": "T9"
+        },
+        {
+          "score": 80,
+          "name": "Grace Baddeley",
+          "position": "T9"
+        },
+        {
+          "score": 80,
+          "name": "Emilia Schwenk",
+          "position": "T9"
+        },
+        {
+          "score": 81,
+          "name": "Sophia Sulkar",
+          "position": "T12"
+        },
+        {
+          "score": 81,
+          "name": "Sophia Denison",
+          "position": "T12"
+        },
+        {
+          "score": 82,
+          "name": "Kellie Liu",
+          "position": "14"
+        },
+        {
+          "score": 85,
+          "name": "Ally Kovitz",
+          "position": "15"
+        },
+        {
+          "score": 86,
+          "name": "Emma Preissing",
+          "position": "T16"
+        },
+        {
+          "score": 86,
+          "name": "Eva Ruterschmidt",
+          "position": "T16"
+        },
+        {
+          "score": 87,
+          "name": "Samantha Saile",
+          "position": "T18"
+        },
+        {
+          "score": 87,
+          "name": "Julia Yoo",
+          "position": "T18"
+        },
+        {
+          "score": 88,
+          "name": "Phebe Chen",
+          "position": "T20"
+        },
+        {
+          "score": 88,
+          "name": "Bella Peshek",
+          "position": "T20"
+        },
+        {
+          "score": 89,
+          "name": "Olivia Accardi",
+          "position": "22"
+        },
+        {
+          "score": 90,
+          "name": "Sophia Saric",
+          "position": "T23"
+        },
+        {
+          "score": 90,
+          "name": "Liz Prigge",
+          "position": "T23"
+        },
+        {
+          "score": 91,
+          "name": "Alisa Patel",
+          "position": "T25"
+        },
+        {
+          "score": 91,
+          "name": "Sydney Ohr",
+          "position": "T25"
+        },
+        {
+          "score": 92,
+          "name": "Hannah Krugman",
+          "position": "27"
+        },
+        {
+          "score": 93,
+          "name": "Bri Arzbaecher",
+          "position": "28"
+        },
+        {
+          "score": 94,
+          "name": "Lizzy Dini",
+          "position": "29"
+        },
+        {
+          "score": 95,
+          "name": "Jorie Lazarus",
+          "position": "30"
+        },
+        {
+          "score": 97,
+          "name": "Samantha Fahn",
+          "position": "T31"
+        },
+        {
+          "score": 97,
+          "name": "Mayu Aso",
+          "position": "T31"
+        },
+        {
+          "score": 97,
+          "name": "Sarah Ebert",
+          "position": "T31"
+        },
+        {
+          "score": 98,
+          "name": "Megan Fontanetta",
+          "position": "T34"
+        },
+        {
+          "score": 98,
+          "name": "Lauren Steininger",
+          "position": "T34"
+        },
+        {
+          "score": 100,
+          "name": "Rosie Ezgur",
+          "position": "T36"
+        },
+        {
+          "score": 100,
+          "name": "Kathryn Costello",
+          "position": "T36"
+        },
+        {
+          "score": 101,
+          "name": "Charlotte Harrigan",
+          "position": "T38"
+        },
+        {
+          "score": 101,
+          "name": "Aerin Oh",
+          "position": "T38"
+        },
+        {
+          "score": 101,
+          "name": "Kelly Allaire",
+          "position": "T38"
+        },
+        {
+          "score": 102,
+          "name": "Caitlin Quinn",
+          "position": "41"
+        },
+        {
+          "score": 103,
+          "name": "Aylin Garcia",
+          "position": "42"
+        },
+        {
+          "score": 104,
+          "name": "Kyla Guru",
+          "position": "43"
+        },
+        {
+          "score": 105,
+          "name": "Cailey Gross",
+          "position": "44"
+        },
+        {
+          "score": 106,
+          "name": "Allie Prigge",
+          "position": "T45"
+        },
+        {
+          "score": 106,
+          "name": "Olivia Radtke",
+          "position": "T45"
+        },
+        {
+          "score": 110,
+          "name": "Emily Prosser",
+          "position": "T47"
+        },
+        {
+          "score": 110,
+          "name": "Josephine Stepek",
+          "position": "T47"
+        },
+        {
+          "score": 111,
+          "name": "Hannah Mueller",
+          "position": "49"
+        },
+        {
+          "score": 112,
+          "name": "McKenna Schneider",
+          "position": "50"
+        },
+        {
+          "score": 114,
+          "name": "Caroline Branas",
+          "position": "51"
+        },
+        {
+          "score": 115,
+          "name": "Allison Mirczuk",
+          "position": "T52"
+        },
+        {
+          "score": 115,
+          "name": "Caden Bargowski",
+          "position": "T52"
+        },
+        {
+          "score": 120,
+          "name": "Madeline Ritter",
+          "position": "54"
+        },
+        {
+          "score": 126,
+          "name": "Diane Purdes",
+          "position": "55"
+        },
+        {
+          "score": 127,
+          "name": "Abbey Van Brunt",
+          "position": "56"
+        },
+        {
+          "score": 143,
+          "name": "Michelle Olechno",
+          "position": "57"
+        }
+      ],
+      "documented_players": 57
+    },
+    "man-2019-ihsa-sect": {
+      "date": "2019-10-14",
+      "date_precision": "day",
+      "course": "Mount Prospect Golf Club",
+      "location": "Mount Prospect, IL",
+      "score": 67,
+      "position": "1",
+      "par_per_round": 70,
+      "to_par": -3,
+      "team_score": 306,
+      "team_place": 2,
+      "nine_splits": [
+        [
+          33,
+          34
+        ]
+      ],
+      "coverage": "complete",
+      "holes": 18,
+      "yards": 5465,
+      "teams": 12,
+      "source_url": "https://www.ihsa.org/archive/gog/2019-20/204598.pdf",
+      "leaderboard": [
+        {
+          "score": 67,
+          "name": "Caroline Smith",
+          "position": "1"
+        },
+        {
+          "score": 68,
+          "name": "Emily Duan",
+          "position": "2"
+        },
+        {
+          "score": 72,
+          "name": "Lexi Schulman",
+          "position": "3"
+        },
+        {
+          "score": 73,
+          "name": "Katelyn Sayyalinh",
+          "position": "T4"
+        },
+        {
+          "score": 73,
+          "name": "Kelly Kavanagh",
+          "position": "T4"
+        },
+        {
+          "score": 74,
+          "name": "Allie Santos",
+          "position": "6"
+        },
+        {
+          "score": 75,
+          "name": "Kaylin Johnson",
+          "position": "7"
+        },
+        {
+          "score": 76,
+          "name": "Mara Janess",
+          "position": "8"
+        },
+        {
+          "score": 77,
+          "name": "Bryana Hogan",
+          "position": "9"
+        },
+        {
+          "score": 78,
+          "name": "Sophia Zhuang",
+          "position": "T10"
+        },
+        {
+          "score": 78,
+          "name": "Joyce Bai",
+          "position": "T10"
+        },
+        {
+          "score": 78,
+          "name": "Brooke Bayless",
+          "position": "T10"
+        },
+        {
+          "score": 78,
+          "name": "Molly Lyne",
+          "position": "T10"
+        },
+        {
+          "score": 78,
+          "name": "Katie Matustik",
+          "position": "T10"
+        },
+        {
+          "score": 78,
+          "name": "Brighton Young",
+          "position": "T10"
+        },
+        {
+          "score": 79,
+          "name": "Kelly Dong",
+          "position": "T16"
+        },
+        {
+          "score": 79,
+          "name": "Roslyn Leitner",
+          "position": "T16"
+        },
+        {
+          "score": 79,
+          "name": "Allison Yohanan",
+          "position": "T16"
+        },
+        {
+          "score": 80,
+          "name": "Isabella Spinazze",
+          "position": "T19"
+        },
+        {
+          "score": 80,
+          "name": "Sophia Sulkar",
+          "position": "T19"
+        },
+        {
+          "score": 81,
+          "name": "Avery Frick",
+          "position": "T21"
+        },
+        {
+          "score": 81,
+          "name": "Faith Wang",
+          "position": "T21"
+        },
+        {
+          "score": 81,
+          "name": "Emma Preissing",
+          "position": "T21"
+        },
+        {
+          "score": 82,
+          "name": "Kayla Sayyalinh",
+          "position": "T24"
+        },
+        {
+          "score": 82,
+          "name": "Catie Nekola",
+          "position": "T24"
+        },
+        {
+          "score": 82,
+          "name": "Sarah Podjasek",
+          "position": "T24"
+        },
+        {
+          "score": 82,
+          "name": "Kelsey O'Connor",
+          "position": "T24"
+        },
+        {
+          "score": 82,
+          "name": "Ally Kovitz",
+          "position": "T24"
+        },
+        {
+          "score": 83,
+          "name": "Susa Carlson",
+          "position": "T29"
+        },
+        {
+          "score": 83,
+          "name": "Sophia Denison",
+          "position": "T29"
+        },
+        {
+          "score": 83,
+          "name": "Paige Breslin",
+          "position": "T29"
+        },
+        {
+          "score": 83,
+          "name": "Kellie Liu",
+          "position": "T29"
+        },
+        {
+          "score": 84,
+          "name": "Maya Chavez",
+          "position": "T33"
+        },
+        {
+          "score": 84,
+          "name": "Liz Prigge",
+          "position": "T33"
+        },
+        {
+          "score": 85,
+          "name": "Anna Monroe",
+          "position": "T35"
+        },
+        {
+          "score": 85,
+          "name": "Gianna Martino",
+          "position": "T35"
+        },
+        {
+          "score": 85,
+          "name": "Kiana Pouyat",
+          "position": "T35"
+        },
+        {
+          "score": 85,
+          "name": "Samantha Saile",
+          "position": "T35"
+        },
+        {
+          "score": 85,
+          "name": "Renata Petersen",
+          "position": "T35"
+        },
+        {
+          "score": 85,
+          "name": "Reese Stovall",
+          "position": "T35"
+        },
+        {
+          "score": 85,
+          "name": "Emily Koh",
+          "position": "T35"
+        },
+        {
+          "score": 85,
+          "name": "Grace Baddeley",
+          "position": "T35"
+        },
+        {
+          "score": 85,
+          "name": "Emilia Schwenk",
+          "position": "T35"
+        },
+        {
+          "score": 86,
+          "name": "Reese Clark",
+          "position": "T44"
+        },
+        {
+          "score": 86,
+          "name": "Colleen Rutledge",
+          "position": "T44"
+        },
+        {
+          "score": 86,
+          "name": "Annie McQueeny",
+          "position": "T44"
+        },
+        {
+          "score": 86,
+          "name": "Olivia Accardi",
+          "position": "T44"
+        },
+        {
+          "score": 86,
+          "name": "Symantha Rohwedder",
+          "position": "T44"
+        },
+        {
+          "score": 87,
+          "name": "Sarah Fergus",
+          "position": "T49"
+        },
+        {
+          "score": 87,
+          "name": "Lauren Kempf",
+          "position": "T49"
+        },
+        {
+          "score": 87,
+          "name": "Sydney Bornhorst",
+          "position": "T49"
+        },
+        {
+          "score": 88,
+          "name": "Caroline Stevenson",
+          "position": "T52"
+        },
+        {
+          "score": 88,
+          "name": "Chloe Lee",
+          "position": "T52"
+        },
+        {
+          "score": 88,
+          "name": "Phebe Chen",
+          "position": "T52"
+        },
+        {
+          "score": 88,
+          "name": "Nina Shaffer",
+          "position": "T52"
+        },
+        {
+          "score": 88,
+          "name": "Bri Arzbaecher",
+          "position": "T52"
+        },
+        {
+          "score": 89,
+          "name": "Payton DeBruler",
+          "position": "T57"
+        },
+        {
+          "score": 89,
+          "name": "Katharine Marshall",
+          "position": "T57"
+        },
+        {
+          "score": 89,
+          "name": "Alisa Patel",
+          "position": "T57"
+        },
+        {
+          "score": 90,
+          "name": "Sophia Saric",
+          "position": "60"
+        },
+        {
+          "score": 91,
+          "name": "Ahna Doherty",
+          "position": "T61"
+        },
+        {
+          "score": 91,
+          "name": "Elizabeth Lyon",
+          "position": "T61"
+        },
+        {
+          "score": 91,
+          "name": "Alyson Kee",
+          "position": "T61"
+        },
+        {
+          "score": 91,
+          "name": "Lorelei Oomens",
+          "position": "T61"
+        },
+        {
+          "score": 91,
+          "name": "Lily McAuliffe",
+          "position": "T61"
+        },
+        {
+          "score": 91,
+          "name": "Kellie Shanahan",
+          "position": "T61"
+        },
+        {
+          "score": 91,
+          "name": "Emily Roberts",
+          "position": "T61"
+        },
+        {
+          "score": 93,
+          "name": "Emily Kaminsky",
+          "position": "T68"
+        },
+        {
+          "score": 93,
+          "name": "Kendall DePaul",
+          "position": "T68"
+        },
+        {
+          "score": 93,
+          "name": "Gianna Farinella",
+          "position": "T68"
+        },
+        {
+          "score": 94,
+          "name": "Lucy Rogers",
+          "position": "T71"
+        },
+        {
+          "score": 94,
+          "name": "Molly Baker",
+          "position": "T71"
+        },
+        {
+          "score": 94,
+          "name": "Emma Fields",
+          "position": "T71"
+        },
+        {
+          "score": 94,
+          "name": "Ella Marsden",
+          "position": "T71"
+        },
+        {
+          "score": 95,
+          "name": "Taylor Stephenson",
+          "position": "T75"
+        },
+        {
+          "score": 95,
+          "name": "Bella Peshek",
+          "position": "T75"
+        },
+        {
+          "score": 96,
+          "name": "Abby Watt",
+          "position": "T77"
+        },
+        {
+          "score": 96,
+          "name": "Rebecca Curley",
+          "position": "T77"
+        },
+        {
+          "score": 96,
+          "name": "Sydney Ohr",
+          "position": "T77"
+        },
+        {
+          "score": 97,
+          "name": "Liv Romer",
+          "position": "80"
+        },
+        {
+          "score": 98,
+          "name": "Debby Chung",
+          "position": "T81"
+        },
+        {
+          "score": 98,
+          "name": "Sophia Evers",
+          "position": "T81"
+        },
+        {
+          "score": 98,
+          "name": "Gabby Garza",
+          "position": "T81"
+        },
+        {
+          "score": 99,
+          "name": "Maddy Forster",
+          "position": "84"
+        },
+        {
+          "score": 100,
+          "name": "Lexie Hill",
+          "position": "T85"
+        },
+        {
+          "score": 100,
+          "name": "Eva Ruterschmidt",
+          "position": "T85"
+        },
+        {
+          "score": 102,
+          "name": "Aleksa Gizewicz",
+          "position": "T87"
+        },
+        {
+          "score": 102,
+          "name": "Joella Greeley",
+          "position": "T87"
+        },
+        {
+          "score": 102,
+          "name": "Molly King",
+          "position": "T87"
+        },
+        {
+          "score": 103,
+          "name": "Coe Walberg",
+          "position": "90"
+        },
+        {
+          "score": 104,
+          "name": "Mia Bornhorst",
+          "position": "91"
+        },
+        {
+          "score": 105,
+          "name": "Anna Homb",
+          "position": "T92"
+        },
+        {
+          "score": 105,
+          "name": "Lizzy Dini",
+          "position": "T92"
+        },
+        {
+          "score": 105,
+          "name": "Jocelyn Currie",
+          "position": "T92"
+        },
+        {
+          "score": 105,
+          "name": "Elizabeth Tucker",
+          "position": "T92"
+        },
+        {
+          "score": 105,
+          "name": "Hope Markley",
+          "position": "T92"
+        },
+        {
+          "score": 105,
+          "name": "Natalie Altenhoff",
+          "position": "T92"
+        },
+        {
+          "score": 106,
+          "name": "Diya Iyer",
+          "position": "98"
+        },
+        {
+          "score": 109,
+          "name": "Allison Boroski",
+          "position": "T99"
+        },
+        {
+          "score": 109,
+          "name": "Courtney Simpson",
+          "position": "T99"
+        },
+        {
+          "score": 110,
+          "name": "Maddie Kosobucki",
+          "position": "T101"
+        },
+        {
+          "score": 110,
+          "name": "Rachel Nelson",
+          "position": "T101"
+        },
+        {
+          "score": 111,
+          "name": "Izzy Villagomez",
+          "position": "103"
+        },
+        {
+          "score": 112,
+          "name": "Allie Vosberg",
+          "position": "104"
+        },
+        {
+          "score": 114,
+          "name": "Allie Maag",
+          "position": "105"
+        },
+        {
+          "score": 115,
+          "name": "Kaylie McKenna",
+          "position": "106"
+        },
+        {
+          "score": 117,
+          "name": "Meredith Hubbartt",
+          "position": "107"
+        },
+        {
+          "score": 119,
+          "name": "Grace Cappelle",
+          "position": "108"
+        },
+        {
+          "score": 120,
+          "name": "Lauren Crow",
+          "position": "109"
+        },
+        {
+          "score": 124,
+          "name": "Ellie Day",
+          "position": "110"
+        },
+        {
+          "score": 138,
+          "name": "Nevin Runge",
+          "position": "111"
+        }
+      ],
+      "documented_players": 111
+    },
+    "man-2019-ihsa-state": {
+      "date": "2019-10-18",
+      "date_precision": "day",
+      "course": "Hickory Point Golf Club",
+      "location": "Forsyth, IL",
+      "score": 148,
+      "position": "T3",
+      "par_per_round": 72,
+      "to_par": 4,
+      "team_score": 602,
+      "team_place": 2,
+      "nine_splits": [
+        [
+          37,
+          37
+        ],
+        [
+          37,
+          37
+        ]
+      ],
+      "coverage": "existing complete",
+      "holes": 18,
+      "yards": null,
+      "teams": 12,
+      "source_url": "https://www.ihsa.org/archive/gog/2019-20/2ires2.htm",
+      "documented_players": 109,
+      "round_field_counts": [
+        109,
+        70
+      ]
+    }
+  },
+  "team_record": {
+    "overall_wins": 11,
+    "overall_losses": 1,
+    "conference_wins": 11,
+    "conference_losses": 0,
+    "conference_champion": true,
+    "regional_place": 2,
+    "sectional_place": 2,
+    "state_runner_up": true
+  },
+  "review": [
+    "Photographed match-specific sheets take precedence over summary when pars differ (Sep 3 and Sep 4 Makray par 35; season summary lists 36).",
+    "Midlothian par unresolved: season recap prints 68 but Caroline’s row says 70, -2; no matching 2019 scorecard.",
+    "Regional official IHSA PDF confirms 4th, not 3rd, and tournament par 75, 5712 yards.",
+    "Sectional official PDF confirms 67 vs Emily Duan 68, 111 scored golfers, one non-scoring player.",
+    "Nine-hole fields are archived as nine-hole results; not mixed into 18-hole field analytics.",
+    "Original photos and personal memories retained privately."
+  ],
+  "team_results": {
+    "barrington": [
+      [
+        "Barrington",
+        296
+      ],
+      [
+        "Brookfield Central",
+        310
+      ],
+      [
+        "Lincoln-Way Central",
+        318
+      ],
+      [
+        "Highland Park",
+        324
+      ],
+      [
+        "Lake Forest",
+        325
+      ],
+      [
+        "Glenbrook South",
+        329
+      ],
+      [
+        "Lake Zurich",
+        350
+      ],
+      [
+        "St. Charles East",
+        352
+      ],
+      [
+        "Libertyville",
+        366
+      ],
+      [
+        "Buffalo Grove",
+        373
+      ],
+      [
+        "Wheaton Academy",
+        419
+      ]
+    ],
+    "waukegan": [
+      [
+        "Stevenson",
+        306
+      ],
+      [
+        "Barrington",
+        312
+      ],
+      [
+        "Naperville North",
+        315
+      ],
+      [
+        "Loyola Academy",
+        324
+      ],
+      [
+        "St. Charles North",
+        329
+      ],
+      [
+        "Hinsdale Central",
+        329
+      ],
+      [
+        "Lincoln-Way Central",
+        330
+      ],
+      [
+        "New Trier",
+        333
+      ],
+      [
+        "Prospect",
+        347
+      ],
+      [
+        "Highland Park",
+        357
+      ],
+      [
+        "Lake Forest",
+        357
+      ],
+      [
+        "Wheaton Warrenville South",
+        376
+      ],
+      [
+        "Joliet Township",
+        378
+      ],
+      [
+        "Lakes",
+        383
+      ],
+      [
+        "Warren",
+        391
+      ],
+      [
+        "Maine South",
+        392
+      ],
+      [
+        "Wheaton Academy",
+        412
+      ],
+      [
+        "Niles West",
+        521
+      ],
+      [
+        "Waukegan",
+        532
+      ]
+    ],
+    "msl": [
+      [
+        "Barrington",
+        298
+      ],
+      [
+        "Prospect",
+        332
+      ],
+      [
+        "Hersey",
+        369
+      ],
+      [
+        "Buffalo Grove",
+        373
+      ],
+      [
+        "Rolling Meadows",
+        374
+      ],
+      [
+        "Conant",
+        379
+      ],
+      [
+        "Fremd",
+        381
+      ],
+      [
+        "Elk Grove",
+        394
+      ],
+      [
+        "Schaumburg",
+        410
+      ],
+      [
+        "Palatine",
+        417
+      ],
+      [
+        "Wheeling",
+        455
+      ],
+      [
+        "Hoffman Estates",
+        467
+      ]
+    ],
+    "ihsa-reg": [
+      [
+        "Stevenson",
+        304
+      ],
+      [
+        "Barrington",
+        311
+      ],
+      [
+        "Prospect",
+        340
+      ],
+      [
+        "Deerfield",
+        357
+      ],
+      [
+        "Highland Park",
+        362
+      ],
+      [
+        "Fremd",
+        370
+      ],
+      [
+        "Buffalo Grove",
+        376
+      ],
+      [
+        "Hersey",
+        386
+      ],
+      [
+        "Palatine",
+        426
+      ],
+      [
+        "Wheeling",
+        448
+      ]
+    ],
+    "ihsa-sect": [
+      [
+        "Stevenson",
+        298
+      ],
+      [
+        "Barrington",
+        306
+      ],
+      [
+        "Geneva",
+        327
+      ],
+      [
+        "Prospect",
+        328
+      ],
+      [
+        "St. Charles North",
+        333
+      ],
+      [
+        "Lake Forest",
+        344
+      ],
+      [
+        "Lake Zurich",
+        346
+      ],
+      [
+        "Rockford Guilford",
+        351
+      ],
+      [
+        "Huntley",
+        351
+      ],
+      [
+        "Libertyville",
+        368
+      ],
+      [
+        "Crystal Lake Central",
+        379
+      ],
+      [
+        "Mundelein Carmel",
+        438
+      ]
+    ],
+    "ihsa-state": [
+      [
+        "Stevenson",
+        601
+      ],
+      [
+        "Barrington",
+        602
+      ],
+      [
+        "Loyola",
+        636
+      ],
+      [
+        "Lincoln-Way Central",
+        641
+      ],
+      [
+        "Naperville North",
+        643
+      ],
+      [
+        "O’Fallon",
+        646
+      ],
+      [
+        "Sandburg",
+        647
+      ],
+      [
+        "New Trier",
+        650
+      ]
+    ],
+    "conway": [
+      [
+        "Barrington",
+        302
+      ],
+      [
+        "Stevenson",
+        320
+      ],
+      [
+        "Loyola",
+        335
+      ],
+      [
+        "Lake Forest",
+        373
+      ],
+      [
+        "Prospect",
+        null
+      ],
+      [
+        "New Trier",
+        null
+      ]
+    ],
+    "rusk": [
+      [
+        "Loyola",
+        307
+      ],
+      [
+        "Barrington",
+        307
+      ],
+      [
+        "Normal U-High",
+        318
+      ],
+      [
+        "New Trier",
+        321
+      ],
+      [
+        "Normal Community",
+        325
+      ],
+      [
+        "Sacred Heart-Griffin",
+        335
+      ],
+      [
+        "St. Teresa",
+        null
+      ],
+      [
+        "Belleville West",
+        396
+      ],
+      [
+        "Charleston",
+        405
+      ],
+      [
+        "Oak Park/River Forest",
+        413
+      ],
+      [
+        "Dunlap",
+        421
+      ],
+      [
+        "Mt. Zion",
+        444
+      ],
+      [
+        "Eisenhower",
+        544
+      ]
+    ]
+  },
+  "scoring_summary": {
+    "nine_hole_rounds": 8,
+    "nine_hole_average": 37.125,
+    "eighteen_hole_rounds": 10,
+    "eighteen_hole_average": 71.6
+  }
+}
