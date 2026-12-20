@@ -15,14 +15,7 @@
    "group": 14,
    "dur": "04:43",
    "course": "Al Maaden Golf Marrakech",
-   "partners": [
-    {
-     "name": "Sophie Bert"
-    },
-    {
-     "name": "Saanvi Somu"
-    }
-   ]
+   "partners": []
   },
   {
    "rn": 2,
@@ -31,14 +24,7 @@
    "group": 7,
    "dur": "04:56",
    "course": "Royal Golf Marrakech",
-   "partners": [
-    {
-     "name": "Sophie Bert"
-    },
-    {
-     "name": "Saanvi Somu"
-    }
-   ]
+   "partners": []
   },
   {
    "rn": 3,
@@ -71,7 +57,23 @@
      "name": "Caitlyn Macnab"
     }
    ]
+  },
+  {
+   "rn": 5,
+   "t": "2026-12-20T10:10Z",
+   "start": 10,
+   "group": 18,
+   "dur": "04:42",
+   "course": "Al Maaden Golf Marrakech",
+   "partners": [
+    {
+     "name": "Vania Simont (a)"
+    },
+    {
+     "name": "Anuradha Chaudhuri (a)"
+    }
+   ]
   }
  ],
- "fetched": "2026-12-19T23:55Z"
+ "fetched": "2026-12-20T14:57Z"
 }

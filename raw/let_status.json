@@ -1,11 +1,11 @@
 {
  "man-2026-let-qs-final": {
-  "board": 4,
-  "cards": 592,
+  "board": 5,
+  "cards": 298,
   "code": "QB24",
   "final": false,
   "ok": true,
-  "players": 148,
+  "players": 67,
   "when": "2026-12-20"
  },
  "man-2026-let-qs-pre": {
