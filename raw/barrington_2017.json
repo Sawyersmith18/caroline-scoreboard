@@ -11,7 +11,473 @@
       "team_place": 1,
       "par_per_round": 71,
       "yards": null,
-      "nine_splits": null
+      "nine_splits": null,
+      "course": "Bonnie Dundee GC",
+      "location": "Carpentersville, IL",
+      "score": 70,
+      "position": "T3",
+      "to_par": -1,
+      "date_precision": "month",
+      "team_results": [
+        [
+          "Barrington",
+          295
+        ],
+        [
+          "Brookfield Central",
+          308
+        ],
+        [
+          "Naperville North",
+          316
+        ],
+        [
+          "St. Charles East",
+          322
+        ],
+        [
+          "Highland Park",
+          328
+        ],
+        [
+          "Glenbrook South",
+          348
+        ],
+        [
+          "Lake Zurich",
+          348
+        ],
+        [
+          "Lake Forest",
+          353
+        ],
+        [
+          "Buffalo Grove",
+          354
+        ],
+        [
+          "Glenbard West",
+          371
+        ],
+        [
+          "Wheaton Academy",
+          373
+        ]
+      ],
+      "leaderboard": [
+        {
+          "name": "Nicole Jordan",
+          "school": null,
+          "score": 68,
+          "position": "T1"
+        },
+        {
+          "name": "Samantha Moody",
+          "school": null,
+          "score": 68,
+          "position": "T1"
+        },
+        {
+          "name": "Caroline Smith",
+          "school": null,
+          "score": 70,
+          "position": "T3"
+        },
+        {
+          "name": "Symantha Rohwedder",
+          "school": null,
+          "score": 70,
+          "position": "T3"
+        },
+        {
+          "name": "Maria Perakis",
+          "school": null,
+          "score": 70,
+          "position": "T3"
+        },
+        {
+          "name": "Riley Sullivan",
+          "school": null,
+          "score": 71,
+          "position": "6"
+        },
+        {
+          "name": "Lauren Nay",
+          "school": null,
+          "score": 72,
+          "position": "T7"
+        },
+        {
+          "name": "Jasmine Yi",
+          "school": null,
+          "score": 72,
+          "position": "T7"
+        },
+        {
+          "name": "Emily Balding",
+          "school": null,
+          "score": 73,
+          "position": "T9"
+        },
+        {
+          "name": "Olivia Lee",
+          "school": null,
+          "score": 73,
+          "position": "T9"
+        },
+        {
+          "name": "Lexi Romero",
+          "school": null,
+          "score": 75,
+          "position": "T11"
+        },
+        {
+          "name": "Stephanie Su",
+          "school": null,
+          "score": 75,
+          "position": "T11"
+        },
+        {
+          "name": "Adrienne Rohwedder",
+          "school": null,
+          "score": 75,
+          "position": "T11"
+        },
+        {
+          "name": "Maggie Hoffman",
+          "school": null,
+          "score": 77,
+          "position": "T14"
+        },
+        {
+          "name": "Sophia Sun",
+          "school": null,
+          "score": 77,
+          "position": "T14"
+        },
+        {
+          "name": "Mara Flaherty",
+          "school": null,
+          "score": 78,
+          "position": "T16"
+        },
+        {
+          "name": "Ishani Majmudar",
+          "school": null,
+          "score": 78,
+          "position": "T16"
+        },
+        {
+          "name": "Julia Shafir",
+          "school": null,
+          "score": 78,
+          "position": "T16"
+        },
+        {
+          "name": "Kelsey Kee",
+          "school": null,
+          "score": 78,
+          "position": "T16"
+        },
+        {
+          "name": "Bry Hogan",
+          "school": null,
+          "score": 79,
+          "position": "T20"
+        },
+        {
+          "name": "Isabella Martino",
+          "school": null,
+          "score": 79,
+          "position": "T20"
+        },
+        {
+          "name": "Jennifer Berardi",
+          "school": null,
+          "score": 82,
+          "position": "T22"
+        },
+        {
+          "name": "Swetha Seshadri",
+          "school": null,
+          "score": 82,
+          "position": "T22"
+        },
+        {
+          "name": "Emma Whitfield",
+          "school": null,
+          "score": 83,
+          "position": "T24"
+        },
+        {
+          "name": "Caroline Cunniff",
+          "school": null,
+          "score": 83,
+          "position": "T24"
+        },
+        {
+          "name": "Hannah Martin",
+          "school": null,
+          "score": 83,
+          "position": "T24"
+        },
+        {
+          "name": "Avani Shah",
+          "school": null,
+          "score": 83,
+          "position": "T24"
+        },
+        {
+          "name": "Emily Nay",
+          "school": null,
+          "score": 84,
+          "position": "28"
+        },
+        {
+          "name": "Lexi Kovitz",
+          "school": null,
+          "score": 85,
+          "position": "T29"
+        },
+        {
+          "name": "Sami Kruk",
+          "school": null,
+          "score": 85,
+          "position": "T29"
+        },
+        {
+          "name": "Bonnie Jin",
+          "school": null,
+          "score": 85,
+          "position": "T29"
+        },
+        {
+          "name": "Ysabella Arrojo",
+          "school": null,
+          "score": 86,
+          "position": "T32"
+        },
+        {
+          "name": "Margaret Harmon",
+          "school": null,
+          "score": 86,
+          "position": "T32"
+        },
+        {
+          "name": "Erin Shalala",
+          "school": null,
+          "score": 86,
+          "position": "T32"
+        },
+        {
+          "name": "Sydney Kirsch",
+          "school": null,
+          "score": 87,
+          "position": "35"
+        },
+        {
+          "name": "Unidentified (36)",
+          "school": null,
+          "score": 88,
+          "position": "36"
+        },
+        {
+          "name": "Grace Westerhoff",
+          "school": null,
+          "score": 91,
+          "position": "T37"
+        },
+        {
+          "name": "Emma Lin",
+          "school": null,
+          "score": 91,
+          "position": "T37"
+        },
+        {
+          "name": "Haley York",
+          "school": null,
+          "score": 92,
+          "position": "39"
+        },
+        {
+          "name": "Francesca Herlehy",
+          "school": null,
+          "score": 93,
+          "position": "T40"
+        },
+        {
+          "name": "Alisa Patel",
+          "school": null,
+          "score": 93,
+          "position": "T40"
+        },
+        {
+          "name": "Riley Donahue",
+          "school": null,
+          "score": 93,
+          "position": "T40"
+        },
+        {
+          "name": "Kaki Feerick",
+          "school": null,
+          "score": 94,
+          "position": "T43"
+        },
+        {
+          "name": "Sydney Mullady",
+          "school": null,
+          "score": 94,
+          "position": "T43"
+        },
+        {
+          "name": "Kendall Kisselle",
+          "school": null,
+          "score": 94,
+          "position": "T43"
+        },
+        {
+          "name": "Ann Bertane",
+          "school": null,
+          "score": 95,
+          "position": "T46"
+        },
+        {
+          "name": "Grace Loverde",
+          "school": null,
+          "score": 95,
+          "position": "T46"
+        },
+        {
+          "name": "Alyson Kee",
+          "school": null,
+          "score": 96,
+          "position": "T48"
+        },
+        {
+          "name": "Claire McLoone",
+          "school": null,
+          "score": 96,
+          "position": "T48"
+        },
+        {
+          "name": "Zoe Childs",
+          "school": null,
+          "score": 97,
+          "position": "T50"
+        },
+        {
+          "name": "Sarah Podjasek",
+          "school": null,
+          "score": 97,
+          "position": "T50"
+        },
+        {
+          "name": "Vivien Skutnik",
+          "school": null,
+          "score": 98,
+          "position": "T52"
+        },
+        {
+          "name": "Emilia Schwenk",
+          "school": null,
+          "score": 98,
+          "position": "T52"
+        },
+        {
+          "name": "Elizabeth Lyon",
+          "school": null,
+          "score": 99,
+          "position": "T54"
+        },
+        {
+          "name": "Taylor Schwab",
+          "school": null,
+          "score": 99,
+          "position": "T54"
+        },
+        {
+          "name": "Kat Munns",
+          "school": null,
+          "score": 100,
+          "position": "T56"
+        },
+        {
+          "name": "Alex Leitl",
+          "school": null,
+          "score": 100,
+          "position": "T56"
+        },
+        {
+          "name": "Taylor Beck",
+          "school": null,
+          "score": 102,
+          "position": "T58"
+        },
+        {
+          "name": "Elena Falkiner",
+          "school": null,
+          "score": 102,
+          "position": "T58"
+        },
+        {
+          "name": "Olivia DeMattia",
+          "school": null,
+          "score": 103,
+          "position": "60"
+        },
+        {
+          "name": "Sara Chaker",
+          "school": null,
+          "score": 104,
+          "position": "61"
+        },
+        {
+          "name": "Emily Carlson",
+          "school": null,
+          "score": 106,
+          "position": "T62"
+        },
+        {
+          "name": "Ellie Coniaris",
+          "school": null,
+          "score": 106,
+          "position": "T62"
+        },
+        {
+          "name": "Isabella Bosley",
+          "school": null,
+          "score": 107,
+          "position": "64"
+        },
+        {
+          "name": "Elizabeth Watson",
+          "school": null,
+          "score": 113,
+          "position": "65"
+        },
+        {
+          "name": "Anna Rose McCarthy",
+          "school": null,
+          "score": 122,
+          "position": "66"
+        },
+        {
+          "name": "Caleigh Schmidt",
+          "school": null,
+          "score": 127,
+          "position": "67"
+        },
+        {
+          "name": "Katie Lemting",
+          "school": null,
+          "score": 137,
+          "position": "68"
+        }
+      ],
+      "coverage": "scored field",
+      "field_size": 68,
+      "field_mean": 89.088,
+      "note": "Row 36 name clipped. Wheeling incomplete at 247. Cindy Dang has no score. Page 8 also lists Phebe at 90 and Emily at 83. Neither can be securely matched to a posted score. Not added twice."
     },
     "man-2017-barrington-classic": {
       "date": "2017-08-15",
@@ -20,44 +486,2034 @@
       "team_place": 2,
       "par_per_round": 71,
       "yards": null,
-      "nine_splits": null
+      "nine_splits": null,
+      "course": "Lake Barrington Shores",
+      "location": "Lake Barrington, IL",
+      "score": 73,
+      "position": "4",
+      "to_par": 2,
+      "date_precision": "day",
+      "team_results": [
+        [
+          "New Trier",
+          298
+        ],
+        [
+          "Barrington",
+          305
+        ],
+        [
+          "Loyola",
+          323
+        ],
+        [
+          "St. Charles North",
+          332
+        ],
+        [
+          "Glenbrook North",
+          373
+        ],
+        [
+          "Wheaton Warrenville South",
+          373
+        ],
+        [
+          "Libertyville",
+          404
+        ]
+      ],
+      "leaderboard": [
+        {
+          "name": "Penelope Tir",
+          "school": "New Trier",
+          "score": 70,
+          "position": "1"
+        },
+        {
+          "name": "Nicole Ciskowski",
+          "school": "Barrington",
+          "score": 70,
+          "position": "2"
+        },
+        {
+          "name": "Nina Rutkowski",
+          "school": "Loyola",
+          "score": 72,
+          "position": "3"
+        },
+        {
+          "name": "Rachel Rhee",
+          "school": "New Trier",
+          "score": 73,
+          "position": "5"
+        },
+        {
+          "name": "Caroline Smith",
+          "school": "Barrington",
+          "score": 73,
+          "position": "4"
+        },
+        {
+          "name": "Sarah Hauenstein",
+          "school": "Wheaton Warrenville South",
+          "score": 76,
+          "position": "6"
+        },
+        {
+          "name": "Lizzie Kenter",
+          "school": "New Trier",
+          "score": 77,
+          "position": "7"
+        },
+        {
+          "name": "Audrey Tir",
+          "school": "New Trier",
+          "score": 78,
+          "position": "9"
+        },
+        {
+          "name": "Sarah Arnold",
+          "school": "St. Charles North",
+          "score": 78,
+          "position": "8"
+        },
+        {
+          "name": "Abbie Kaestle",
+          "school": "New Trier",
+          "score": 79,
+          "position": "10"
+        },
+        {
+          "name": "Mary Boesen",
+          "school": "Loyola",
+          "score": 80,
+          "position": "T11"
+        },
+        {
+          "name": "Hadley Moritz",
+          "school": "Wheaton Warrenville South",
+          "score": 80,
+          "position": "T11"
+        },
+        {
+          "name": "Olivia Lee",
+          "school": "Barrington",
+          "score": 81,
+          "position": "T13"
+        },
+        {
+          "name": "Maggie Hoffman",
+          "school": "Barrington",
+          "score": 81,
+          "position": "T13"
+        },
+        {
+          "name": "Emma Hayes",
+          "school": "St. Charles North",
+          "score": 83,
+          "position": "15"
+        },
+        {
+          "name": "Ishani Majmudar",
+          "school": "Barrington",
+          "score": 84,
+          "position": "T16"
+        },
+        {
+          "name": "Phebe Chen",
+          "school": "Barrington",
+          "score": 84,
+          "position": "T16"
+        },
+        {
+          "name": "Megan Gabor",
+          "school": "New Trier",
+          "score": 85,
+          "position": "T18"
+        },
+        {
+          "name": "Grace Kryscio",
+          "school": "Loyola",
+          "score": 85,
+          "position": "T18"
+        },
+        {
+          "name": "Brooke Bayless",
+          "school": "St. Charles North",
+          "score": 85,
+          "position": "T18"
+        },
+        {
+          "name": "Tatum Koehn",
+          "school": "Loyola",
+          "score": 86,
+          "position": "T21"
+        },
+        {
+          "name": "Katelyn David",
+          "school": "St. Charles North",
+          "score": 86,
+          "position": "T21"
+        },
+        {
+          "name": "Swetha Seshadri",
+          "school": "Barrington",
+          "score": 89,
+          "position": "T23"
+        },
+        {
+          "name": "Lilly Gentzkow",
+          "school": "Loyola",
+          "score": 89,
+          "position": "T23"
+        },
+        {
+          "name": "Claire Choi",
+          "school": "Glenbrook North",
+          "score": 90,
+          "position": "25"
+        },
+        {
+          "name": "Stephanie Suh",
+          "school": "Glenbrook North",
+          "score": 91,
+          "position": "T26"
+        },
+        {
+          "name": "Ashley Choi",
+          "school": "Glenbrook North",
+          "score": 91,
+          "position": "T26"
+        },
+        {
+          "name": "Shea Graf",
+          "school": "Loyola",
+          "score": 93,
+          "position": "28"
+        },
+        {
+          "name": "Katie Zurek",
+          "school": "Libertyville",
+          "score": 98,
+          "position": "29"
+        },
+        {
+          "name": "Emma Milowski",
+          "school": "Libertyville",
+          "score": 99,
+          "position": "30"
+        },
+        {
+          "name": "Leah Won",
+          "school": "Glenbrook North",
+          "score": 101,
+          "position": "T31"
+        },
+        {
+          "name": "Colby Roberts",
+          "school": "Libertyville",
+          "score": 101,
+          "position": "T31"
+        },
+        {
+          "name": "Ashley Suh",
+          "school": "Glenbrook North",
+          "score": 105,
+          "position": "33"
+        },
+        {
+          "name": "Lauren Kavathas",
+          "school": "Libertyville",
+          "score": 106,
+          "position": "34"
+        },
+        {
+          "name": "Elle O'Connell",
+          "school": "Wheaton Warrenville South",
+          "score": 107,
+          "position": "35"
+        },
+        {
+          "name": "Isabella Spinazze",
+          "school": "St. Charles North",
+          "score": 108,
+          "position": "T36"
+        },
+        {
+          "name": "Alex Scrogham",
+          "school": "Libertyville",
+          "score": 108,
+          "position": "T36"
+        },
+        {
+          "name": "Gina Kim",
+          "school": "Glenbrook North",
+          "score": 110,
+          "position": "T38"
+        },
+        {
+          "name": "Marie Dohse",
+          "school": "Wheaton Warrenville South",
+          "score": 110,
+          "position": "T38"
+        },
+        {
+          "name": "Mikaela Delun",
+          "school": "Wheaton Warrenville South",
+          "score": 111,
+          "position": "40"
+        },
+        {
+          "name": "Grace Boileau",
+          "school": "Libertyville",
+          "score": 113,
+          "position": "41"
+        },
+        {
+          "name": "Kristin Dohner",
+          "school": "St. Charles North",
+          "score": 114,
+          "position": "42"
+        },
+        {
+          "name": "Grace Ellison",
+          "school": "Wheaton Warrenville South",
+          "score": 115,
+          "position": "43"
+        }
+      ],
+      "coverage": "scored field",
+      "field_size": 43,
+      "field_mean": 90.581,
+      "note": "Blaire McDuffee has no score."
     },
     "man-2017-fenwick": {
       "date": "2017-08",
-      "pages": "9, 40–41",
+      "pages": "9, 40–43",
       "team_score": 324,
       "team_place": 2,
       "par_per_round": 73,
       "yards": 5389,
-      "nine_splits": null
+      "nine_splits": null,
+      "course": "Midlothian Country Club",
+      "location": "Midlothian, IL",
+      "score": 81,
+      "position": "T6",
+      "to_par": 8,
+      "date_precision": "month",
+      "team_results": [
+        [
+          "Loyola",
+          323
+        ],
+        [
+          "Barrington",
+          324
+        ],
+        [
+          "Lincoln-Way Central",
+          337
+        ],
+        [
+          "Hinsdale Central",
+          353
+        ],
+        [
+          "Benet",
+          369
+        ],
+        [
+          "Fenwick",
+          370
+        ],
+        [
+          "Glenbard West",
+          392
+        ],
+        [
+          "Mother McAuley",
+          412
+        ],
+        [
+          "St. Ignatius",
+          415
+        ],
+        [
+          "Nazareth",
+          450
+        ],
+        [
+          "Oak Park River Forest",
+          451
+        ],
+        [
+          "Oak Forest",
+          465
+        ]
+      ],
+      "leaderboard": [
+        {
+          "name": "Nina Rutkowski",
+          "school": "Loyola",
+          "score": 72,
+          "position": "1"
+        },
+        {
+          "name": "Grace Curran",
+          "school": "Lincoln-Way Central",
+          "score": 74,
+          "position": "2"
+        },
+        {
+          "name": "Bri Bolden",
+          "school": "Lincoln-Way Central",
+          "score": 77,
+          "position": "3"
+        },
+        {
+          "name": "Nicole Ciskowski",
+          "school": "Barrington",
+          "score": 79,
+          "position": "4"
+        },
+        {
+          "name": "Lilly Gentzkow",
+          "school": "Loyola",
+          "score": 80,
+          "position": "5"
+        },
+        {
+          "name": "Caroline Smith",
+          "school": "Barrington",
+          "score": 81,
+          "position": "T6"
+        },
+        {
+          "name": "Stephanie Su",
+          "school": "Barrington",
+          "score": 81,
+          "position": "T6"
+        },
+        {
+          "name": "Roshannah Gaur",
+          "school": "Hinsdale Central",
+          "score": 82,
+          "position": "T8"
+        },
+        {
+          "name": "Stephanie Mroz",
+          "school": "Fenwick",
+          "score": 82,
+          "position": "T8"
+        },
+        {
+          "name": "Olivia Lee",
+          "school": "Barrington",
+          "score": 83,
+          "position": "T10"
+        },
+        {
+          "name": "Samantha Moody",
+          "school": "Glenbard West",
+          "score": 83,
+          "position": "T10"
+        },
+        {
+          "name": "Grace Kryscio",
+          "school": "Loyola",
+          "score": 84,
+          "position": "12"
+        },
+        {
+          "name": "Caroline Wing",
+          "school": "Benet",
+          "score": 85,
+          "position": "13"
+        },
+        {
+          "name": "Mary Boesen",
+          "school": "Loyola",
+          "score": 87,
+          "position": "14"
+        },
+        {
+          "name": "Maddie Labedz",
+          "school": "Hinsdale Central",
+          "score": 88,
+          "position": "T15"
+        },
+        {
+          "name": "Natalie Mortell",
+          "school": "Fenwick",
+          "score": 88,
+          "position": "T15"
+        },
+        {
+          "name": "Maggie Hoffman",
+          "school": "Barrington",
+          "score": 89,
+          "position": "T17"
+        },
+        {
+          "name": "Grace Owens",
+          "school": "Hinsdale Central",
+          "score": 89,
+          "position": "T17"
+        },
+        {
+          "name": "Taylor Miron",
+          "school": "Lincoln-Way Central",
+          "score": 92,
+          "position": "T19"
+        },
+        {
+          "name": "Alexis Attard",
+          "school": "Fenwick",
+          "score": 92,
+          "position": "T19"
+        },
+        {
+          "name": "Reagan Rodenbostel",
+          "school": "Benet",
+          "score": 93,
+          "position": "21"
+        },
+        {
+          "name": "Carly Schiene",
+          "school": "Lincoln-Way Central",
+          "score": 94,
+          "position": "T22"
+        },
+        {
+          "name": "Gillian Filer",
+          "school": "Hinsdale Central",
+          "score": 94,
+          "position": "T22"
+        },
+        {
+          "name": "Molly Bannon",
+          "school": "Benet",
+          "score": 94,
+          "position": "T22"
+        },
+        {
+          "name": "Morgan Hernandez",
+          "school": "Mother McAuley",
+          "score": 94,
+          "position": "T22"
+        },
+        {
+          "name": "Haley Gladden",
+          "school": "Oak Park River Forest",
+          "score": 95,
+          "position": "26"
+        },
+        {
+          "name": "Tatum Koehn",
+          "school": "Loyola",
+          "score": 97,
+          "position": "T27"
+        },
+        {
+          "name": "Sam Coffey",
+          "school": "Benet",
+          "score": 97,
+          "position": "T27"
+        },
+        {
+          "name": "Kate Hull",
+          "school": "St. Ignatius",
+          "score": 97,
+          "position": "T27"
+        },
+        {
+          "name": "Anne Bertane",
+          "school": "Glenbard West",
+          "score": 98,
+          "position": "T30"
+        },
+        {
+          "name": "Madeline Dederichs",
+          "school": "Mother McAuley",
+          "score": 98,
+          "position": "T30"
+        },
+        {
+          "name": "Ellie McCarthy",
+          "school": "St. Ignatius",
+          "score": 98,
+          "position": "T30"
+        },
+        {
+          "name": "Daphne Bigelow",
+          "school": "Nazareth",
+          "score": 101,
+          "position": "33"
+        },
+        {
+          "name": "Anika Carlson",
+          "school": "Oak Park River Forest",
+          "score": 102,
+          "position": "34"
+        },
+        {
+          "name": "Maddie Pyle",
+          "school": "Lincoln-Way Central",
+          "score": 103,
+          "position": "T35"
+        },
+        {
+          "name": "Brook Fitzpatrick",
+          "school": "Mother McAuley",
+          "score": 103,
+          "position": "T35"
+        },
+        {
+          "name": "Bryana Lozea",
+          "school": "Oak Forest",
+          "score": 103,
+          "position": "T35"
+        },
+        {
+          "name": "Taylor Beck",
+          "school": "Glenbard West",
+          "score": 105,
+          "position": "T38"
+        },
+        {
+          "name": "Britt Kiokmeister",
+          "school": "St. Ignatius",
+          "score": 105,
+          "position": "T38"
+        },
+        {
+          "name": "Lilly Stutelberg",
+          "school": "Glenbard West",
+          "score": 106,
+          "position": "40"
+        },
+        {
+          "name": "Flynn Hartigan",
+          "school": "Oak Forest",
+          "score": 107,
+          "position": "41"
+        },
+        {
+          "name": "Olivia Morrissey",
+          "school": "Fenwick",
+          "score": 108,
+          "position": "42"
+        },
+        {
+          "name": "Tess Jacobs",
+          "school": "Benet",
+          "score": 109,
+          "position": "T43"
+        },
+        {
+          "name": "Maigan Smith",
+          "school": "Nazareth",
+          "score": 109,
+          "position": "T43"
+        },
+        {
+          "name": "Taylor Hultquist",
+          "school": "Fenwick",
+          "score": 112,
+          "position": "45"
+        },
+        {
+          "name": "Ella Smith",
+          "school": "Hinsdale Central",
+          "score": 113,
+          "position": "46"
+        },
+        {
+          "name": "Alice Scannell",
+          "school": "St. Ignatius",
+          "score": 115,
+          "position": "47"
+        },
+        {
+          "name": "Faith Carey",
+          "school": "Mother McAuley",
+          "score": 117,
+          "position": "T48"
+        },
+        {
+          "name": "Sydney Schomer",
+          "school": "Nazareth",
+          "score": 117,
+          "position": "T48"
+        },
+        {
+          "name": "Emily Carlson",
+          "school": "Glenbard West",
+          "score": 122,
+          "position": "T50"
+        },
+        {
+          "name": "Peyton Lee",
+          "school": "St. Ignatius",
+          "score": 122,
+          "position": "T50"
+        },
+        {
+          "name": "Katelyn Kornafel",
+          "school": "Nazareth",
+          "score": 123,
+          "position": "52"
+        },
+        {
+          "name": "Liv Conmy",
+          "school": "Oak Park River Forest",
+          "score": 124,
+          "position": "53"
+        },
+        {
+          "name": "Tori Perez",
+          "school": "Oak Forest",
+          "score": 125,
+          "position": "54"
+        },
+        {
+          "name": "Abby Grachev",
+          "school": "Mother McAuley",
+          "score": 126,
+          "position": "T55"
+        },
+        {
+          "name": "Samantha Weidner",
+          "school": "Nazareth",
+          "score": 126,
+          "position": "T55"
+        },
+        {
+          "name": "Emma Thompson",
+          "school": "Oak Park River Forest",
+          "score": 130,
+          "position": "T57"
+        },
+        {
+          "name": "Allysa Heintzman",
+          "school": "Oak Forest",
+          "score": 130,
+          "position": "T57"
+        },
+        {
+          "name": "Alli Turner",
+          "school": "Oak Park River Forest",
+          "score": 138,
+          "position": "59"
+        },
+        {
+          "name": "Jessi Perez",
+          "school": "Oak Forest",
+          "score": 155,
+          "position": "60"
+        }
+      ],
+      "coverage": "scored field",
+      "field_size": 60,
+      "field_mean": 101.217
     },
     "man-2017-waukegan": {
       "date": "2017-09",
       "pages": "9, 58–60",
       "team_score": 311,
       "team_place": 1,
-      "par_per_round": null,
+      "par_per_round": 72,
       "yards": null,
       "nine_splits": [
         [
           35,
           39
         ]
-      ]
+      ],
+      "par_source": "Course reference only. Tournament setup unverified. https://www.ihsa.org/archive/gog/2016-17/188107.pdf",
+      "course": "Bonnie Brook Golf Course",
+      "location": "Waukegan, IL",
+      "score": 74,
+      "position": "2",
+      "to_par": 2,
+      "date_precision": "month",
+      "team_results": [
+        [
+          "Barrington",
+          311
+        ],
+        [
+          "Lincoln-Way Central",
+          316
+        ],
+        [
+          "New Trier",
+          323
+        ],
+        [
+          "Naperville North",
+          323
+        ],
+        [
+          "Prospect",
+          342
+        ],
+        [
+          "Hinsdale Central",
+          343
+        ],
+        [
+          "Highland Park",
+          351
+        ],
+        [
+          "Wheaton Warrenville South",
+          365
+        ],
+        [
+          "Warren",
+          374
+        ],
+        [
+          "Maine South",
+          376
+        ],
+        [
+          "Lake Forest",
+          390
+        ],
+        [
+          "Carmel",
+          398
+        ],
+        [
+          "Wheaton Academy",
+          411
+        ],
+        [
+          "Joliet Township",
+          438
+        ],
+        [
+          "Lakes",
+          442
+        ],
+        [
+          "Niles West",
+          444
+        ],
+        [
+          "Waukegan",
+          484
+        ],
+        [
+          "Mundelein",
+          504
+        ]
+      ],
+      "leaderboard": [
+        {
+          "name": "Caroline Smith",
+          "school": "Barrington",
+          "score": 74,
+          "front": 35,
+          "back": 39,
+          "position": "2"
+        },
+        {
+          "name": "Bri Bolden",
+          "school": "Lincoln-Way Central",
+          "score": 74,
+          "front": 39,
+          "back": 35,
+          "position": "1"
+        },
+        {
+          "name": "Grace Curran",
+          "school": "Lincoln-Way Central",
+          "score": 74,
+          "front": 34,
+          "back": 40,
+          "position": "3"
+        },
+        {
+          "name": "Mara Flaherty",
+          "school": "Naperville North",
+          "score": 75,
+          "front": 39,
+          "back": 36,
+          "position": "4"
+        },
+        {
+          "name": "Roshannah Gaur",
+          "school": "Hinsdale Central",
+          "score": 75,
+          "front": 37,
+          "back": 38,
+          "position": "5"
+        },
+        {
+          "name": "Stephanie Su",
+          "school": "Barrington",
+          "score": 76,
+          "front": 37,
+          "back": 39,
+          "position": "6"
+        },
+        {
+          "name": "Lauren Nay",
+          "school": "Naperville North",
+          "score": 77,
+          "front": 40,
+          "back": 37,
+          "position": "8"
+        },
+        {
+          "name": "Hadley Moritz",
+          "school": "Wheaton Warrenville South",
+          "score": 77,
+          "front": 40,
+          "back": 37,
+          "position": "7"
+        },
+        {
+          "name": "Sarah Hauenstein",
+          "school": "Wheaton Warrenville South",
+          "score": 78,
+          "front": 39,
+          "back": 39,
+          "position": "9"
+        },
+        {
+          "name": "Rachel Rhee",
+          "school": "New Trier",
+          "score": 79,
+          "front": 39,
+          "back": 40,
+          "position": "10"
+        },
+        {
+          "name": "Audrey Tir",
+          "school": "New Trier",
+          "score": 79,
+          "front": 38,
+          "back": 41
+        },
+        {
+          "name": "Nicole Ciskowski",
+          "school": "Barrington",
+          "score": 80,
+          "front": 40,
+          "back": 40
+        },
+        {
+          "name": "Olivia Lee",
+          "school": "Barrington",
+          "score": 81,
+          "front": 39,
+          "back": 42
+        },
+        {
+          "name": "Jennifer Berardi",
+          "school": "Highland Park",
+          "score": 81,
+          "front": 40,
+          "back": 41
+        },
+        {
+          "name": "Abbie Kaestle",
+          "school": "New Trier",
+          "score": 82,
+          "front": 40,
+          "back": 42
+        },
+        {
+          "name": "Margherite Pettenuzzo",
+          "school": "Prospect",
+          "score": 82,
+          "front": 39,
+          "back": 43
+        },
+        {
+          "name": "Gillian Filer",
+          "school": "Hinsdale Central",
+          "score": 82,
+          "front": 44,
+          "back": 38
+        },
+        {
+          "name": "Taylor Miron",
+          "school": "Lincoln-Way Central",
+          "score": 83,
+          "front": 40,
+          "back": 43
+        },
+        {
+          "name": "Penelope Tir",
+          "school": "New Trier",
+          "score": 83,
+          "front": 43,
+          "back": 40
+        },
+        {
+          "name": "Emily Nay",
+          "school": "Naperville North",
+          "score": 83,
+          "front": 44,
+          "back": 39
+        },
+        {
+          "name": "Maggie Hoffman",
+          "school": "Barrington",
+          "score": 84,
+          "front": 41,
+          "back": 43
+        },
+        {
+          "name": "Lizzie Kenter",
+          "school": "New Trier",
+          "score": 84,
+          "front": 45,
+          "back": 39
+        },
+        {
+          "name": "Julia Shafir",
+          "school": "Highland Park",
+          "score": 84,
+          "front": 42,
+          "back": 42
+        },
+        {
+          "name": "Ishani Majmudar",
+          "school": "Barrington",
+          "score": 86,
+          "front": 40,
+          "back": 46
+        },
+        {
+          "name": "Samantha Fahn",
+          "school": "Highland Park",
+          "score": 90,
+          "front": 46,
+          "back": 44
+        },
+        {
+          "name": "Emilia Schwenk",
+          "school": "Highland Park",
+          "score": 96,
+          "front": 46,
+          "back": 50
+        },
+        {
+          "name": "Maria Stephens",
+          "school": "Carmel",
+          "score": 98,
+          "front": 48,
+          "back": 50
+        },
+        {
+          "name": "Julia Zimmer",
+          "school": "Carmel",
+          "score": 99,
+          "front": 49,
+          "back": 50
+        },
+        {
+          "name": "Victoria Giambrone",
+          "school": "Carmel",
+          "score": 99,
+          "front": 46,
+          "back": 53
+        },
+        {
+          "name": "Sydney Faerber",
+          "school": "Carmel",
+          "score": 102,
+          "front": 50,
+          "back": 52
+        },
+        {
+          "name": "Becca Curley",
+          "school": "Carmel",
+          "score": 104,
+          "front": 51,
+          "back": 53
+        },
+        {
+          "name": "Caroline Cunniff",
+          "school": "Highland Park",
+          "score": 105,
+          "front": 51,
+          "back": 54
+        },
+        {
+          "name": "Caitlyn Lenihan",
+          "school": "Carmel",
+          "score": 109,
+          "front": 53,
+          "back": 56
+        },
+        {
+          "name": "Charlotte Harrigan",
+          "school": "Highland Park",
+          "score": 116,
+          "front": 57,
+          "back": 59
+        }
+      ],
+      "coverage": "partial"
     },
     "man-2017-decatur": {
-      "date": "2017-09",
+      "date": "2017-09-16",
       "pages": "10, 61–64",
       "team_score": 310,
       "team_place": 3,
-      "par_per_round": null,
+      "par_per_round": 72,
       "yards": null,
       "nine_splits": [
         [
           37,
           36
         ]
-      ]
+      ],
+      "par_source": "Participant family confirmation",
+      "date_note": "Date confirmed by family. Daily Herald confirms venue and results.",
+      "course": "Hickory Point Golf Club",
+      "location": "Forsyth, IL",
+      "score": 73,
+      "position": "4",
+      "to_par": 1,
+      "date_precision": "day",
+      "team_results": [
+        [
+          "Loyola",
+          306
+        ],
+        [
+          "New Trier",
+          306
+        ],
+        [
+          "Barrington",
+          310
+        ],
+        [
+          "Sacred Heart-Griffin",
+          332
+        ],
+        [
+          "Normal Community",
+          332
+        ],
+        [
+          "Normal University",
+          336
+        ],
+        [
+          "Galesburg",
+          347
+        ],
+        [
+          "Fenwick",
+          368
+        ],
+        [
+          "Dunlap",
+          372
+        ],
+        [
+          "Charleston",
+          375
+        ],
+        [
+          "Champaign",
+          387
+        ],
+        [
+          "Oak Park",
+          388
+        ],
+        [
+          "Rochester",
+          394
+        ],
+        [
+          "Morton",
+          406
+        ],
+        [
+          "Mattoon",
+          407
+        ],
+        [
+          "Mt. Zion",
+          456
+        ],
+        [
+          "St. Teresa",
+          462
+        ],
+        [
+          "Pekin",
+          470
+        ],
+        [
+          "Eisenhower",
+          null
+        ],
+        [
+          "Richwoods",
+          null
+        ]
+      ],
+      "leaderboard": [
+        {
+          "name": "Penelope Tir",
+          "school": "New Trier",
+          "score": 69,
+          "front": 34,
+          "back": 35,
+          "position": "1"
+        },
+        {
+          "name": "Nina Rutkowski",
+          "school": "Loyola",
+          "score": 71,
+          "front": 36,
+          "back": 35,
+          "position": "2"
+        },
+        {
+          "name": "Nicole Ciskowski",
+          "school": "Barrington",
+          "score": 72,
+          "front": 35,
+          "back": 37,
+          "position": "3"
+        },
+        {
+          "name": "Caroline Smith",
+          "school": "Barrington",
+          "score": 73,
+          "front": 37,
+          "back": 36,
+          "position": "4"
+        },
+        {
+          "name": "Rachel Rhee",
+          "school": "New Trier",
+          "score": 74,
+          "front": 36,
+          "back": 38,
+          "position": "6"
+        },
+        {
+          "name": "Kira Wolf",
+          "school": "Mattoon",
+          "score": 74,
+          "front": 36,
+          "back": 38,
+          "position": "5"
+        },
+        {
+          "name": "Lilly Gentzkow",
+          "school": "Loyola",
+          "score": 75,
+          "front": 39,
+          "back": 36,
+          "position": "7"
+        },
+        {
+          "name": "Jadyn Spinks",
+          "school": "Normal University",
+          "score": 77,
+          "front": 38,
+          "back": 39,
+          "position": "8"
+        },
+        {
+          "name": "Claire Crabill",
+          "school": "Normal Community",
+          "score": 78,
+          "front": 40,
+          "back": 38,
+          "position": "9"
+        },
+        {
+          "name": "Mary Boesen",
+          "school": "Loyola",
+          "score": 79,
+          "front": 41,
+          "back": 38,
+          "position": "T10"
+        },
+        {
+          "name": "Audrey Tir",
+          "school": "New Trier",
+          "score": 79,
+          "front": 38,
+          "back": 41,
+          "position": "10"
+        },
+        {
+          "name": "Natcha Koonmee",
+          "school": "Sacred Heart-Griffin",
+          "score": 79,
+          "front": 39,
+          "back": 40,
+          "position": "T10"
+        },
+        {
+          "name": "Kirsten Osborn",
+          "school": "Galesburg",
+          "score": 79,
+          "front": 40,
+          "back": 39,
+          "position": "T10"
+        },
+        {
+          "name": "Stephanie Mroz",
+          "school": "Fenwick",
+          "score": 79,
+          "front": 37,
+          "back": 42,
+          "position": "T10"
+        },
+        {
+          "name": "Allison Enchelmayer",
+          "school": "Normal Community",
+          "score": 80,
+          "front": 43,
+          "back": 37,
+          "position": "15"
+        },
+        {
+          "name": "Grace Kryscio",
+          "school": "Loyola",
+          "score": 81,
+          "front": 40,
+          "back": 41,
+          "position": "T16"
+        },
+        {
+          "name": "Maggie Hoffman",
+          "school": "Barrington",
+          "score": 81,
+          "front": 43,
+          "back": 38,
+          "position": "T16"
+        },
+        {
+          "name": "Karlie Schnepp",
+          "school": "Rochester",
+          "score": 81,
+          "front": 43,
+          "back": 38,
+          "position": "T16"
+        },
+        {
+          "name": "Tatum Koehn",
+          "school": "Loyola",
+          "score": 82,
+          "front": 43,
+          "back": 39,
+          "position": "T19"
+        },
+        {
+          "name": "Emily Ducaji",
+          "school": "Sacred Heart-Griffin",
+          "score": 82,
+          "front": 37,
+          "back": 45,
+          "position": "T19"
+        },
+        {
+          "name": "Mia Hayasaki",
+          "school": "Champaign",
+          "score": 82,
+          "front": 42,
+          "back": 40,
+          "position": "T19"
+        },
+        {
+          "name": "Shea Graf",
+          "school": "Loyola",
+          "score": 83,
+          "front": 42,
+          "back": 41,
+          "position": "22"
+        },
+        {
+          "name": "Lizzie Kenter",
+          "school": "New Trier",
+          "score": 84,
+          "front": 41,
+          "back": 43,
+          "position": "T23"
+        },
+        {
+          "name": "Abbie Kaestle",
+          "school": "New Trier",
+          "score": 84,
+          "front": 43,
+          "back": 41,
+          "position": "T23"
+        },
+        {
+          "name": "Olivia Lee",
+          "school": "Barrington",
+          "score": 84,
+          "front": 41,
+          "back": 43,
+          "position": "T23"
+        },
+        {
+          "name": "Maitlyn Sanders",
+          "school": "Galesburg",
+          "score": 84,
+          "front": 40,
+          "back": 44,
+          "position": "T23"
+        },
+        {
+          "name": "Ishani Majmudar",
+          "school": "Barrington",
+          "score": 85,
+          "front": 43,
+          "back": 42,
+          "position": "T27"
+        },
+        {
+          "name": "Emily Eades",
+          "school": "Sacred Heart-Griffin",
+          "score": 85,
+          "front": 46,
+          "back": 39,
+          "position": "T27"
+        },
+        {
+          "name": "Abbie Gray",
+          "school": "Normal Community",
+          "score": 85,
+          "front": 42,
+          "back": 43,
+          "position": "T27"
+        },
+        {
+          "name": "Rylee Chockley",
+          "school": "Galesburg",
+          "score": 85,
+          "front": 41,
+          "back": 44,
+          "position": "T27"
+        },
+        {
+          "name": "Anna Carter",
+          "school": "Sacred Heart-Griffin",
+          "score": 86,
+          "front": 42,
+          "back": 44,
+          "position": "T31"
+        },
+        {
+          "name": "Maddison Murphy",
+          "school": "Normal University",
+          "score": 86,
+          "front": 42,
+          "back": 44,
+          "position": "T31"
+        },
+        {
+          "name": "Jaiden Mapugay",
+          "school": "Normal University",
+          "score": 86,
+          "front": 45,
+          "back": 41,
+          "position": "T31"
+        },
+        {
+          "name": "Ellyn Liu",
+          "school": "Dunlap",
+          "score": 86,
+          "front": 43,
+          "back": 43,
+          "position": "T31"
+        },
+        {
+          "name": "Anna Marriott",
+          "school": "Sacred Heart-Griffin",
+          "score": 87,
+          "front": 41,
+          "back": 46,
+          "position": "T35"
+        },
+        {
+          "name": "Lexi Onsrud",
+          "school": "Normal University",
+          "score": 87,
+          "front": 40,
+          "back": 47,
+          "position": "T35"
+        },
+        {
+          "name": "Rachel Ducaji",
+          "school": "Sacred Heart-Griffin",
+          "score": 88,
+          "front": 43,
+          "back": 45,
+          "position": "37"
+        },
+        {
+          "name": "Amanda Gravelle",
+          "school": "Normal Community",
+          "score": 89,
+          "front": 47,
+          "back": 42,
+          "position": "T38"
+        },
+        {
+          "name": "Mckenna Myers",
+          "school": "Richwoods",
+          "score": 89,
+          "front": 45,
+          "back": 44,
+          "position": "T38"
+        },
+        {
+          "name": "Megan Gabor",
+          "school": "New Trier",
+          "score": 90,
+          "front": 43,
+          "back": 47,
+          "position": "T40"
+        },
+        {
+          "name": "Mackenzie Biggs",
+          "school": "Normal Community",
+          "score": 90,
+          "front": 47,
+          "back": 43,
+          "position": "T40"
+        },
+        {
+          "name": "Haley Walker",
+          "school": "Charleston",
+          "score": 90,
+          "front": 45,
+          "back": 45,
+          "position": "T40"
+        },
+        {
+          "name": "Paige Chappell",
+          "school": "Charleston",
+          "score": 90,
+          "front": 46,
+          "back": 44,
+          "position": "T40"
+        },
+        {
+          "name": "Swetha Seshadri",
+          "school": "Barrington",
+          "score": 91,
+          "front": 49,
+          "back": 42,
+          "position": "T44"
+        },
+        {
+          "name": "Olivia Graham",
+          "school": "Normal University",
+          "score": 91,
+          "front": 46,
+          "back": 45,
+          "position": "T44"
+        },
+        {
+          "name": "Natalie Mortell",
+          "school": "Fenwick",
+          "score": 91,
+          "front": 43,
+          "back": 48,
+          "position": "T44"
+        },
+        {
+          "name": "Hannah Harpster",
+          "school": "Charleston",
+          "score": 91,
+          "front": 46,
+          "back": 45,
+          "position": "T44"
+        },
+        {
+          "name": "Anika Carlson",
+          "school": "Oak Park",
+          "score": 91,
+          "front": 47,
+          "back": 44,
+          "position": "T44"
+        },
+        {
+          "name": "Ashley Burgener",
+          "school": "St. Teresa",
+          "score": 91,
+          "front": 44,
+          "back": 47,
+          "position": "T44"
+        },
+        {
+          "name": "Haley Gladden",
+          "school": "Oak Park",
+          "score": 92,
+          "front": 47,
+          "back": 45,
+          "position": "50"
+        },
+        {
+          "name": "Angelina Wu",
+          "school": "Dunlap",
+          "score": 93,
+          "front": 52,
+          "back": 41,
+          "position": "51"
+        },
+        {
+          "name": "Lucy Barber",
+          "school": "Dunlap",
+          "score": 94,
+          "front": 44,
+          "back": 50,
+          "position": "T52"
+        },
+        {
+          "name": "Mackenzie McCoy",
+          "school": "Champaign",
+          "score": 94,
+          "front": 46,
+          "back": 48,
+          "position": "T52"
+        },
+        {
+          "name": "Katy Troyer",
+          "school": "Morton",
+          "score": 96,
+          "front": 46,
+          "back": 50,
+          "position": "54"
+        },
+        {
+          "name": "Abby Klein",
+          "school": "Normal University",
+          "score": 98,
+          "front": 48,
+          "back": 50,
+          "position": "T55"
+        },
+        {
+          "name": "Alexis Attard",
+          "school": "Fenwick",
+          "score": 98,
+          "front": 50,
+          "back": 48,
+          "position": "T55"
+        },
+        {
+          "name": "Ella Haas",
+          "school": "Oak Park",
+          "score": 98,
+          "front": 46,
+          "back": 52,
+          "position": "T55"
+        },
+        {
+          "name": "Emma Edmiaston",
+          "school": "Normal Community",
+          "score": 99,
+          "front": 49,
+          "back": 50,
+          "position": "T58"
+        },
+        {
+          "name": "Becca Watson",
+          "school": "Galesburg",
+          "score": 99,
+          "front": 48,
+          "back": 51,
+          "position": "T58"
+        },
+        {
+          "name": "Tessa Meiss",
+          "school": "Dunlap",
+          "score": 99,
+          "front": 48,
+          "back": 51,
+          "position": "T58"
+        },
+        {
+          "name": "Olivia Morrissey",
+          "school": "Fenwick",
+          "score": 100,
+          "front": 52,
+          "back": 48,
+          "position": "T61"
+        },
+        {
+          "name": "Alyssa MacDonald",
+          "school": "Dunlap",
+          "score": 100,
+          "front": 52,
+          "back": 48,
+          "position": "T61"
+        },
+        {
+          "name": "Macey Flynn",
+          "school": "Rochester",
+          "score": 100,
+          "front": 48,
+          "back": 52,
+          "position": "T61"
+        },
+        {
+          "name": "Summer Dick",
+          "school": "Pekin",
+          "score": 100,
+          "front": 52,
+          "back": 48,
+          "position": "T61"
+        },
+        {
+          "name": "Peyton Brown",
+          "school": "Morton",
+          "score": 101,
+          "front": 53,
+          "back": 48,
+          "position": "T65"
+        },
+        {
+          "name": "Haleigh Miller",
+          "school": "Mattoon",
+          "score": 101,
+          "front": 49,
+          "back": 52,
+          "position": "T65"
+        },
+        {
+          "name": "Bailey Taylor",
+          "school": "Charleston",
+          "score": 104,
+          "front": 56,
+          "back": 48,
+          "position": "T67"
+        },
+        {
+          "name": "Alaea Francis",
+          "school": "Champaign",
+          "score": 104,
+          "front": 49,
+          "back": 55,
+          "position": "T67"
+        },
+        {
+          "name": "Olivia Remmert",
+          "school": "Morton",
+          "score": 104,
+          "front": 52,
+          "back": 52,
+          "position": "T67"
+        },
+        {
+          "name": "Maddy Becker",
+          "school": "Morton",
+          "score": 105,
+          "front": 50,
+          "back": 55,
+          "position": "70"
+        },
+        {
+          "name": "Taylor Hultquist",
+          "school": "Fenwick",
+          "score": 106,
+          "front": 52,
+          "back": 54,
+          "position": "T71"
+        },
+        {
+          "name": "Abby Logsdon",
+          "school": "Charleston",
+          "score": 106,
+          "front": 51,
+          "back": 55,
+          "position": "T71"
+        },
+        {
+          "name": "Katie Dorman",
+          "school": "Rochester",
+          "score": 106,
+          "front": 50,
+          "back": 56,
+          "position": "T71"
+        },
+        {
+          "name": "Kayla Scheck",
+          "school": "Morton",
+          "score": 106,
+          "front": 51,
+          "back": 55,
+          "position": "T71"
+        },
+        {
+          "name": "Dominick Fuentes",
+          "school": "Champaign",
+          "score": 107,
+          "front": 54,
+          "back": 53,
+          "position": "T75"
+        },
+        {
+          "name": "Liv Conmy",
+          "school": "Oak Park",
+          "score": 107,
+          "front": 54,
+          "back": 53,
+          "position": "T75"
+        },
+        {
+          "name": "Kayleigh Blaney",
+          "school": "Rochester",
+          "score": 107,
+          "front": 55,
+          "back": 52,
+          "position": "T75"
+        },
+        {
+          "name": "Isabel Shafer",
+          "school": "Mt. Zion",
+          "score": 108,
+          "front": 62,
+          "back": 46,
+          "position": "78"
+        },
+        {
+          "name": "Emma Meiss",
+          "school": "Dunlap",
+          "score": 109,
+          "front": 56,
+          "back": 53,
+          "position": "79"
+        },
+        {
+          "name": "Madelynn Lutt",
+          "school": "Mt. Zion",
+          "score": 110,
+          "front": 52,
+          "back": 58,
+          "position": "80"
+        },
+        {
+          "name": "Lily Jones",
+          "school": "Rochester",
+          "score": 112,
+          "front": 54,
+          "back": 58,
+          "position": "81"
+        },
+        {
+          "name": "Mary Jane Spangler",
+          "school": "Richwoods",
+          "score": 113,
+          "front": 54,
+          "back": 59,
+          "position": "82"
+        },
+        {
+          "name": "Madi Henness",
+          "school": "Champaign",
+          "score": 114,
+          "front": 59,
+          "back": 55,
+          "position": "T83"
+        },
+        {
+          "name": "Alli Turner",
+          "school": "Oak Park",
+          "score": 114,
+          "front": 49,
+          "back": 65,
+          "position": "T83"
+        },
+        {
+          "name": "Allison Smith",
+          "school": "Morton",
+          "score": 116,
+          "front": 58,
+          "back": 58,
+          "position": "T85"
+        },
+        {
+          "name": "Callan Haldorson",
+          "school": "Mattoon",
+          "score": 116,
+          "front": 56,
+          "back": 60,
+          "position": "T85"
+        },
+        {
+          "name": "Sydney Allee",
+          "school": "Mattoon",
+          "score": 116,
+          "front": 56,
+          "back": 60,
+          "position": "T85"
+        },
+        {
+          "name": "Shekinah Moore",
+          "school": "Charleston",
+          "score": 117,
+          "front": 59,
+          "back": 58,
+          "position": "T88"
+        },
+        {
+          "name": "Kynleigh Blake",
+          "school": "Mt. Zion",
+          "score": 117,
+          "front": 56,
+          "back": 61,
+          "position": "T88"
+        },
+        {
+          "name": "Hannah Matrisch",
+          "school": "Rochester",
+          "score": 118,
+          "front": 55,
+          "back": 63,
+          "position": "T90"
+        },
+        {
+          "name": "Meah Butler",
+          "school": "Mattoon",
+          "score": 118,
+          "front": 60,
+          "back": 58,
+          "position": "T90"
+        },
+        {
+          "name": "Ella Pruitt",
+          "school": "St. Teresa",
+          "score": 118,
+          "front": 56,
+          "back": 62,
+          "position": "T90"
+        },
+        {
+          "name": "Hannah McDonald",
+          "school": "Pekin",
+          "score": 121,
+          "front": 57,
+          "back": 64,
+          "position": "93"
+        },
+        {
+          "name": "Maddie Allison",
+          "school": "St. Teresa",
+          "score": 123,
+          "front": 62,
+          "back": 61,
+          "position": "94"
+        },
+        {
+          "name": "Halle Majdich",
+          "school": "Galesburg",
+          "score": 124,
+          "front": 65,
+          "back": 59,
+          "position": "T95"
+        },
+        {
+          "name": "Madison Raines",
+          "school": "Pekin",
+          "score": 124,
+          "front": 59,
+          "back": 65,
+          "position": "T95"
+        },
+        {
+          "name": "Anna Gagliardo",
+          "school": "Oak Park",
+          "score": 125,
+          "front": 61,
+          "back": 64,
+          "position": "T97"
+        },
+        {
+          "name": "Sarah Butler",
+          "school": "Pekin",
+          "score": 125,
+          "front": 62,
+          "back": 63,
+          "position": "T97"
+        },
+        {
+          "name": "Katherine Carter-Alvis",
+          "school": "Mattoon",
+          "score": 126,
+          "front": 57,
+          "back": 69,
+          "position": "T99"
+        },
+        {
+          "name": "Seven Sassano",
+          "school": "Eisenhower",
+          "score": 126,
+          "front": 62,
+          "back": 64,
+          "position": "T99"
+        },
+        {
+          "name": "Jaden Rogers",
+          "school": "Pekin",
+          "score": 128,
+          "front": 66,
+          "back": 62,
+          "position": "101"
+        },
+        {
+          "name": "Riley Houser",
+          "school": "Mt. Zion",
+          "score": 129,
+          "front": 65,
+          "back": 64,
+          "position": "T102"
+        },
+        {
+          "name": "Courtney Cutilli",
+          "school": "Eisenhower",
+          "score": 129,
+          "front": 64,
+          "back": 65,
+          "position": "T102"
+        },
+        {
+          "name": "Mia Chiligiris",
+          "school": "St. Teresa",
+          "score": 130,
+          "front": 69,
+          "back": 61,
+          "position": "104"
+        },
+        {
+          "name": "Markesha Jackson",
+          "school": "Eisenhower",
+          "score": 131,
+          "front": 61,
+          "back": 70,
+          "position": "105"
+        }
+      ],
+      "coverage": "scored field",
+      "field_size": 105,
+      "field_mean": 97.686,
+      "note": "Albany Jones DQ excluded. Loyola won the tiebreak over New Trier. Mt. Zion card sums to 464, printed total 456.",
+      "results_url": "https://e-edition.dailyherald.com/popovers/article_popover.aspx?guid=455819a3-e71c-4a8f-a37c-4702e6070f61"
     },
     "man-2017-msl": {
       "date": "2017-09-26",
@@ -66,7 +2522,252 @@
       "team_place": 1,
       "par_per_round": 70,
       "yards": 5616,
-      "nine_splits": null
+      "nine_splits": null,
+      "course": "Fox Run Golf Links",
+      "location": "Elk Grove Village, IL",
+      "score": 71,
+      "position": "1",
+      "to_par": 1,
+      "date_precision": "day",
+      "team_results": [
+        [
+          "Barrington",
+          302
+        ],
+        [
+          "Prospect",
+          324
+        ],
+        [
+          "Conant",
+          337
+        ],
+        [
+          "Buffalo Grove",
+          337
+        ],
+        [
+          "Schaumburg",
+          367
+        ],
+        [
+          "Wheeling",
+          367
+        ],
+        [
+          "Fremd",
+          369
+        ],
+        [
+          "Palatine",
+          378
+        ],
+        [
+          "Rolling Meadows",
+          393
+        ],
+        [
+          "Hersey",
+          417
+        ],
+        [
+          "Hoffman Estates",
+          442
+        ],
+        [
+          "Elk Grove",
+          444
+        ]
+      ],
+      "leaderboard": [
+        {
+          "name": "Caroline Smith",
+          "school": "Barrington",
+          "score": 71,
+          "position": "1"
+        },
+        {
+          "name": "Haeri Lee",
+          "school": "Buffalo Grove",
+          "score": 73,
+          "position": "2"
+        },
+        {
+          "name": "Nicole Ciskowski",
+          "school": "Barrington",
+          "score": 74,
+          "position": "T3"
+        },
+        {
+          "name": "Adrienne Rohwedder",
+          "school": "Wheeling",
+          "score": 74,
+          "position": "T3"
+        },
+        {
+          "name": "Jasmine Yi",
+          "school": "Buffalo Grove",
+          "score": 76,
+          "position": "5"
+        },
+        {
+          "name": "Trinity Corwin",
+          "school": "Schaumburg",
+          "score": 77,
+          "position": "6"
+        },
+        {
+          "name": "Ishani Majmudar",
+          "school": "Barrington",
+          "score": 78,
+          "position": "T7"
+        },
+        {
+          "name": "Kelly Kavanagh",
+          "school": "Prospect",
+          "score": 78,
+          "position": "T7"
+        },
+        {
+          "name": "Maggie Hoffman",
+          "school": "Barrington",
+          "score": 79,
+          "position": "T9"
+        },
+        {
+          "name": "Nimra Syed",
+          "school": "Conant",
+          "score": 79,
+          "position": "T9"
+        },
+        {
+          "name": "Margherite Pettenuzzo",
+          "school": "Prospect",
+          "score": 82,
+          "position": "T11"
+        },
+        {
+          "name": "Emily Fleming",
+          "school": "Prospect",
+          "score": 82,
+          "position": "T11"
+        },
+        {
+          "name": "Amanda Stein",
+          "school": "Prospect",
+          "score": 82,
+          "position": "T11"
+        },
+        {
+          "name": "Alyssa Brand",
+          "school": "Conant",
+          "score": 82,
+          "position": "T11"
+        },
+        {
+          "name": "Symantha Rohwedder",
+          "school": "Wheeling",
+          "score": 82,
+          "position": "T11"
+        },
+        {
+          "name": "Jenny Myslinski",
+          "school": "Palatine",
+          "score": 83,
+          "position": "16"
+        },
+        {
+          "name": "Michelle Zhang",
+          "school": "Conant",
+          "score": 84,
+          "position": "17"
+        },
+        {
+          "name": "Stephanie Su",
+          "school": "Barrington",
+          "score": 85,
+          "position": "T18"
+        },
+        {
+          "name": "Allison Buck",
+          "school": "Prospect",
+          "score": 85,
+          "position": "T18"
+        },
+        {
+          "name": "Olivia Lee",
+          "school": "Barrington",
+          "score": 86,
+          "position": "T20"
+        },
+        {
+          "name": "Nicole Von Oesen",
+          "school": "Rolling Meadows",
+          "score": 86,
+          "position": "T20"
+        },
+        {
+          "name": "Kellie Liu",
+          "school": "Fremd",
+          "score": 89,
+          "position": "22"
+        },
+        {
+          "name": "Jennifer Cappello",
+          "school": "Schaumburg",
+          "score": 90,
+          "position": "23"
+        },
+        {
+          "name": "Claire McLoone",
+          "school": "Buffalo Grove",
+          "score": 91,
+          "position": "T24"
+        },
+        {
+          "name": "Allie Prigge",
+          "school": "Fremd",
+          "score": 91,
+          "position": "T24"
+        },
+        {
+          "name": "Lina Jang",
+          "school": "Conant",
+          "score": 92,
+          "position": "26"
+        },
+        {
+          "name": "Liz Prigge",
+          "school": "Fremd",
+          "score": 93,
+          "position": "T27"
+        },
+        {
+          "name": "Claire Rogowski",
+          "school": "Hersey",
+          "score": 93,
+          "position": "T27"
+        },
+        {
+          "name": "Bonnie Okamoto",
+          "school": "Prospect",
+          "score": 94,
+          "position": "T29"
+        },
+        {
+          "name": "Krista Thuer",
+          "school": "Hersey",
+          "score": 94,
+          "position": "T29"
+        },
+        {
+          "name": "Shreyah Prasad",
+          "school": "Fremd",
+          "score": 96,
+          "position": "31"
+        }
+      ],
+      "coverage": "partial"
     },
     "man-2017-ihsa-reg": {
       "date": "2017-10-04",
@@ -75,11 +2776,247 @@
       "team_place": 1,
       "par_per_round": 72,
       "yards": 5251,
-      "nine_splits": null
+      "nine_splits": null,
+      "course": "Palatine Hills Golf Course",
+      "location": "Palatine, IL",
+      "score": 70,
+      "position": "1",
+      "to_par": -2,
+      "date_precision": "day",
+      "team_results": [
+        [
+          "Barrington",
+          307
+        ],
+        [
+          "Prospect",
+          321
+        ],
+        [
+          "Stevenson",
+          329
+        ],
+        [
+          "Buffalo Grove",
+          341
+        ],
+        [
+          "Deerfield",
+          343
+        ],
+        [
+          "Highland Park",
+          354
+        ],
+        [
+          "Lake Zurich",
+          368
+        ],
+        [
+          "Wheeling",
+          372
+        ],
+        [
+          "Palatine",
+          354
+        ],
+        [
+          "Hersey",
+          372
+        ],
+        [
+          "Fremd",
+          406
+        ]
+      ],
+      "leaderboard": [
+        {
+          "name": "Caroline Smith",
+          "school": "Barrington",
+          "score": 70
+        },
+        {
+          "name": "Kelly Kavanagh",
+          "school": "Prospect",
+          "score": 72
+        },
+        {
+          "name": "Nicole Ciskowski",
+          "school": "Barrington",
+          "score": 74
+        },
+        {
+          "name": "Kelly Dong",
+          "school": "Stevenson",
+          "score": 77
+        },
+        {
+          "name": "Haeri Lee",
+          "school": "Buffalo Grove",
+          "score": 77
+        },
+        {
+          "name": "Jasmine Yi",
+          "school": "Buffalo Grove",
+          "score": 77
+        },
+        {
+          "name": "Elyse Emerzian",
+          "school": "Deerfield",
+          "score": 77
+        },
+        {
+          "name": "Adrienne Rohwedder",
+          "school": "Wheeling",
+          "score": 77
+        },
+        {
+          "name": "Emily Fleming",
+          "school": "Prospect",
+          "score": 79
+        },
+        {
+          "name": "Kailey Bertram",
+          "school": "Deerfield",
+          "score": 79
+        },
+        {
+          "name": "Stephanie Su",
+          "school": "Barrington",
+          "score": 80
+        },
+        {
+          "name": "Joyce Bai",
+          "school": "Stevenson",
+          "score": 81
+        },
+        {
+          "name": "Symantha Rohwedder",
+          "school": "Wheeling",
+          "score": 81
+        },
+        {
+          "name": "Maggie Hoffman",
+          "school": "Barrington",
+          "score": 83
+        },
+        {
+          "name": "Grace Baddeley",
+          "school": "Deerfield",
+          "score": 83
+        },
+        {
+          "name": "Julia Shafir",
+          "school": "Highland Park",
+          "score": 83
+        },
+        {
+          "name": "Olivia Lee",
+          "school": "Barrington",
+          "score": 84
+        },
+        {
+          "name": "Ishani Majmudar",
+          "school": "Barrington",
+          "score": 84
+        },
+        {
+          "name": "Amanda Stein",
+          "school": "Prospect",
+          "score": 85
+        },
+        {
+          "name": "Emma Gries",
+          "school": "Prospect",
+          "score": 85
+        },
+        {
+          "name": "Olivia Stomberg",
+          "school": "Stevenson",
+          "score": 85
+        },
+        {
+          "name": "Margherite Pettenuzzo",
+          "school": "Prospect",
+          "score": 86
+        },
+        {
+          "name": "Katherine Hannahs",
+          "school": "Stevenson",
+          "score": 86
+        },
+        {
+          "name": "Jennifer Berardi",
+          "school": "Highland Park",
+          "score": 87
+        },
+        {
+          "name": "Sophia Zhuang",
+          "school": "Stevenson",
+          "score": 88
+        },
+        {
+          "name": "Lexi Kovitz",
+          "school": "Highland Park",
+          "score": 88
+        },
+        {
+          "name": "Bryana Hogan",
+          "school": "Lake Zurich",
+          "score": 88
+        },
+        {
+          "name": "Allison Buck",
+          "school": "Prospect",
+          "score": 90
+        },
+        {
+          "name": "Julia Yoo",
+          "school": "Stevenson",
+          "score": 90
+        },
+        {
+          "name": "Riley Donahue",
+          "school": "Buffalo Grove",
+          "score": 90
+        },
+        {
+          "name": "Grace Loverde",
+          "school": "Lake Zurich",
+          "score": 91
+        },
+        {
+          "name": "Jenny Myslinski",
+          "school": "Palatine",
+          "score": 91
+        },
+        {
+          "name": "Kellie Liu",
+          "school": "Fremd",
+          "score": 93
+        },
+        {
+          "name": "Alexandria Leitl",
+          "school": "Lake Zurich",
+          "score": 94
+        },
+        {
+          "name": "Kelsey Kee",
+          "school": "Lake Zurich",
+          "score": 95
+        },
+        {
+          "name": "Claire Rogowski",
+          "school": "Hersey",
+          "score": 95
+        }
+      ],
+      "coverage": "partial",
+      "note": "Team standings as printed. Check Palatine and Hersey totals and Myslinski score against original IHSA results."
     },
     "man-2017-ihsa-sect": {
       "date": "2017-10-09",
-      "pages": "11, 17, 77–85",
+      "pages": "11, 17, 77–86",
       "team_score": 305,
       "team_place": 1,
       "par_per_round": 71,
@@ -87,11 +3024,66 @@
       "nine_splits": null,
       "field_size": 112,
       "field_mean": 93.375,
-      "field_note": "The shared dashboard computes comparison averages from 50–110 strokes only. Ten scores above 110 are retained in the source field."
+      "course": "Makray Memorial Golf Club",
+      "location": "Barrington, IL",
+      "score": 74,
+      "position": "T2",
+      "to_par": 3,
+      "date_precision": "day",
+      "team_results": [
+        [
+          "Barrington",
+          305
+        ],
+        [
+          "St. Charles North",
+          318
+        ],
+        [
+          "Stevenson",
+          328
+        ],
+        [
+          "Rockford Guilford",
+          331
+        ],
+        [
+          "Crystal Lake Central",
+          336
+        ],
+        [
+          "Prospect",
+          341
+        ],
+        [
+          "St. Charles East",
+          342
+        ],
+        [
+          "Lake Forest",
+          369
+        ],
+        [
+          "Rockford Boylan Catholic",
+          376
+        ],
+        [
+          "Vernon Hills",
+          389
+        ],
+        [
+          "Carmel",
+          391
+        ],
+        [
+          "Woodstock Marian",
+          403
+        ]
+      ]
     },
     "man-2017-ihsa-state": {
       "date": "2017-10-13",
-      "pages": "12, 14, 16–17, 93–115",
+      "pages": "12–14, 16–17, 87–115",
       "team_score": 613,
       "team_place": 2,
       "par_per_round": 72,
@@ -110,7 +3102,162 @@
       "team_rounds": [
         313,
         300
-      ]
+      ],
+      "course": "Hickory Point Golf Club",
+      "location": "Forsyth, IL",
+      "score": 145,
+      "position": "T2",
+      "to_par": 1,
+      "date_precision": "day",
+      "team_results": [
+        [
+          "New Trier",
+          603,
+          303,
+          300
+        ],
+        [
+          "Barrington",
+          613,
+          313,
+          300
+        ],
+        [
+          "Hinsdale Central",
+          619,
+          314,
+          305
+        ],
+        [
+          "St. Charles North",
+          625,
+          313,
+          312
+        ],
+        [
+          "Naperville North",
+          626,
+          317,
+          309
+        ],
+        [
+          "Lincoln-Way Central",
+          630,
+          323,
+          307
+        ],
+        [
+          "O'Fallon",
+          632,
+          322,
+          310
+        ],
+        [
+          "Loyola",
+          640,
+          326,
+          314
+        ],
+        [
+          "Sacred Heart-Griffin",
+          655,
+          327,
+          328
+        ],
+        [
+          "Normal University",
+          665,
+          334,
+          331
+        ],
+        [
+          "Glenbrook South",
+          668,
+          337,
+          331
+        ],
+        [
+          "Stevenson",
+          673,
+          337,
+          336
+        ]
+      ],
+      "field_size": 111,
+      "team_roster": {
+        "Penelope Tir": "New Trier",
+        "Rachel Rhee": "New Trier",
+        "Audrey Tir": "New Trier",
+        "Abbie Kaestle": "New Trier",
+        "Lizzie Kenter": "New Trier",
+        "Megan Gabor": "New Trier",
+        "Caroline Smith": "Barrington",
+        "Nicole Ciskowski": "Barrington",
+        "Stephanie Su": "Barrington",
+        "Olivia Lee": "Barrington",
+        "Ishani Majmudar": "Barrington",
+        "Maggie Hoffman": "Barrington",
+        "Roshannah Gaur": "Hinsdale Central",
+        "Gillian Filer": "Hinsdale Central",
+        "Gabriella Smith": "Hinsdale Central",
+        "Grace Owens": "Hinsdale Central",
+        "Natalie Spitzer": "Hinsdale Central",
+        "Madison Labedz": "Hinsdale Central",
+        "Megan Furtney": "St. Charles North",
+        "Sarah Arnold": "St. Charles North",
+        "Emma Hayes": "St. Charles North",
+        "Katelyn David": "St. Charles North",
+        "Isabella Spinazze": "St. Charles North",
+        "Brooke Bayless": "St. Charles North",
+        "Mara Flaherty": "Naperville North",
+        "Emily Nay": "Naperville North",
+        "Lauren Nay": "Naperville North",
+        "Hannah Martin": "Naperville North",
+        "Avani Shah": "Naperville North",
+        "Emma Lin": "Naperville North",
+        "Grace Curran": "Lincoln-Way Central",
+        "Brianne Bolden": "Lincoln-Way Central",
+        "Taylor Miron": "Lincoln-Way Central",
+        "Maddie Pyle": "Lincoln-Way Central",
+        "Caitlyn Parrish": "Lincoln-Way Central",
+        "Carly Schiene": "Lincoln-Way Central",
+        "Alyssa McMinn": "O'Fallon",
+        "Brooke Boatman": "O'Fallon",
+        "Briana McMinn": "O'Fallon",
+        "Natalie Meinkoth": "O'Fallon",
+        "Emily Marrs": "O'Fallon",
+        "Liz Boehning": "O'Fallon",
+        "Nina Rutkowski": "Loyola",
+        "Lilly Gentzkow": "Loyola",
+        "Mary Boesen": "Loyola",
+        "Shea Graf": "Loyola",
+        "Tatum Koehn": "Loyola",
+        "Grace Kryscio": "Loyola",
+        "Emily Eades": "Sacred Heart-Griffin",
+        "Emily Ducaji": "Sacred Heart-Griffin",
+        "Natcha Koonmee": "Sacred Heart-Griffin",
+        "Anna Carter": "Sacred Heart-Griffin",
+        "Anna Marriott": "Sacred Heart-Griffin",
+        "Rachel Ducaji": "Sacred Heart-Griffin",
+        "Lexi Onsrud": "Normal University",
+        "Maddison Murphy": "Normal University",
+        "Jadyn Spinks": "Normal University",
+        "Jaiden Mapugay": "Normal University",
+        "Olivia Graham": "Normal University",
+        "Abby Klein": "Normal University",
+        "Maria Perakis": "Glenbrook South",
+        "Hanna Tanaka": "Glenbrook South",
+        "Sophia Lau": "Glenbrook South",
+        "Ysabella Arrojo": "Glenbrook South",
+        "Katherine Feerick": "Glenbrook South",
+        "Olivia DeMattia": "Glenbrook South",
+        "Joyce Bai": "Stevenson",
+        "Olivia Stomberg": "Stevenson",
+        "Kelly Dong": "Stevenson",
+        "Sophia Zhuang": "Stevenson",
+        "Julia Yoo": "Stevenson",
+        "Katherine Hannahs": "Stevenson"
+      }
     }
   },
   "nine_hole_matches": [
@@ -130,7 +3277,28 @@
         "Palatine": 203
       },
       "pages": "7, 48–49",
-      "source": "Daily Herald, John Leusch, Things are looking up for Barrington golfers"
+      "source": "Daily Herald, John Leusch, Things are looking up for Barrington golfers",
+      "listed_scores": {
+        "Barrington": {
+          "Nicole Ciskowski": 36,
+          "Caroline Smith": 37,
+          "Stephanie Su": 38,
+          "Olivia Lee": 44,
+          "Ishani Majmudar": 44
+        },
+        "Prospect": {
+          "Margherite Pettenuzzo": 40,
+          "Emily Fleming": 40,
+          "Amanda Stein": 40,
+          "Allison Buck": 44
+        },
+        "Palatine": {
+          "Jenny Myslinski": 41,
+          "Megan Fortunato": 52,
+          "Ariel Blanchard": 53,
+          "Victoria Simons": 57
+        }
+      }
     },
     {
       "event_id": "man-2017-rob-roy-tri",
@@ -148,13 +3316,659 @@
         "Hersey": 185
       },
       "pages": "7, 50–52",
-      "source": "Daily Herald, John Leusch, Smith, Barrington right on par"
+      "source": "Daily Herald, John Leusch, Smith, Barrington right on par",
+      "listed_scores": {
+        "Barrington": {
+          "Caroline Smith": 36,
+          "Ishani Majmudar": 38,
+          "Nicole Ciskowski": 39,
+          "Maggie Hoffman": 39
+        },
+        "Schaumburg": {
+          "Trinity Corwin": 38,
+          "Jennifer Cappello": 40,
+          "Cheyenne Harris": 45,
+          "Erykah Walton": 54
+        },
+        "Hersey": {
+          "Claire Rogowski": 39,
+          "Krista Thuer": 43,
+          "Casey Byer": 50,
+          "Renae Curtis": 53
+        }
+      }
     }
   ],
   "review": [
     "Month precision uses calendar placeholders in manual_events.csv. Only the month is supported for those events.",
     "Classic p. 31 and p. 39 supersede third on p. 8. Waukegan p. 60 applies the tiebreaker. Decatur p. 64 supersedes second on p. 10.",
     "No individual entry for Lake County or the August 31 meet. The August 23 recap gives no individual score.",
-    "Use IHSA cards for state. The Friday 73 in the p. 94 recap contradicts 75 on pp. 98 and 102."
-  ]
+    "Use IHSA cards for state. The Friday 73 in the p. 94 recap contradicts 75 on pp. 98 and 102.",
+    "Lake County team total conflict retained. Palatine regional team ranks 9–10 conflict with scores. Regional Myslinski listed 91 at T14. Check printed standings before using these rows.",
+    "Partial leaderboards are excluded from field averages. Only top ten places for Classic and Decatur use printed tiebreaks. Other unlisted ranks in complete fields use gross scores.",
+    "Elk Grove 219 on pp. 7 and 54 vs 210 on scoreboard p. 53. No Caroline score assigned from team totals."
+  ],
+  "team_only": {
+    "lake-county": {
+      "pages": "9, 44–49",
+      "course": "Bonnie Dundee Golf Course",
+      "location": "Carpentersville, IL",
+      "par_per_round": 71,
+      "team_score": 337,
+      "team_place": 4,
+      "note": "No Caroline score. Four listed school scores total 349. Team board reports 337. Row 76 clipped.",
+      "team_results": [
+        [
+          "Deerfield",
+          316
+        ],
+        [
+          "Stevenson",
+          317
+        ],
+        [
+          "Highland Park",
+          322
+        ],
+        [
+          "Barrington",
+          337
+        ],
+        [
+          "Lake Forest",
+          347
+        ],
+        [
+          "Vernon Hills",
+          347
+        ],
+        [
+          "Warren",
+          348
+        ],
+        [
+          "Lake Zurich",
+          352
+        ],
+        [
+          "Libertyville",
+          366
+        ],
+        [
+          "Carmel",
+          369
+        ],
+        [
+          "Lakes Community",
+          380
+        ],
+        [
+          "Grant",
+          390
+        ],
+        [
+          "Grayslake",
+          430
+        ],
+        [
+          "Antioch",
+          431
+        ],
+        [
+          "Waukegan",
+          469
+        ],
+        [
+          "Mundelein",
+          488
+        ]
+      ],
+      "leaderboard": [
+        {
+          "name": "Elyse Emerzian",
+          "school": null,
+          "score": 72
+        },
+        {
+          "name": "Nicole Ciskowski",
+          "school": "Barrington",
+          "score": 73
+        },
+        {
+          "name": "Maja Mirjanic",
+          "school": null,
+          "score": 75
+        },
+        {
+          "name": "Bry Hogan",
+          "school": null,
+          "score": 75
+        },
+        {
+          "name": "Joyce Bai",
+          "school": null,
+          "score": 76
+        },
+        {
+          "name": "Kailey Bertram",
+          "school": null,
+          "score": 77
+        },
+        {
+          "name": "Julia Shafir",
+          "school": null,
+          "score": 78
+        },
+        {
+          "name": "Kelly Dong",
+          "school": null,
+          "score": 78
+        },
+        {
+          "name": "Jennifer Berardi",
+          "school": null,
+          "score": 78
+        },
+        {
+          "name": "Chloe Morrissey",
+          "school": null,
+          "score": 79
+        },
+        {
+          "name": "Camryn Jones",
+          "school": null,
+          "score": 80
+        },
+        {
+          "name": "Grace Baddeley",
+          "school": null,
+          "score": 80
+        },
+        {
+          "name": "Grace Im",
+          "school": null,
+          "score": 81
+        },
+        {
+          "name": "Sophia Zhuang",
+          "school": null,
+          "score": 81
+        },
+        {
+          "name": "Olivia Lee",
+          "school": "Barrington",
+          "score": 82
+        },
+        {
+          "name": "Lexi Kovitz",
+          "school": null,
+          "score": 82
+        },
+        {
+          "name": "Olivia Stomberg",
+          "school": null,
+          "score": 82
+        },
+        {
+          "name": "Emilia Schwenk",
+          "school": null,
+          "score": 84
+        },
+        {
+          "name": "Clare Green",
+          "school": null,
+          "score": 84
+        },
+        {
+          "name": "Isabella Martino",
+          "school": null,
+          "score": 85
+        },
+        {
+          "name": "Kylie Diana",
+          "school": null,
+          "score": 86
+        },
+        {
+          "name": "Samantha Brown",
+          "school": null,
+          "score": 86
+        },
+        {
+          "name": "Kelsey Kee",
+          "school": null,
+          "score": 86
+        },
+        {
+          "name": "Samantha Fahn",
+          "school": null,
+          "score": 86
+        },
+        {
+          "name": "Kyla Guru",
+          "school": null,
+          "score": 87
+        },
+        {
+          "name": "Sara Papa",
+          "school": null,
+          "score": 87
+        },
+        {
+          "name": "Sydney Bornhorst",
+          "school": null,
+          "score": 88
+        },
+        {
+          "name": "Danielle Guzman",
+          "school": null,
+          "score": 88
+        },
+        {
+          "name": "Kendall Kisselle",
+          "school": null,
+          "score": 88
+        },
+        {
+          "name": "Rachel Speck",
+          "school": null,
+          "score": 89
+        },
+        {
+          "name": "Erin Shalala",
+          "school": null,
+          "score": 90
+        },
+        {
+          "name": "Maddy Lantz",
+          "school": null,
+          "score": 90
+        },
+        {
+          "name": "Lauren Kavathas",
+          "school": null,
+          "score": 90
+        },
+        {
+          "name": "Emma Milowski",
+          "school": null,
+          "score": 90
+        },
+        {
+          "name": "Becca Curley",
+          "school": null,
+          "score": 90
+        },
+        {
+          "name": "Victoria Giambrone",
+          "school": null,
+          "score": 90
+        },
+        {
+          "name": "Julia Yoo",
+          "school": null,
+          "score": 90
+        },
+        {
+          "name": "Maria Stephens",
+          "school": null,
+          "score": 91
+        },
+        {
+          "name": "Grace Boileau",
+          "school": null,
+          "score": 92
+        },
+        {
+          "name": "Amanda Mietus",
+          "school": null,
+          "score": 93
+        },
+        {
+          "name": "Hannah Krugman",
+          "school": null,
+          "score": 93
+        },
+        {
+          "name": "Katie Hannahs",
+          "school": null,
+          "score": 93
+        },
+        {
+          "name": "Alex Scrogham",
+          "school": null,
+          "score": 94
+        },
+        {
+          "name": "Bayasa Hayanhirvaa",
+          "school": null,
+          "score": 94
+        },
+        {
+          "name": "Colby Roberts",
+          "school": null,
+          "score": 94
+        },
+        {
+          "name": "Sydney Kirsch",
+          "school": null,
+          "score": 94
+        },
+        {
+          "name": "Phebe Chen",
+          "school": "Barrington",
+          "score": 95
+        },
+        {
+          "name": "Alyson Kee",
+          "school": null,
+          "score": 95
+        },
+        {
+          "name": "Ellie Bousson",
+          "school": null,
+          "score": 95
+        },
+        {
+          "name": "Annika Johnson",
+          "school": null,
+          "score": 95
+        },
+        {
+          "name": "Payton Debruler",
+          "school": null,
+          "score": 96
+        },
+        {
+          "name": "Taylor Schwab",
+          "school": null,
+          "score": 96
+        },
+        {
+          "name": "Samantha Saile",
+          "school": null,
+          "score": 96
+        },
+        {
+          "name": "Jacki Park",
+          "school": null,
+          "score": 97
+        },
+        {
+          "name": "Grace Loverde",
+          "school": null,
+          "score": 97
+        },
+        {
+          "name": "Alex Leitl",
+          "school": null,
+          "score": 97
+        },
+        {
+          "name": "Sydney Mullady",
+          "school": null,
+          "score": 97
+        },
+        {
+          "name": "Jorie Lazarus",
+          "school": null,
+          "score": 98
+        },
+        {
+          "name": "Sydney Faerber",
+          "school": null,
+          "score": 98
+        },
+        {
+          "name": "Emily Harwood",
+          "school": "Barrington",
+          "score": 99
+        },
+        {
+          "name": "Lexi Glunz",
+          "school": null,
+          "score": 100
+        },
+        {
+          "name": "Niquelle Kelly",
+          "school": null,
+          "score": 101
+        },
+        {
+          "name": "Morgan Atwell",
+          "school": null,
+          "score": 102
+        },
+        {
+          "name": "Maddie Wade",
+          "school": null,
+          "score": 104
+        },
+        {
+          "name": "Sumin Hong",
+          "school": null,
+          "score": 104
+        },
+        {
+          "name": "Tessa Pooley",
+          "school": null,
+          "score": 105
+        },
+        {
+          "name": "Megan Klein",
+          "school": null,
+          "score": 106
+        },
+        {
+          "name": "Kirsten Dean",
+          "school": null,
+          "score": 106
+        },
+        {
+          "name": "Sophie Jensen",
+          "school": null,
+          "score": 107
+        },
+        {
+          "name": "Grace Cappelle",
+          "school": null,
+          "score": 107
+        },
+        {
+          "name": "Emily Christiansen",
+          "school": null,
+          "score": 112
+        },
+        {
+          "name": "Emily Pedersen",
+          "school": null,
+          "score": 112
+        },
+        {
+          "name": "Karley Rogalski",
+          "school": null,
+          "score": 113
+        },
+        {
+          "name": "Julia Zimmer",
+          "school": null,
+          "score": 113
+        },
+        {
+          "name": "Kristen Carroll",
+          "school": null,
+          "score": 114
+        },
+        {
+          "name": "Maya Chavez",
+          "school": null,
+          "score": 117
+        },
+        {
+          "name": "Tessa Pierpont",
+          "school": null,
+          "score": 118
+        },
+        {
+          "name": "Madi Maish",
+          "school": null,
+          "score": 120
+        },
+        {
+          "name": "Alicia Carlson",
+          "school": null,
+          "score": 122
+        },
+        {
+          "name": "Abby Finerty",
+          "school": null,
+          "score": 122
+        },
+        {
+          "name": "Imani Patterson",
+          "school": null,
+          "score": 123
+        },
+        {
+          "name": "Yazmin Reyes",
+          "school": null,
+          "score": 123
+        },
+        {
+          "name": "Savannah Guenther",
+          "school": null,
+          "score": 123
+        },
+        {
+          "name": "Kaetlyn Dressendorfer",
+          "school": null,
+          "score": 124
+        },
+        {
+          "name": "Alex Hevko",
+          "school": null,
+          "score": 124
+        },
+        {
+          "name": "Sami Miller",
+          "school": null,
+          "score": 125
+        },
+        {
+          "name": "Taylor Comer",
+          "school": null,
+          "score": 125
+        },
+        {
+          "name": "Ella Jensen",
+          "school": null,
+          "score": 125
+        },
+        {
+          "name": "Ryan Wilson",
+          "school": null,
+          "score": 142
+        },
+        {
+          "name": "Kaleigh Ulm",
+          "school": null,
+          "score": 157
+        }
+      ],
+      "coverage": "partial",
+      "date": "2017-08-21",
+      "date_source": "Daily Herald p. 48: Monday solar eclipse three days before Palatine Hills."
+    }
+  },
+  "team_results_columns": [
+    "school",
+    "total",
+    "round_1_if_multiday",
+    "round_2_if_multiday"
+  ],
+  "additional_team_matches": [
+    {
+      "date": "2017-08-23",
+      "course": "Makray Memorial Golf Club",
+      "score": 168,
+      "opponents": {
+        "Rolling Meadows": 223,
+        "Wheeling": 200
+      },
+      "pages": "7, 48–49",
+      "date_source": "Wednesday before the Aug 24 match, p. 48"
+    },
+    {
+      "date": "2017-08-31",
+      "course": "Buffalo Grove Golf Club",
+      "score": 161,
+      "opponents": {
+        "Buffalo Grove": 185,
+        "Elk Grove": 219
+      },
+      "pages": "7, 53–57",
+      "caroline_status": "Away at AJGA event",
+      "listed_scores": {
+        "Barrington": {
+          "Stephanie Su": 38,
+          "Nicole Ciskowski": 39,
+          "Swetha Seshadri": 42,
+          "Ishani Majmudar": 42,
+          "Olivia Lee": 42
+        },
+        "Buffalo Grove": {
+          "Jasmine Yi": 39,
+          "Zoe Childs": 45,
+          "Alisha Patel": 48,
+          "Claire McLoone": 53
+        }
+      }
+    },
+    {
+      "date": null,
+      "course": null,
+      "score": 169,
+      "opponents": {
+        "Hoffman Estates": 224
+      },
+      "pages": "7"
+    },
+    {
+      "date": null,
+      "course": null,
+      "score": 163,
+      "opponents": {
+        "Fremd": 211
+      },
+      "pages": "7"
+    },
+    {
+      "date": null,
+      "course": null,
+      "score": 158,
+      "opponents": {
+        "Conant": 176
+      },
+      "pages": "7"
+    },
+    {
+      "date": null,
+      "course": null,
+      "score": 165,
+      "opponents": {
+        "St. Charles North": 178
+      },
+      "pages": "7"
+    },
+    {
+      "date": null,
+      "course": null,
+      "score": 165,
+      "opponents": {
+        "Stevenson": 171
+      },
+      "pages": "7"
+    }
+  ],
+  "round_metadata": true
 }
