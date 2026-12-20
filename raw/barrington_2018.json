@@ -408,7 +408,7 @@
     },
     "man-2018-dual-conant": {
       "date": "2018-09-11",
-      "date_precision": "month",
+      "date_precision": "day",
       "pages": "11",
       "course": "Fox Run Golf Links",
       "location": "Elk Grove Village, IL",
@@ -478,7 +478,7 @@
       "documented_players": 10,
       "start_hole": 1,
       "scorecard_source": "2018 Barrington original scorecard",
-      "scorecard_match": "Date remains approximate; matching group and score confirm course and front nine."
+      "scorecard_match": "Date confirmed by user; matching group and score confirm course and front nine."
     },
     "man-2018-rusk": {
       "date": "2018-09-15",
@@ -2094,8 +2094,8 @@
     "state_runner_up": true
   },
   "review": [
-    "August 18, September 8, September 20 and Waukegan venue confirmed by user; Conant exact date remains unverified. Month-precision dates are placeholders.",
-    "Original 2018 scorecards confirm Midlothian par 73, Waukegan par 72, Conant front nine par 35; exact Conant date still unverified. Arboretum card matched to Stevenson dual.",
+    "August 18, September 8, September 11, September 20 and Waukegan venue confirmed by user.",
+    "Original 2018 scorecards confirm Midlothian par 73, Waukegan par 72, Conant front nine par 35; Conant date confirmed. Arboretum card matched to Stevenson dual.",
     "No Caroline score in Barrington Invitational or other team-only events.",
     "Regional DQ and zero placeholders excluded from scoring field.",
     "Sectional official score 68 for Nicole supersedes 70 typo in season awards page.",
