@@ -84,7 +84,7 @@
     },
     "man-2018-midlothian": {
       "date": "2018-08-18",
-      "date_precision": "month",
+      "date_precision": "day",
       "pages": "8, 43",
       "course": "Midlothian Country Club",
       "location": "Midlothian, IL",
@@ -327,7 +327,7 @@
     },
     "man-2018-waukegan": {
       "date": "2018-09-08",
-      "date_precision": "month",
+      "date_precision": "day",
       "pages": "11, 49–50",
       "course": "Bonnie Brook Golf Course",
       "location": "Waukegan, IL",
@@ -680,7 +680,7 @@
     },
     "man-2018-dual-stevenson": {
       "date": "2018-09-20",
-      "date_precision": "month",
+      "date_precision": "day",
       "pages": "6, 12",
       "course": "",
       "location": "",
@@ -2071,8 +2071,8 @@
     "state_runner_up": true
   },
   "review": [
-    "Month-precision dates are placeholders; do not represent exact dates.",
-    "Midlothian par not documented; Waukegan venue and par provisional.",
+    "August 18, September 8, September 20 and Waukegan venue confirmed by user; Conant exact date remains unverified. Month-precision dates are placeholders.",
+    "Midlothian tournament par not documented; Waukegan par 72 based on CDGA course listing, tournament-specific setup not independently confirmed.",
     "No Caroline score in Barrington Invitational or other team-only events.",
     "Regional DQ and zero placeholders excluded from scoring field.",
     "Sectional official score 68 for Nicole supersedes 70 typo in season awards page.",
