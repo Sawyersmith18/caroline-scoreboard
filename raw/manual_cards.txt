@@ -74,3 +74,15 @@ C|man-2026-let-qs-final|2|2026-12-17|5,4,3,4,4,4,4,5,3,5,4,3,4,4,4,3,5,4|5,4,3,4
 C|man-2026-let-qs-final|3|2026-12-18|4,4,3,5,4,3,5,4,4,4,4,3,5,4,3,5,4,5|3,3,3,5,4,3,5,4,4,4,4,3,5,4,3,5,3,4|392,412,179,530,370,176,558,390,384,369,359,166,534,373,171,523,372,484|LET scoring (OCS feed, tournament QB24), Al Maaden Golf Marrakech|https://ladieseuropeantour.com/reports-page?url=https%3A%2F%2Finfo.ladieseuropeantour.com%2Ftic%2Ftmscores.cgi%3Ftourn%3DQB24~season%3D2026~params%3DP%2A5ESC05~&id=2026&code=QB24&title=Round%205%20Scoreboard
 C|man-2026-let-qs-final|4|2026-12-19|5,4,3,4,4,4,4,5,3,5,4,3,4,4,4,3,5,4|5,3,4,4,6,4,4,5,3,4,4,3,4,4,4,3,6,5|471,355,169,340,375,381,393,499,136,464,345,158,391,349,407,173,528,346|LET scoring (OCS feed, tournament QB24), Royal Golf Marrakech|https://ladieseuropeantour.com/reports-page?url=https%3A%2F%2Finfo.ladieseuropeantour.com%2Ftic%2Ftmscores.cgi%3Ftourn%3DQB24~season%3D2026~params%3DP%2A5ESC05~&id=2026&code=QB24&title=Round%205%20Scoreboard
 C|man-2026-let-qs-final|5|2026-12-20|4,4,3,5,4,3,5,4,4,4,4,3,5,4,3,5,4,5|4,4,2,4,6,3,5,4,5,3,4,3,5,4,2,4,2,4|392,412,179,530,370,176,558,390,384,369,359,166,534,373,171,523,372,484|LET scoring (OCS feed, tournament QB24), Al Maaden Golf Marrakech|https://ladieseuropeantour.com/reports-page?url=https%3A%2F%2Finfo.ladieseuropeantour.com%2Ftic%2Ftmscores.cgi%3Ftourn%3DQB24~season%3D2026~params%3DP%2A5ESC05~&id=2026&code=QB24&title=Round%205%20Scoreboard
+
+# 2016 Barrington signed scorecards. C9 adds starting hole (1 or 10) after URL.
+C|man-2016-barrington-invite|1|2016-08-15|4,4,4,4,5,3,4,3,4,4,3,4,5,4,4,3,4,5|4,4,4,4,4,3,4,3,5,4,4,4,5,4,3,3,4,4||2016 Barrington original scorecard|
+C|man-2016-wynstone|1|2016-08-16|4,4,5,3,4,4,3,4,5,4,3,5,4,3,4,4,4,5|4,5,6,3,4,3,3,4,4,5,4,5,4,4,5,4,4,6|255,362,359,120,346,292,122,260,433,319,133,412,266,98,354,306,319,445|2016 Barrington original scorecard|
+C|man-2016-fenwick|1|2016-08-20|4,3,4,4,4,4,5,3,5,4,4,3,5,4,3,5,5,4|4,3,5,3,5,4,4,3,5,6,4,3,4,4,2,5,4,4|340,169,300,319,341,365,439,155,406,348,303,86,410,241,135,417,410,275|2016 Barrington original scorecard|
+C9|man-2016-dual-chevy|1|2016-08-23|4,5,4,5,4,3,4,4,3|5,5,5,5,4,3,4,4,3||2016 Barrington original scorecard||1
+C9|man-2016-dual-palatine|1|2016-08-25|4,4,5,3,4,5,3,4,4|4,5,6,2,4,6,3,3,5||2016 Barrington original scorecard||1
+C9|man-2016-dual-elk-grove|1|2016-09-01|4,4,3,5,4,3,4,4,4|4,4,3,8,4,3,5,3,4||2016 Barrington original scorecard||1
+C|man-2016-waukegan|1|2016-09-10|5,4,3,4,5,3,4,4,4,4,4,4,4,5,4,4,3,4|5,4,3,4,5,3,5,5,4,4,3,4,3,5,4,5,3,5||2016 Barrington original scorecard|
+C9|man-2016-dual-makray|1|2016-09-20|4,4,4,3,4,5,3,4,4|4,4,5,3,6,5,2,4,4||2016 Barrington original scorecard||1
+C9|man-2016-dual-schaumburg|1|2016-09-22|4,5,4,4,3,4,5,3,4|6,5,5,3,3,4,5,3,4||2016 Barrington original scorecard||10
+C|man-2016-msl|1|2016-09-27|4,5,3,4,3,4,4,3,4,4,3,4,4,3,4,4,3,5|3,5,4,4,3,5,4,3,4,4,3,3,4,3,3,3,3,5||2016 Barrington original scorecard|
