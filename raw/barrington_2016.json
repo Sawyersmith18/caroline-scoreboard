@@ -312,7 +312,8 @@
           "position": "58"
         }
       ],
-      "documented_players": 58
+      "documented_players": 58,
+      "date_status": "user accepted"
     },
     "man-2016-wynstone": {
       "date": "2016-08-16",
@@ -400,7 +401,8 @@
           "position": null
         }
       ],
-      "documented_players": 14
+      "documented_players": 14,
+      "date_status": "user accepted"
     },
     "man-2016-fenwick": {
       "date": "2016-08-20",
@@ -718,11 +720,12 @@
           "position": "59"
         }
       ],
-      "documented_players": 59
+      "documented_players": 59,
+      "par_status": "user accepted tournament sheet"
     },
     "man-2016-waukegan": {
       "date": "2016-09-10",
-      "date_precision": "month",
+      "date_precision": "day",
       "pages": "30–33",
       "course": "Bonnie Brook Golf Course",
       "location": "Waukegan, IL",
@@ -1311,11 +1314,14 @@
           "position": "114"
         }
       ],
-      "documented_players": 114
+      "documented_players": 114,
+      "date_status": "user accepted",
+      "par_status": "user accepted",
+      "venue_status": "inferred from recurring tournament"
     },
     "man-2016-decatur": {
       "date": "2016-09-17",
-      "date_precision": "month",
+      "date_precision": "day",
       "pages": "34–35",
       "course": "Hickory Point Golf Club",
       "location": "Forsyth, IL",
@@ -1739,7 +1745,10 @@
           "position": "81"
         }
       ],
-      "documented_players": 81
+      "documented_players": 81,
+      "date_status": "user accepted",
+      "par_status": "user accepted",
+      "venue_status": "inferred from recurring tournament"
     },
     "man-2016-msl": {
       "date": "2016-09-27",
@@ -2916,8 +2925,9 @@
     "Photographs deduplicated by file hash and repeated results consolidated.",
     "Fenwick official leaderboard gives par 73; season record page says par 70 for Sulkar. Use tournament sheet.",
     "Wynstone newspaper table lists Rutkowski 72, prose 73; use scoreboard.",
-    "Waukegan and Eisenhower dates approximate (September); venue and par inferred from recurring tournament and course record.",
-    "Schaumburg dual scorecard total 153 conflicts with season summary 163; use individual scores as published."
+    "Waukegan September 10 and Eisenhower September 17 dates and par 72 accepted by user; venues inferred from recurring tournament and course record.",
+    "Schaumburg dual scorecard total 153 conflicts with season summary 163; use individual scores as published.",
+    "Barrington August 15 and Wynstone August 16 accepted by user; Fenwick par 73 accepted."
   ],
   "team_dual_results": [
     {
