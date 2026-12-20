@@ -274,6 +274,11 @@
         "app.js",
         "const x0 = x(ri * 18);",
         "const x0 = x(pts.findIndex((p) => p.ri === ri));"
+      ],
+      [
+        "index.html",
+        "Events per month, darker for busier months; gold edges mark a month with a title. Click a month to filter the whole page to it, and again to clear. Faded cells are junior events plotted at an approximate date.",
+        "Events by month. More intense blue shading indicates busier months; red borders mark months with at least one win. Click a month to filter the dashboard, and click it again to clear."
       ]
     ],
     "hide": [
