@@ -341,8 +341,8 @@ man-2018-ihsa-state,1,2018-10-12,Hickory Point Golf Club,,72,80,8,36,44,0,3,6,8,
 man-2018-ihsa-state,2,2018-10-13,Hickory Point Golf Club,,72,71,-1,32,39,0,6,8,3,1,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2018-19/2ires2.htm
 man-2019-uswafb,1,2019-04-27,Timuquana Country Club,Y,72,70,-2,35,35,0,4,12,2,0,,,,,,,,,,Y,USGA championship scoring,https://www.usga.org/content/usga/home-page/championships/2019/u-s--women-s-amateur-four-ball.html#!scoring
 man-2019-uswafb,2,2019-04-28,Timuquana Country Club,Y,72,74,2,38,36,0,3,10,5,0,,,,,,,,,,Y,USGA championship scoring,https://www.usga.org/content/usga/home-page/championships/2019/u-s--women-s-amateur-four-ball.html#!scoring
-man-2019-ihsa-reg,1,2019-10-10,Buffalo Grove Golf Club,,,75,,,,,,,,,,,,,,,,,,N,IHSA regional results,https://www.ihsa.org/archive/gog/2019-20/2winner204654.htm
-man-2019-ihsa-sect,1,2019-10-14,,,,67,,,,,,,,,,,,,,,,,,N,IHSA sectional results,https://www.ihsa.org/archive/gog/2019-20/2winner204598.htm
+man-2019-ihsa-reg,1,2019-10-10,Buffalo Grove Golf Club,,75,75,0,37,38,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season + IHSA official results,https://www.ihsa.org/archive/gog/2019-20/204654.pdf
+man-2019-ihsa-sect,1,2019-10-14,Mount Prospect Golf Club,,70,67,-3,33,34,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season + IHSA official results,https://www.ihsa.org/archive/gog/2019-20/204598.pdf
 man-2019-ihsa-state,1,2019-10-18,Hickory Point Golf Club,,72,74,2,37,37,0,3,10,5,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2019-20/2ires1.htm
 man-2019-ihsa-state,2,2019-10-19,Hickory Point Golf Club,,72,74,2,37,37,1,1,11,5,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2019-20/2ires2.htm
 man-2021-uswa-q,1,2021-07-07,Oak Grove Golf Club,,,68,,,,,,,,,,,,,,,,,,N, 6,167 yards; 31 players finished.
@@ -376,6 +376,20 @@ man-2018-dual-conant,1,2018-09-11,Fox Run Golf Links,,35,36,1,36,,0,0,8,1,0,,,,,
 man-2018-rusk,1,2018-09-15,Hickory Point Golf Club,,72,71,-1,35,36,0,4,11,3,0,,,,,,,,,,Y,2018 Barrington original scorecard,
 man-2018-dual-stevenson,1,2018-09-20,Arboretum Golf Club,,36,40,4,40,,0,0,5,4,0,,,,,,,,,,Y,2018 Barrington original scorecard,
 man-2018-msl,1,2018-09-25,Palatine Hills Golf Course,,72,70,-2,35,35,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2018 Season pp. 13, 17, 53–57",https://www.journal-topics.com/articles/barrington-dominates-msl-girls-golf-championship-meet/
+man-2019-barrington,1,2019-08-15,Bonnie Dundee Golf Club,,71,71,0,35,36,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-midlothian,1,2019-08-17,Midlothian Country Club,,,70,,35,35,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-dual-schaumburg,1,2019-09-03,Makray Memorial Golf Club,,35,38,3,,,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-dual-rolling,1,2019-09-04,Makray Memorial Golf Club,,35,34,-1,,,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-dual-elk,1,2019-09-05,Fox Run Golf Links,,35,35,0,,,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-waukegan,1,2019-09-07,Bonnie Brook Golf Course,,72,70,-2,36,34,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-dual-hoffman,1,2019-09-10,Highland Woods Golf Course,,36,36,0,,,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-dual-conant,1,2019-09-11,Makray Memorial Golf Club,,36,35,-1,,,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-dual-prospect,1,2019-09-19,Mount Prospect Golf Club,,35,38,3,,,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-rusk,1,2019-09-21,Hickory Point Golf Club,,72,76,4,35,41,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-conway,1,2019-09-23,Conway Farms Golf Club,,71,70,-1,34,36,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-dual-fremd,1,2019-09-24,Makray Memorial Golf Club,,35,38,3,,,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-dual-stevenson,1,2019-09-25,Makray Memorial Golf Club,,35,43,8,,,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
+man-2019-msl,1,2019-10-01,Mount Prospect Golf Club,,70,69,-1,35,34,,,,,,,,,,,,,,,N,Barrington Girls Golf 2019 Season,
 bg-wapt262,1,2026-04-08,,,71,71,0,35,36,0,3,12,3,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt262/contest/1/leaderboard.htm
 bg-wapt262,2,2026-04-09,,,71,70,-1,34,36,0,5,10,2,1,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt262/contest/1/leaderboard.htm
 bg-wapt262,3,2026-04-10,,,71,72,1,35,37,0,1,15,2,0,,,,,,,,,,Y,BlueGolf scorecards,https://wapt.bluegolf.com/bluegolf/wapt26/event/wapt262/contest/1/leaderboard.htm
