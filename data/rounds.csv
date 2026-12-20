@@ -309,17 +309,17 @@ bg-ijga13104,2,2013-10-20,2012 FJES White,,71,90,19,44,46,0,0,4,11,3,,,,,,,,,,Y,
 man-2014-iesa-state,1,2014-10-04,Kellogg Golf Course,,70,81,11,42,39,0,0,10,5,3,,,,,,,,,,Y,IESA state final results,https://www.iesa.org/activities/go/results_Individual_Girls.asp?Year=2014
 man-2015-iesa-sect,1,2015-09-26,Lake of the Woods Golf Course,,,82,,,,,,,,,,,,,,,,,,N,IESA sectional results,https://www.iesa.org/activities/go/results_Sectional_Indiv.asp?Year=2015&Gender=Girls
 man-2015-iesa-state,1,2015-10-03,Kellogg Golf Course,,70,70,0,37,33,0,6,6,6,0,,,,,,,,,,Y,IESA state final results,https://www.iesa.org/activities/go/results_Individual_Girls.asp?Year=2015
-man-2016-barrington-invite,1,2016-08-15,Bonnie Dundee GC,,,70,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 15–17",
-man-2016-wynstone,1,2016-08-16,Wynstone Golf Club,,,77,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 18–20",
-man-2016-fenwick,1,2016-08-20,Midlothian Country Club,,,72,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 21–24, 27",
-man-2016-dual-palatine,1,2016-08-25,Palatine Hills Golf Course,,,38,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 28",
-man-2016-dual-hersey,1,2016-08-30,Makray Memorial Golf Club,,,41,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 29",
-man-2016-waukegan,1,2016-09-10,Bonnie Brook Golf Course,,,74,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 30–33",
-man-2016-decatur,1,2016-09-17,Hickory Point Golf Club,,,80,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 34–35",
+man-2016-barrington-invite,1,2016-08-15,Bonnie Dundee GC,,71,70,-1,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 15–17",
+man-2016-wynstone,1,2016-08-16,Wynstone Golf Club,,72,77,5,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 18–20",
+man-2016-fenwick,1,2016-08-20,Midlothian Country Club,,73,72,-1,36,36,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 21–24, 27",
+man-2016-dual-palatine,1,2016-08-25,Palatine Hills Golf Course,,36,38,2,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 28",
+man-2016-dual-hersey,1,2016-08-30,Makray Memorial Golf Club,,35,41,6,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 29",
+man-2016-waukegan,1,2016-09-10,Bonnie Brook Golf Course,,72,74,2,38,36,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 30–33",
+man-2016-decatur,1,2016-09-17,Hickory Point Golf Club,,72,80,8,42,38,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 34–35",
 man-2016-dual-schaumburg,1,2016-09-22,Schaumburg Golf Club,,,38,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 20",https://www.dailyherald.com/article/20160922/sports/160929466/
-man-2016-msl,1,2016-09-27,Arlington Lakes Golf Club,,,66,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 36–39",https://www.dailyherald.com/article/20160927/sports/160928839/
-man-2016-ihsa-reg,1,2016-10-05,Deerpath Golf Course,,,83,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 40–42",https://www.ihsa.org/archive/gog/2016-17/2winner188106.htm
-man-2016-ihsa-sect,1,2016-10-10,Buffalo Grove Golf Club,,,76,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 43–47",https://www.ihsa.org/archive/gog/2016-17/2winner188077.htm
+man-2016-msl,1,2016-09-27,Arlington Lakes Golf Club,,68,66,-2,35,31,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 36–39",https://www.dailyherald.com/article/20160927/sports/160928839/
+man-2016-ihsa-reg,1,2016-10-05,Deerpath Golf Course,,72,83,11,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 40–42",https://www.ihsa.org/archive/gog/2016-17/2winner188106.htm
+man-2016-ihsa-sect,1,2016-10-10,Buffalo Grove Golf Club,,75,76,1,37,39,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2016 Season, pp. 43–47",https://www.ihsa.org/archive/gog/2016-17/2winner188077.htm
 man-2016-ihsa-state,1,2016-10-14,Hickory Point Golf Club,,72,77,5,38,39,0,1,13,2,2,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2016-17/2ires1.htm
 man-2016-ihsa-state,2,2016-10-15,Hickory Point Golf Club,,72,74,2,38,36,0,2,13,2,1,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2016-17/2ires2.htm
 man-2017-barrington-invite,1,2017-08-10,Bonnie Dundee GC,,71,70,-1,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2017 Season, pp. 8, 35–37",
