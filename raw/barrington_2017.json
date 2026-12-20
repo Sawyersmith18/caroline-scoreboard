@@ -5,7 +5,7 @@
   "year": "Sophomore",
   "events": {
     "man-2017-barrington-invite": {
-      "date": "2017-08",
+      "date": "2017-08-10",
       "pages": "8, 35–37",
       "team_score": 295,
       "team_place": 1,
@@ -17,7 +17,7 @@
       "score": 70,
       "position": "T3",
       "to_par": -1,
-      "date_precision": "month",
+      "date_precision": "day",
       "team_results": [
         [
           "Barrington",
@@ -477,7 +477,8 @@
       "coverage": "scored field",
       "field_size": 68,
       "field_mean": 89.088,
-      "note": "Row 36 name clipped. Wheeling incomplete at 247. Cindy Dang has no score. Page 8 also lists Phebe at 90 and Emily at 83. Neither can be securely matched to a posted score. Not added twice."
+      "note": "Row 36 name clipped. Wheeling incomplete at 247. Cindy Dang has no score. Page 8 also lists Phebe at 90 and Emily at 83. Neither can be securely matched to a posted score. Not added twice.",
+      "date_note": "Date confirmed by family."
     },
     "man-2017-barrington-classic": {
       "date": "2017-08-15",
@@ -789,7 +790,7 @@
       "note": "Blaire McDuffee has no score."
     },
     "man-2017-fenwick": {
-      "date": "2017-08",
+      "date": "2017-08-24",
       "pages": "9, 40–43",
       "team_score": 324,
       "team_place": 2,
@@ -801,7 +802,7 @@
       "score": 81,
       "position": "T6",
       "to_par": 8,
-      "date_precision": "month",
+      "date_precision": "day",
       "team_results": [
         [
           "Loyola",
@@ -1216,10 +1217,11 @@
       ],
       "coverage": "scored field",
       "field_size": 60,
-      "field_mean": 101.217
+      "field_mean": 101.217,
+      "date_note": "Fenwick is dated August 24 by family. The contemporaneous Daily Herald article on pages 48–49 also places Caroline at Palatine Hills for a nine-hole match on Thursday August 24. Retain both results and verify the overlap."
     },
     "man-2017-waukegan": {
-      "date": "2017-09",
+      "date": "2017-09-09",
       "pages": "9, 58–60",
       "team_score": 311,
       "team_place": 1,
@@ -1237,7 +1239,7 @@
       "score": 74,
       "position": "2",
       "to_par": 2,
-      "date_precision": "month",
+      "date_precision": "day",
       "team_results": [
         [
           "Barrington",
@@ -1562,7 +1564,8 @@
           "back": 59
         }
       ],
-      "coverage": "partial"
+      "coverage": "partial",
+      "date_note": "Date confirmed by family."
     },
     "man-2017-decatur": {
       "date": "2017-09-16",
@@ -3298,7 +3301,8 @@
           "Ariel Blanchard": 53,
           "Victoria Simons": 57
         }
-      }
+      },
+      "date_note": "Fenwick is dated August 24 by family. The contemporaneous Daily Herald article on pages 48–49 also places Caroline at Palatine Hills for a nine-hole match on Thursday August 24. Retain both results and verify the overlap."
     },
     {
       "event_id": "man-2017-rob-roy-tri",
@@ -3340,7 +3344,7 @@
     }
   ],
   "review": [
-    "Month precision uses calendar placeholders in manual_events.csv. Only the month is supported for those events.",
+    "All nine tournament dates are day-level. August 10 (Barrington Invitational), August 24 (Fenwick) and September 9 (Waukegan) confirmed by family; verify the August 24 overlap with Palatine Hills.",
     "Classic p. 31 and p. 39 supersede third on p. 8. Waukegan p. 60 applies the tiebreaker. Decatur p. 64 supersedes second on p. 10.",
     "No individual entry for Lake County or the August 31 meet. The August 23 recap gives no individual score.",
     "Use IHSA cards for state. The Friday 73 in the p. 94 recap contradicts 75 on pp. 98 and 102.",
