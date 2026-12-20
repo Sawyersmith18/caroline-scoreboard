@@ -313,8 +313,14 @@ man-2016-ihsa-reg,1,2016-10-05,,,,83,,,,,,,,,,,,,,,,,,N,IHSA regional results,ht
 man-2016-ihsa-sect,1,2016-10-10,Buffalo Grove Golf Club,,,76,,,,,,,,,,,,,,,,,,N,IHSA sectional results,https://www.ihsa.org/archive/gog/2016-17/2winner188077.htm
 man-2016-ihsa-state,1,2016-10-14,Hickory Point Golf Club,,72,77,5,38,39,0,1,13,2,2,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2016-17/2ires1.htm
 man-2016-ihsa-state,2,2016-10-15,Hickory Point Golf Club,,72,74,2,38,36,0,2,13,2,1,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2016-17/2ires2.htm
-man-2017-ihsa-reg,1,2017-10-04,,,,70,,,,,,,,,,,,,,,,,,N,IHSA regional results,https://www.ihsa.org/archive/gog/2017-18/2winner194111.htm
-man-2017-ihsa-sect,1,2017-10-09,,,,74,,,,,,,,,,,,,,,,,,N,IHSA sectional results,https://www.ihsa.org/archive/gog/2017-18/2winner192912.htm
+man-2017-barrington-invite,1,2017-08-10,Bonnie Dundee GC,,,70,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2017 Season, pp. 8, 35–37",
+man-2017-barrington-classic,1,2017-08-15,Lake Barrington Shores,,,73,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2017 Season, pp. 8, 31, 38–39",
+man-2017-fenwick,1,2017-08-19,Midlothian Country Club,,,81,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2017 Season, pp. 9, 40–41",
+man-2017-waukegan,1,2017-09-16,Bonnie Brook Golf Course,,,74,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2017 Season, pp. 9, 58–60",
+man-2017-decatur,1,2017-09-23,Hickory Point Golf Club,,,73,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2017 Season, pp. 10, 61–64",
+man-2017-msl,1,2017-09-26,Fox Run Golf Links,,,71,,,,,,,,,,,,,,,,,,N,"Barrington Girls Golf 2017 Season, pp. 10, 13, 17, 65–69",https://www.dailyherald.com/sports/20170926/girls-golf-smiths-repeat-in-the-heat-fires-up-barrington/
+man-2017-ihsa-reg,1,2017-10-04,Palatine Hills Golf Course,,,70,,,,,,,,,,,,,,,,,,N,IHSA regional results,https://www.ihsa.org/archive/gog/2017-18/2winner194111.htm
+man-2017-ihsa-sect,1,2017-10-09,Makray Memorial Golf Club,,,74,,,,,,,,,,,,,,,,,,N,IHSA sectional results,https://www.ihsa.org/archive/gog/2017-18/2winner192912.htm
 man-2017-ihsa-state,1,2017-10-13,Hickory Point Golf Club,,72,75,3,38,37,0,2,11,5,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2017-18/2ires1.htm
 man-2017-ihsa-state,2,2017-10-14,Hickory Point Golf Club,,72,70,-2,35,35,0,4,12,2,0,,,,,,,,,,Y,IHSA state final individual results,https://www.ihsa.org/archive/gog/2017-18/2ires2.htm
 man-2018-ihsa-reg,1,2018-10-03,,,,75,,,,,,,,,,,,,,,,,,N,IHSA regional results,https://www.ihsa.org/archive/gog/2018-19/2winner199096.htm
