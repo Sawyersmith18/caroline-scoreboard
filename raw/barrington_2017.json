@@ -11,7 +11,12 @@
       "team_place": 1,
       "par_per_round": 71,
       "yards": null,
-      "nine_splits": null,
+      "nine_splits": [
+        [
+          37,
+          33
+        ]
+      ],
       "course": "Bonnie Dundee GC",
       "location": "Carpentersville, IL",
       "score": 70,
@@ -478,7 +483,11 @@
       "field_size": 68,
       "field_mean": 89.088,
       "note": "Row 36 name clipped. Wheeling incomplete at 247. Cindy Dang has no score. Page 8 also lists Phebe at 90 and Emily at 83. Neither can be securely matched to a posted score. Not added twice.",
-      "date_note": "Date confirmed by family."
+      "date_note": "Date confirmed by family.",
+      "scorecard_source": "2017 Barrington original scorecard",
+      "scorecard_holes": 18,
+      "scorecard_start_hole": 1,
+      "scorecard_tees": "Red"
     },
     "man-2017-barrington-classic": {
       "date": "2017-08-15",
@@ -487,7 +496,12 @@
       "team_place": 2,
       "par_per_round": 71,
       "yards": null,
-      "nine_splits": null,
+      "nine_splits": [
+        [
+          38,
+          35
+        ]
+      ],
       "course": "Lake Barrington Shores",
       "location": "Lake Barrington, IL",
       "score": 73,
@@ -787,7 +801,10 @@
       "coverage": "scored field",
       "field_size": 43,
       "field_mean": 90.581,
-      "note": "Blaire McDuffee has no score."
+      "note": "Blaire McDuffee has no score.",
+      "scorecard_source": "2017 Barrington original scorecard",
+      "scorecard_holes": 18,
+      "scorecard_start_hole": 1
     },
     "man-2017-fenwick": {
       "date": "2017-08-19",
@@ -1567,7 +1584,10 @@
       "coverage": "partial",
       "date_note": "Date confirmed by family.",
       "estimated_field_size": 108,
-      "field_size_estimate_basis": "18 teams × six roster slots per team; actual starters may differ. Only 34 individual scores documented."
+      "field_size_estimate_basis": "18 teams × six roster slots per team; actual starters may differ. Only 34 individual scores documented.",
+      "scorecard_source": "2017 Barrington original scorecard",
+      "scorecard_holes": 18,
+      "scorecard_start_hole": 1
     },
     "man-2017-decatur": {
       "date": "2017-09-16",
@@ -2527,7 +2547,12 @@
       "team_place": 1,
       "par_per_round": 70,
       "yards": 5616,
-      "nine_splits": null,
+      "nine_splits": [
+        [
+          34,
+          37
+        ]
+      ],
       "course": "Fox Run Golf Links",
       "location": "Elk Grove Village, IL",
       "score": 71,
@@ -2775,7 +2800,10 @@
       "coverage": "partial",
       "note": "Book p. 65 gives all 12 team totals but stops at individual place 31. All six Barrington scores present. At least 21 additional scores needed to reconcile four scoring golfers for every team. Article pp. 66–69 provides no additional named totals; Caroline birdied hole 2. No complete field found online.",
       "estimated_field_size": 72,
-      "field_size_estimate_basis": "12 teams × six roster slots per team; actual starters may differ. Only 31 individual scores documented."
+      "field_size_estimate_basis": "12 teams × six roster slots per team; actual starters may differ. Only 31 individual scores documented.",
+      "scorecard_source": "2017 Barrington original scorecard",
+      "scorecard_holes": 18,
+      "scorecard_start_hole": 1
     },
     "man-2017-ihsa-reg": {
       "date": "2017-10-04",
@@ -3556,7 +3584,8 @@
     "Use IHSA cards for state. The Friday 73 in the p. 94 recap contradicts 75 on pp. 98 and 102.",
     "Lake County team total conflict retained. Regional official HTML supersedes conflicting printed team totals and Myslinski score. Residual team reconciliation discrepancies flagged.",
     "Partial leaderboards are excluded from field averages but named scored opponents are included in head-to-head. Only top ten places for Classic and Decatur use printed tiebreaks. Other unlisted ranks in complete fields use gross scores.",
-    "Elk Grove 219 on pp. 7 and 54 vs 210 on scoreboard p. 53. No Caroline score assigned from team totals."
+    "Elk Grove 219 on pp. 7 and 54 vs 210 on scoreboard p. 53. No Caroline score assigned from team totals.",
+    "Four original 2017 scorecards matched to existing results (72 holes). Bonnie Brook is corroborated by Caroline 74 (35/39), Bri Bolden 74 (39/35), Mara Flaherty 75 (39/36), and Rachel Rhee 79. All playing tee yardages omitted except the explicit red tee setup on August 10. Original photos private."
   ],
   "team_only": {
     "lake-county": {
