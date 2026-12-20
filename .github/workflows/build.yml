@@ -40,9 +40,12 @@ jobs:
             scripts
             site
             maps
+            tests
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Validate field comparisons
+        run: python engine/tests/test_field_comparison.py
       - name: Copy the shared code
         run: |
           rm -rf scripts && cp -r engine/scripts scripts
