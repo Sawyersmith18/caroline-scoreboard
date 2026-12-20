@@ -18,7 +18,10 @@
       "to_par": -1,
       "team_score": 292,
       "team_place": 1,
-      "nine_splits": null,
+      "nine_splits": [
+        35,
+        35
+      ],
       "coverage": "complete",
       "leaderboard": [
         {
@@ -313,7 +316,10 @@
         }
       ],
       "documented_players": 58,
-      "date_status": "user accepted"
+      "date_status": "user accepted",
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 18,
+      "scorecard_start_hole": 1
     },
     "man-2016-wynstone": {
       "date": "2016-08-16",
@@ -327,7 +333,10 @@
       "to_par": 5,
       "team_score": 316,
       "team_place": 1,
-      "nine_splits": null,
+      "nine_splits": [
+        36,
+        41
+      ],
       "coverage": "partial",
       "leaderboard": [
         {
@@ -402,7 +411,10 @@
         }
       ],
       "documented_players": 14,
-      "date_status": "user accepted"
+      "date_status": "confirmed by dated scorecard",
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 18,
+      "scorecard_start_hole": 1
     },
     "man-2016-fenwick": {
       "date": "2016-08-20",
@@ -417,10 +429,8 @@
       "team_score": 289,
       "team_place": 1,
       "nine_splits": [
-        [
-          36,
-          36
-        ]
+        36,
+        36
       ],
       "coverage": "complete",
       "leaderboard": [
@@ -721,7 +731,10 @@
         }
       ],
       "documented_players": 59,
-      "par_status": "user accepted tournament sheet"
+      "par_status": "printed 73 retained; handwritten corrections and reported 70 conflict",
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 18,
+      "scorecard_start_hole": 1
     },
     "man-2016-waukegan": {
       "date": "2016-09-10",
@@ -736,10 +749,8 @@
       "team_score": 324,
       "team_place": 2,
       "nine_splits": [
-        [
-          38,
-          36
-        ]
+        38,
+        36
       ],
       "coverage": "complete",
       "leaderboard": [
@@ -1315,9 +1326,12 @@
         }
       ],
       "documented_players": 114,
-      "date_status": "user accepted",
+      "date_status": "provisional accepted by user",
       "par_status": "user accepted",
-      "venue_status": "inferred from recurring tournament"
+      "venue_status": "inferred from recurring tournament",
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 18,
+      "scorecard_start_hole": 1
     },
     "man-2016-decatur": {
       "date": "2016-09-17",
@@ -1763,10 +1777,8 @@
       "team_score": 301,
       "team_place": 1,
       "nine_splits": [
-        [
-          35,
-          31
-        ]
+        35,
+        31
       ],
       "coverage": "partial",
       "leaderboard": [
@@ -1991,7 +2003,10 @@
           "position": null
         }
       ],
-      "documented_players": 44
+      "documented_players": 44,
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 18,
+      "scorecard_start_hole": 1
     },
     "man-2016-ihsa-reg": {
       "date": "2016-10-05",
@@ -2791,7 +2806,10 @@
           "name": "Mary Schafer",
           "score": 40
         }
-      ]
+      ],
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 9,
+      "scorecard_start_hole": 1
     },
     "man-2016-dual-hersey": {
       "date": "2016-08-30",
@@ -2867,8 +2885,8 @@
       "location": "Schaumburg, IL",
       "score": 38,
       "position": "",
-      "par_per_round": null,
-      "to_par": null,
+      "par_per_round": 36,
+      "to_par": 2,
       "team_score": 153,
       "team_place": 1,
       "nine_splits": null,
@@ -2907,7 +2925,70 @@
           "name": "Cooper",
           "score": 55
         }
-      ]
+      ],
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 9,
+      "scorecard_start_hole": 10
+    },
+    "man-2016-dual-chevy": {
+      "date": "2016-08-23",
+      "date_precision": "day",
+      "pages": "original scorecard",
+      "course": "Chevy Chase Country Club",
+      "location": "Wheeling, IL",
+      "score": 38,
+      "position": "",
+      "team_score": 155,
+      "team_place": 1,
+      "coverage": "nine-hole scorecard",
+      "holes": 9,
+      "leaderboard": [],
+      "par_per_round": 36,
+      "to_par": 2,
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 9,
+      "scorecard_start_hole": 1,
+      "date_status": "provisional accepted by user"
+    },
+    "man-2016-dual-elk-grove": {
+      "date": "2016-09-01",
+      "date_precision": "day",
+      "pages": "original scorecard",
+      "course": "Fox Run Golf Links",
+      "location": "Elk Grove Village, IL",
+      "score": 38,
+      "position": "",
+      "team_score": 154,
+      "team_place": 1,
+      "coverage": "nine-hole scorecard",
+      "holes": 9,
+      "leaderboard": [],
+      "par_per_round": 35,
+      "to_par": 3,
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 9,
+      "scorecard_start_hole": 1,
+      "date_status": "confirmed by dated scorecard"
+    },
+    "man-2016-dual-makray": {
+      "date": "2016-09-20",
+      "date_precision": "day",
+      "pages": "original scorecard",
+      "course": "Makray Memorial Golf Club",
+      "location": "Barrington, IL",
+      "score": 37,
+      "position": "",
+      "team_score": null,
+      "team_place": null,
+      "coverage": "nine-hole scorecard",
+      "holes": 9,
+      "leaderboard": [],
+      "par_per_round": 35,
+      "to_par": 2,
+      "scorecard_source": "2016 Barrington original scorecard",
+      "scorecard_holes": 9,
+      "scorecard_start_hole": 1,
+      "date_status": "provisional accepted by user"
     }
   },
   "h2h_distinct_keys": [],
@@ -2927,7 +3008,8 @@
     "Wynstone newspaper table lists Rutkowski 72, prose 73; use scoreboard.",
     "Waukegan September 10 and Eisenhower September 17 dates and par 72 accepted by user; venues inferred from recurring tournament and course record.",
     "Schaumburg dual scorecard total 153 conflicts with season summary 163; use individual scores as published.",
-    "Barrington August 15 and Wynstone August 16 accepted by user; Fenwick par 73 accepted."
+    "Barrington August 15 and Wynstone August 16 accepted by user; Fenwick par 73 accepted.",
+    "Ten signed scorecards transcribed (135 holes); printed Fenwick par retained, provisional dates accepted. Nine-hole rounds separate from 18-hole comparisons; tee yardages only where explicitly identified. Original images kept private."
   ],
   "team_dual_results": [
     {
