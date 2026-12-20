@@ -1,0 +1,52 @@
+name: Publish dashboard UI
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-dashboard-ui.yml'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: Sawyersmith18/carolina-scoreboard
+          ref: main
+          path: engine
+          sparse-checkout: |
+            scripts
+            site
+            maps
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Copy shared dashboard engine
+        run: |
+          rm -rf scripts && cp -r engine/scripts scripts
+          cp engine/site/*.html engine/site/*.js engine/site/*.css site/
+          rm -rf site/vendor && cp -r engine/site/vendor site/vendor
+          rm -rf maps && if [ -d engine/maps ]; then cp -r engine/maps maps; fi
+      - name: Build from existing results (no data refresh)
+        run: python scripts/build_site.py .
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
