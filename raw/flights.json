@@ -1,6 +1,25 @@
 {
- "_about": "How she actually got to an event, where it's known. Each trip: the event_id it arrives at, and the stops in order (a home base name from player.json, or an airport code from the engine's scripts/airports.json). The Travel widget and the flight map follow these routes instead of a straight line from the previous event.",
+ "_about": "How she actually got to an event, where it's known. Each trip: the event_id it arrives at (\"to\"), or the event it leaves from on the way home (\"from\"), and the stops in order (a home base name from player.json, or an airport code from the engine's scripts/airports.json). The Travel widget and the flight map follow these routes instead of a straight line from the previous event.",
  "trips": [
-  {"to": "man-2026-let-qs-pre", "route": ["St. Petersburg, FL", "ORD", "EWR", "RAK"], "note": "St. Petersburg to Chicago O'Hare to Newark to Marrakech (per Sawyer, Dec 2026)."}
+  {
+   "to": "man-2026-let-qs-pre",
+   "route": [
+    "St. Petersburg, FL",
+    "ORD",
+    "EWR",
+    "RAK"
+   ],
+   "note": "St. Petersburg to Chicago O'Hare to Newark to Marrakech (per Sawyer, Dec 2026)."
+  },
+  {
+   "from": "man-2026-let-qs-final",
+   "route": [
+    "RAK",
+    "EWR",
+    "ORD",
+    "Inverness, IL"
+   ],
+   "note": "Home after the Final Qualifier: Marrakech to Newark to Chicago O'Hare to Inverness (per Sawyer, Dec 2026)."
+  }
  ]
 }
