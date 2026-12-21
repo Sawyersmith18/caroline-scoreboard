@@ -1,0 +1,36 @@
+{
+ "2027": {
+  "as_of": "2026-12-21",
+  "final": false,
+  "tours": {
+   "Epson": {
+    "live": null,
+    "reshuffle": null,
+    "route": "none",
+    "text": "No Epson Tour status: she did not get through LPGA Q-Series pre-qualifying in 2026, and she is not on the 2027 Epson Tour priority list.",
+    "viz": null
+   },
+   "LET": {
+    "live": null,
+    "reshuffle": null,
+    "route": "cat16",
+    "text": "LET Category 16 for 2027 (Q-School 21st-50th): T27 at the Final Qualifier, first of the three tied on 355 with the best final round (68), so 5th in the category. Jazy Roberts, ahead of her, is an amateur; if she does not join the tour Caroline is 4th.",
+    "viz": {
+     "category": null,
+     "oom": null,
+     "rank": 5,
+     "size": 32,
+     "type": "cat",
+     "typical": 28
+    }
+   },
+   "LPGA": {
+    "live": null,
+    "reshuffle": null,
+    "route": "none",
+    "text": "No LPGA status. LPGA local qualifying is only for LPGA and Epson Tour members.",
+    "viz": null
+   }
+  }
+ }
+}
