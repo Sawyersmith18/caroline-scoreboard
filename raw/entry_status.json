@@ -7,7 +7,29 @@
    "route": "cat16",
    "rank": 5,
    "size": 32,
-   "text": "LET Category 16 for 2027 (Q-School 21st-50th): T27 at the Final Qualifier, first of the three tied on 355 with the best final round (68), so 5th in the category. Jazy Roberts, ahead of her, is an amateur; if she does not join the tour Caroline is 4th."
+   "text": "LET Category 16 for 2027 (Q-School 21st-50th). She finished T27 at the Final Qualifier and had the best final round (68) of the three tied on 355, so she is 5th of the 32 players in that category. If Jazy Roberts, an amateur ahead of her, does not join the tour, Caroline moves up to 4th.",
+   "ahead": 137,
+   "_ahead": "Estimate until the LET's 2027 list is out: 96 in categories 1, 2 and 4-7 (LET category list, June 2026), 7 from the LET Access Series, 22 in Q-School top 20 and ties, 2 career top 20, about 10 from Order of Merit 71-80. Replaced by the count from the LET member list as soon as it carries her category.",
+   "rerank_ref": {
+    "rows": [
+     {
+      "when": "Top 70 on the Order of Merit",
+      "to": "Category 10",
+      "overall": "104th–124th"
+     },
+     {
+      "when": "Any points, outside the top 70",
+      "to": "Category 14, in Order of Merit order",
+      "overall": "144th–203rd"
+     },
+     {
+      "when": "No points",
+      "to": "Stays in Category 16",
+      "overall": "204th or lower"
+     }
+    ],
+    "note": "The LET re-ranks twice a season, and players who have earned points move past those who haven't. In 2026 the first came after the Jabra Ladies Open in late May. Overall places are from the LET's list after that re-rank. Between re-ranks her place only shifts when someone ahead of her changes category."
+   }
   },
   "Epson": {
    "route": "none",
