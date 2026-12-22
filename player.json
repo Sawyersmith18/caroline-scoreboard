@@ -108,7 +108,7 @@
       [
         "app.js",
         "`${wins} titles in ${D.events.length} events, from Spanish junior champion to Ladies European Tour winner`",
-        "`${wins} titles in ${D.events.length} events, from Illinois junior golf to pro wins on the NXXT tour`"
+        "`${wins} titles in ${D.events.length} events, from Illinois junior golf to pro wins on the NXXT tour to the LET`"
       ],
       [
         "app.js",
