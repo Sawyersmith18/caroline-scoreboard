@@ -41,6 +41,8 @@ jobs:
             site
             maps
             tests
+            raw
+            data
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -65,7 +67,21 @@ jobs:
           python scripts/build_data.py .
           python scripts/field_stats.py
           python scripts/insights.py .
-          python scripts/build_site.py .
+      # Her course predictor: her own hole-by-hole model, plus the field engine fitted on her fields and Carolina's together
+      # (the players both have met put her events on the LPGA scale). If a step fails, the last fit in data/ is used.
+      - name: Fit the predictor
+        continue-on-error: true
+        env:
+          CC_SHARED: ${{ github.workspace }}/engine
+        run: |
+          pip install -q -r engine/requirements.txt
+          python scripts/ratings.py
+          python scripts/model.py
+          python scripts/skill.py
+      - name: Build the page
+        env:
+          CC_SHARED: ${{ github.workspace }}/engine
+        run: python scripts/build_site.py .
       - name: Commit the rebuilt data
         run: |
           git add data raw/field raw/venues.json raw/manual_events.csv raw/manual_cards.txt
