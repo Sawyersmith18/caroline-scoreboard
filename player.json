@@ -289,6 +289,11 @@
         "index.html",
         "<details class=\"src\">\n    <summary>Sources and how this updates</summary>\n    <ul>\n      <li>Professional: LPGA.com results and scorecards; Ladies European Tour profile and scorecards (OCS feed) with putts, fairways, greens and strokes gained.</li>\n      <li>College: Golfstat (2021–23 and the 2023 ANNIKA) and Clippd Scoreboard (2023–25) hole-by-hole; match results from Golfstat match pages and Clippd.</li>\n      <li>Amateur, junior and national team: World Amateur Golf Ranking event history; GolfBox (EGA live scoring); RFEG live scoring (mitarjeta.golf); Basque Golf Federation brackets (fvgolf.com); anwagolf.com feeds via the Wayback Machine; ESPN; Madrid and Spanish federation annual reports for non-WAGR junior events.</li>\n      <li>Map: course coordinates in <code>raw/venues.json</code>, placed by hand at each course; <code>scripts/geocode.py</code> pins any new course through OpenStreetMap.</li>\n      <li>New results: run <code>python scripts/update.py</code> (or the \"Update results\" GitHub Action, which runs every Monday and Tuesday). ESPN finds her new LPGA and major starts and lpga.com adds the hole-by-hole; the LET's own feed adds LET starts with putts, greens and strokes gained. Then it rebuilds this page.</li>\n    </ul>\n  </details>",
         "<details class=\"src\">\n    <summary>Sources and how this updates</summary>\n    <ul>\n      <li>Professional: LET scoring (OCS), LPGA and qualifying results, ANNIKA Women's All Pro Tour, NXXT and official tournament records.</li>\n      <li>College: Wake Forest and Indiana results and scorecards from Golfstat, Clippd Scoreboard and university archives.</li>\n      <li>Junior, high school and amateur: Barrington season records, IHSA, IJGA and MAJGT BlueGolf records, WAGR, AJGA, USGA and state association results.</li>\n      <li>Maps: verified course coordinates and hole layouts from OpenStreetMap, SawyerGolf and GPS sources. The shared course mapping data is updated separately.</li>\n      <li>Updates: <a href=\"https://github.com/Sawyersmith18/caroline-scoreboard/actions\" target=\"_blank\" rel=\"noopener\">Build and publish</a> runs automatically on Mondays and Tuesdays and when relevant data or player settings change. It pulls LET scoring (including complete fields and available hole cards), adds missing weather and rebuilds the dashboard. Other tours and historical archives are added as verified results become available.</li>\n    </ul>\n  </details>"
+      ],
+      [
+        "index.html",
+        "Every 2027 LPGA and LET course is in the list with its date and tour filled in. For a course she has never played, the prediction comes from its card (par and length of each hole), its turf, the tour and the weather, all learned from her other rounds. Who else is playing comes in through the simulator below.",
+        "The 2027 LET, Epson Tour and LPGA courses announced so far are in the list with their dates and tours filled in; being listed doesn't mean she is in the field. For a course she has never played, the prediction comes from its card (par and length of each hole), its turf, the tour and the weather."
       ]
     ],
     "hide": [
@@ -302,7 +307,10 @@
       "partgame",
       "situations",
       "strength",
-      "[data-view=predict]",
+      "simfield",
+      "danger",
+      "fit",
+      "finder",
       "#jump [data-jump=team]",
       "#jump [data-jump=coverage]",
       "#jump [data-jump=rolexsave]",
@@ -316,7 +324,6 @@
       "#jump [data-jump=danger]",
       "#jump [data-jump=fit]",
       "#jump [data-jump=finder]",
-      "#jump [data-jump=predict]",
       "#jump option[value=team]",
       "#jump option[value=coverage]",
       "#jump option[value=rolexsave]",
@@ -329,9 +336,7 @@
       "#jump option[value=simfield]",
       "#jump option[value=danger]",
       "#jump option[value=fit]",
-      "#jump option[value=finder]",
-      "#jump option[value=predict]",
-      "#jump optgroup[label=\"Predictor\"]"
+      "#jump option[value=finder]"
     ],
     "move": [
       [
@@ -345,6 +350,15 @@
     ],
     "week_ahead": {
       "append": false
-    }
+    },
+    "predictor": "course"
+  },
+  "model": {
+    "half_life": 0.5,
+    "ridge": 150,
+    "school": false,
+    "weather": false,
+    "field": false,
+    "rolling_backtest": true
   }
 }

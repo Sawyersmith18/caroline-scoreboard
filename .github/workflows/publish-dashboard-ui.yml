@@ -26,6 +26,7 @@ jobs:
             scripts
             site
             maps
+            raw
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -37,6 +38,8 @@ jobs:
           rm -rf site/vendor && cp -r engine/site/vendor site/vendor
           rm -rf maps && if [ -d engine/maps ]; then cp -r engine/maps maps; fi
       - name: Build from existing results (no data refresh)
+        env:
+          CC_SHARED: ${{ github.workspace }}/engine
         run: python scripts/build_site.py .
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
