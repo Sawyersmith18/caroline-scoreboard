@@ -354,9 +354,10 @@
     "predictor": "course"
   },
   "model": {
-    "half_life": 0.5,
+    "half_life": 1,
+    "year_keep": 0.3,
+    "era_keep": 0.5,
     "ridge": 150,
-    "school": false,
     "weather": false,
     "field": false,
     "rolling_backtest": true
